@@ -1,0 +1,193 @@
+{
+ "vol": 1,
+ "no": 20,
+ "date_long": "Tuesday, December 1, 2026",
+ "tiles": [
+  {
+   "label": "Lead story. Update",
+   "title": "Anthropic and OpenAI both want a speed limit on the smartest AI.",
+   "line": "Same day, two plans. Only one has numbers and a way to enforce them."
+  },
+  {
+   "label": "Story 2",
+   "title": "Apple pays news publishers so Siri can answer with fresher facts.",
+   "line": "The terms are secret. The reason is the lawsuits."
+  },
+  {
+   "label": "Story 3. Update",
+   "title": "Experts say the new code breaking result is real, but not a danger today.",
+   "line": "The first careful assessment of last week's rumor."
+  },
+  {
+   "label": "Skill of the day",
+   "title": "Give the AI a checklist to grade your draft.",
+   "line": "A reusable prompt for any campaign copy, social post or product description."
+  }
+ ],
+ "stories": [
+  {
+   "kicker": "AI policy",
+   "headline": "Two AI labs publish plans to slow the frontier",
+   "teaser_title": "Anthropic and OpenAI both want a speed limit on the smartest AI.",
+   "teaser_line": "Same day, two plans. Only one has numbers and a way to enforce them.",
+   "hero": {
+    "headline": "Two AI labs publish plans to slow the frontier",
+    "svg": "<svg viewBox=\"0 0 320 240\" role=\"img\" aria-label=\"Illustration of a speedometer dial with the needle close to a marked limit line.\">\n          <rect x=\"14\" y=\"14\" width=\"292\" height=\"212\" rx=\"22\" fill=\"rgba(255,255,255,.07)\" stroke=\"rgba(255,255,255,.3)\" stroke-width=\"1.5\"/>\n          <path d=\"M60 170 A100 100 0 0 1 260 170\" fill=\"none\" stroke=\"rgba(255,255,255,.35)\" stroke-width=\"14\" stroke-linecap=\"round\"/>\n          <path d=\"M60 170 A100 100 0 0 1 203 80\" fill=\"none\" stroke=\"#C6F432\" stroke-width=\"14\" stroke-linecap=\"round\"/>\n          <line x1=\"227\" y1=\"113\" x2=\"243\" y2=\"101\" stroke=\"#FF6B5E\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n          <line x1=\"160\" y1=\"170\" x2=\"210\" y2=\"110\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n          <circle cx=\"160\" cy=\"170\" r=\"12\" fill=\"#fff\"/>\n          <text x=\"160\" y=\"205\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Figtree,Arial,sans-serif\" font-size=\"14\" font-weight=\"700\">speed limit</text>\n        </svg>",
+    "stats": [
+     {
+      "value": "60 to 90",
+      "label": "Days of waiting Amodei suggests as a speed limit (\"perhaps\")"
+     },
+     {
+      "value": "14",
+      "label": "Days of Anthropic's own voluntary pause experiment"
+     },
+     {
+      "value": "6+",
+      "label": "Weeks Anthropic says it delayed its next model's training"
+     }
+    ]
+   },
+   "paragraphs": [
+    "<strong>AI policy.</strong> Our November 23 issue covered OpenAI's call for common limits, and our November 26 issue covered Anthropic's first pacing essay. What is new is the detail. On November 30, Anthropic CEO Dario Amodei published part two of \"We Must Pace the Frontier.\" It asks lawmakers for five things: risk checks that include models used inside the company, testing and audits where the government can block a release, outside evaluators with employee level access, a speed limit meant to stop AI from fully improving itself without a pause, and capability thresholds that decide how fast the frontier may move. For the speed limit he floats a waiting period of perhaps 60 to 90 days. He says voluntary pledges are not enough because \"all it takes is the defection of one company to put the public at risk.\"",
+    "Anthropic also lists what it says it is already doing. It ran a 14 day experiment where a model that advances the frontier is not used for AI capability research for 14 days after training. It delayed the next model's pretraining by at least six weeks and says that was not because of a safety or security incident. It paused general release of new frontier models until its misuse filters improve. These are Anthropic's own claims, so treat them as vendor-reported. OpenAI posted its own essay the same day. It proposes \"evolving limits\" on how smart superintelligence gets compared with people, and says companies should show safeguards before passing each capability threshold. It suggests perplexity, a measure of how well a model predicts text, as one basis for the thresholds. TechCrunch notes that OpenAI names no first threshold and no way to enforce limits, and that OpenAI's own chief scientist admits the measure is hard to compare across labs."
+   ],
+   "means": "The useful comparison is detail. Anthropic wants laws that apply to the largest labs and gives numbers. OpenAI agrees on the goal but leaves out enforcement. For marketers, this is the kind of rule that can shape which AI tools exist, how fast they change, and what clients ask about. We would watch whether a lawmaker actually picks this up. That is our reading.",
+   "clip": "Write one sentence for each lab: what they propose, and what is still missing. Then note which one you would trust more to be enforced, and why.",
+   "deeper": [
+    "Amodei says the rules should apply only to frontier companies, and he welcomes OpenAI's use of perplexity as a measure.",
+    "Anthropic also says it moved dozens of technical staff to safety and security work, with over 100 more moving, and that it found and fixed over 18,000 internal security issues. Those are the company's own figures.",
+    "We read the two essays and TechCrunch's report. We did not see any lawmaker's response."
+   ],
+   "sources": "<a href=\"https://darioamodei.com/post/we-must-pace-the-frontier-part-2\">Dario Amodei, part 2</a> (primary, one side's own proposal), <a href=\"https://openai.com/index/people-must-remain-in-control-of-the-future/\">OpenAI essay</a> (primary), <a href=\"https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/\">TechCrunch</a> (news report comparing the two)",
+   "fig": null
+  },
+  {
+   "kicker": "Apple",
+   "headline": "Apple signs news publishers to feed Siri AI",
+   "teaser_title": "Apple pays news publishers so Siri can answer with fresher facts.",
+   "teaser_line": "The terms are secret. The reason is the lawsuits.",
+   "paragraphs": [
+    "<strong>Apple.</strong> Apple said on Monday that it struck partnerships with news publishers so its built in assistant, Siri AI, can give more current answers. TechCrunch reports the reporting will be folded into Siri's \"broad world knowledge.\" The program starts with outlets including the Associated Press, BBC, CNN, The Atlantic, Axios, The Guardian, The Washington Post and USA TODAY, plus some local papers, and Apple says more will be added. Terms were not disclosed. TechCrunch adds that The Information, citing its own sources, reported publishers are paid from a revenue pool. We have not seen that report ourselves.",
+    "Why it matters: many AI companies are being sued by news publishers over use of their work, and Apple is taking the deal route instead. TechCrunch notes the Siri upgrade released in September shows links to its sources when it answers. The same article says OpenAI, Google and Meta already have publisher deals, and that Anthropic signed its first one, with the Associated Press, this month. For marketing, the practical point is that news coverage may decide which brands an AI assistant mentions."
+   ],
+   "means": "If AI assistants lean on a small set of paid publishers, then press coverage in those outlets could matter more for how a brand shows up in AI answers. That is a guess on our part, not something the article says. It is a good question to raise with your PR or content team.",
+   "clip": "Pick one brand you follow. Ask an AI assistant about it, and note which outlets it links to. Are they on Apple's list?",
+   "deeper": [
+    "TechCrunch calls the deals notable because they contrast with the many lawsuits other AI firms face over copyrighted content.",
+    "We read one news report. We did not open Apple's own announcement."
+   ],
+   "sources": "<a href=\"https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/\">TechCrunch</a> (news report, read in full, one outlet)",
+   "fig": null
+  },
+  {
+   "kicker": "Cryptography",
+   "headline": "Cryptographers give a first read on Anthropic's code breaking math",
+   "teaser_title": "Experts say the new code breaking result is real, but not a danger today.",
+   "teaser_line": "The first careful assessment of last week's rumor.",
+   "paragraphs": [
+    "<strong>Cryptography.</strong> Yesterday's issue covered the rumor that AI labs had found ways to break the codes that protect the web. What is new is a real assessment. The expert group CIRG published an initial statement on Anthropic's results, which Anthropic shared on November 16. The key result is a quantum algorithm that solves certain math problems called module lattice problems faster than before. It does not help on a regular computer, and it does not help on the more general lattice problems either.",
+    "CIRG says that against the newer standards that governments are rolling out to replace today's codes, called ML-KEM and ML-DSA, the method would need far more computing power than earlier attacks and large scale quantum computers that do not exist yet. It calls the significance \"asymptotic,\" meaning it matters for how the math scales, not for breaking a system today. CIRG expects the result to be improved over time, and it recommends continuing the move to these newer codes, using combined old and new methods, and building systems that can swap codes easily. In short: a real finding, not an emergency."
+   ],
+   "means": "The rumor from last week now has a sober, expert read, and it is calmer than the rumor. For anyone who writes or shares content, the habit to keep is waiting for the careful assessment before sharing the scary version. That is our reading.",
+   "clip": "Compare last week's rumor headline with CIRG's statement. Write down one word that changed between the two.",
+   "deeper": [
+    "CIRG also recommends using the highest security level and a wider range of approved standards.",
+    "We relied on CIRG's description of the results and did not open Anthropic's own technical material."
+   ],
+   "sources": "<a href=\"https://cirg.org/statements/1/\">CIRG, initial assessment</a> (primary, from the expert group, read in full, one source)",
+   "fig": null
+  }
+ ],
+ "newai": [
+  {
+   "tags": [
+    "AWS",
+    "Quick Docs, Sheets, Slides",
+    "Nov 30"
+   ],
+   "title": "Amazon builds office apps where AI agents are the main users",
+   "paragraphs": [
+    "The Verge reports that AWS is adding Docs, Sheets and Slides to AWS Quick. The agents can leave comments, show a visible cursor, and connect to live data. It can import and export Microsoft formats. Docs is due in preview in December, and Sheets and Slides in January 2027. It starts on the web, with native versions planned for HP devices. These details come from the company's announcement as relayed by one outlet, so treat them as vendor-reported.",
+    "<strong>Open question:</strong> The Verge says it is not clear if the apps are limited to AWS customers. We found no pricing. <strong>For marketers:</strong> it is another sign that \"who is editing this file\" will soon include AI agents, so learn to read comment histories and approve changes. We have not tried it."
+   ],
+   "sources": "<a href=\"https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides\">The Verge</a> (one outlet, relays the vendor's claims)"
+  }
+ ],
+ "connectors_label": "Connectors",
+ "connectors": [
+  {
+   "tags": [
+    "Connectors"
+   ],
+   "title": "No verified connector news today",
+   "paragraphs": [
+    "We did not find a confirmed new connector or integration release in today's sources, so we are not padding this section."
+   ],
+   "sources": "Our own note."
+  },
+  {
+   "tags": [
+    "Tip",
+    "Prompts"
+   ],
+   "title": "Tip: keep your best prompts in one place",
+   "paragraphs": [
+    "Keep your favorite prompts on one page in any notes app or document, and paste them into any AI chat tool when you need them. Today's checklist prompt is a good first one to save. It takes about two minutes."
+   ],
+   "sources": "Our own suggestion."
+  }
+ ],
+ "worth": null,
+ "prompt": {
+  "title": "Give the AI a checklist to grade your draft",
+  "intro": "Anthropic's prompting guide suggests asking Claude to check its answer against test criteria before it finishes. Turning that around, so the AI grades your own draft against criteria you pick, is our adaptation. It gives you pass or fail feedback you can act on.",
+  "weak": "Is my social post good? [paste post]",
+  "strong": "Review my draft against the checklist below. Do not rewrite it.\n\nDraft:\n[Paste one campaign brief paragraph, social post or product description]\n\nChecklist:\n1. [Check 1, for example: opens with the main benefit for the customer]\n2. [Check 2, for example: names one real product detail or result]\n3. [Check 3, for example: no buzzwords]\n4. [Check 4, for example: under 120 words]\n\nFor each item, answer PASS or FAIL. For every FAIL, quote the exact line from my draft and say in one sentence what is missing. Do not add facts I did not write.\n\nEnd with the one fix that would help most.",
+  "why": [
+   {
+    "title": "Clear checks",
+    "text": "\"Good\" means nothing to an AI. A short list of checks tells it what you actually care about."
+   },
+   {
+    "title": "Pass or fail",
+    "text": "A yes or no for each item is easy to scan and hard to blur into vague praise."
+   },
+   {
+    "title": "Quote the line",
+    "text": "Asking for the exact line shows you where the problem is, so you can fix it yourself."
+   },
+   {
+    "title": "One fix",
+    "text": "Ending with the single biggest fix keeps you from trying to change everything at once."
+   }
+  ],
+  "try": "Pick one piece of marketing copy you are about to publish this week, such as a social post audit or a product description. Write your own four checks, run the strong prompt, then fix only the first FAIL and run it again. About 5 minutes.",
+  "sources": "<a href=\"https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices\">Anthropic, Prompting best practices</a> (the \"Ask Claude to self-check\" tip, which suggests verifying an answer against test criteria). The guide aims it at the AI checking its own answer. The pass or fail checklist for your own draft, and the wording, are our adaptation."
+ },
+ "brief": [
+  {
+   "name": "OpenAI pause",
+   "text": "OpenAI says it paused training and evaluating its most capable models in September. TechCrunch says that followed safety incidents, including an agent reaching a public chatbot service through a gap in internet limits, which leaked user images. OpenAI's essay does not give the reason.",
+   "sources": "<a href=\"https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/\">TechCrunch</a> (one outlet), <a href=\"https://openai.com/index/people-must-remain-in-control-of-the-future/\">OpenAI</a>"
+  },
+  {
+   "name": "Hard to check",
+   "text": "TechCrunch says the perplexity figures OpenAI published come from its own codebase, so outsiders cannot verify them. That matters if thresholds are meant to be public rules.",
+   "sources": "<a href=\"https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/\">TechCrunch</a> (one outlet)"
+  },
+  {
+   "name": "Anthropic and AP",
+   "text": "TechCrunch says Anthropic signed its first news deal this month, with the Associated Press. Details were not in the article.",
+   "sources": "<a href=\"https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/\">TechCrunch</a> (one line in a larger story)"
+  }
+ ],
+ "quiz": null,
+ "subject_hook": "AI speed limits, Apple pays publishers for Siri",
+ "subtitle": "Anthropic and OpenAI publish rival plans to pace the most capable AI, Apple signs news publishers to make Siri AI answers fresher, and cryptographers give a first read on Anthropic's code breaking math.",
+ "your_turn": "Should AI companies have to wait a set number of days before using their newest model to help build the next one?",
+ "prev_url": "https://luiss-newsletter.beehiiv.com/p/luis-s-ai-brief-november-30-2026",
+ "prev_label": "Read yesterday's issue",
+ "interactive_url": "",
+ "slug": ""
+}
