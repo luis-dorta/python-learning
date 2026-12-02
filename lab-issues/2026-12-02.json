@@ -1,0 +1,202 @@
+{
+ "vol": 1,
+ "no": 21,
+ "date_long": "Wednesday, December 2, 2026",
+ "tiles": [
+  {
+   "label": "Lead story",
+   "title": "Amazon releases Ergo, a free to download AI model built in the US.",
+   "line": "Strong claims, cheap price, and a clear reason: nervous customers."
+  },
+  {
+   "label": "Story 2",
+   "title": "Google now shows sites how often AI answers link to them.",
+   "line": "New numbers for anyone who cares about being found."
+  },
+  {
+   "label": "Story 3",
+   "title": "Meta's $299 Muse Charm is an AI gadget you wear.",
+   "line": "Will anyone want a new device type? Earlier AI pins did not catch on."
+  },
+  {
+   "label": "Skill of the day",
+   "title": "Say if you want advice or action.",
+   "line": "A prompt for getting feedback on a campaign brief without a rewrite."
+  }
+ ],
+ "stories": [
+  {
+   "kicker": "Amazon",
+   "headline": "Amazon launches Ergo, an open-weight model",
+   "teaser_title": "Amazon releases Ergo, a free to download AI model built in the US.",
+   "teaser_line": "Strong claims, cheap price, and a clear reason: nervous customers.",
+   "hero": {
+    "headline": "Amazon launches Ergo, an open-weight model",
+    "svg": "<svg viewBox=\"0 0 320 240\" role=\"img\" aria-label=\"Illustration of a grid of twenty circles where only one is lit, showing that a small part of the model works on each word.\">\n          <rect x=\"14\" y=\"14\" width=\"292\" height=\"212\" rx=\"22\" fill=\"rgba(255,255,255,.07)\" stroke=\"rgba(255,255,255,.3)\" stroke-width=\"1.5\"/>\n          <g fill=\"rgba(255,255,255,.35)\">\n            <circle cx=\"70\" cy=\"60\" r=\"14\"/><circle cx=\"115\" cy=\"60\" r=\"14\"/><circle cx=\"160\" cy=\"60\" r=\"14\"/><circle cx=\"205\" cy=\"60\" r=\"14\"/><circle cx=\"250\" cy=\"60\" r=\"14\"/>\n            <circle cx=\"70\" cy=\"100\" r=\"14\"/><circle cx=\"115\" cy=\"100\" r=\"14\"/><circle cx=\"160\" cy=\"100\" r=\"14\"/><circle cx=\"205\" cy=\"100\" r=\"14\"/><circle cx=\"250\" cy=\"100\" r=\"14\"/>\n            <circle cx=\"70\" cy=\"140\" r=\"14\"/><circle cx=\"115\" cy=\"140\" r=\"14\"/><circle cx=\"160\" cy=\"140\" r=\"14\"/><circle cx=\"250\" cy=\"140\" r=\"14\"/>\n            <circle cx=\"70\" cy=\"180\" r=\"14\"/><circle cx=\"115\" cy=\"180\" r=\"14\"/><circle cx=\"160\" cy=\"180\" r=\"14\"/><circle cx=\"205\" cy=\"180\" r=\"14\"/><circle cx=\"250\" cy=\"180\" r=\"14\"/>\n          </g>\n          <circle cx=\"205\" cy=\"140\" r=\"17\" fill=\"#C6F432\"/>\n          <text x=\"160\" y=\"214\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Figtree,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\">about 1 in 20 parts works at a time</text>\n        </svg>",
+    "stats": [
+     {
+      "value": "1.1T",
+      "label": "Total parameters, the model's adjustable settings (Wired)"
+     },
+     {
+      "value": "55B",
+      "label": "Parameters used at any one moment (Wired)"
+     },
+     {
+      "value": "$1 / $3",
+      "label": "Per million tokens in and out on Bedrock (CNBC)"
+     }
+    ]
+   },
+   "paragraphs": [
+    "<strong>Amazon.</strong> On December 1, Amazon released Ergo, an \"open-weight\" model. That means anyone can download the finished model and run it, though the company has not shared everything used to build it. CNBC says it is free to download from Hugging Face and also runs on Amazon's Bedrock service, priced at $1 per million input tokens and $3 per million output tokens. A token is a small chunk of text, roughly a short word. Wired says Ergo has 1.1 trillion parameters but uses only 55 billion at a time, which is why it can be fast.",
+    "Amazon calls it the most capable open-weight model on day one, aimed at coding and agent work, and says it was not copied from other models. Wired reports Amazon's own scores put it first or second among open models, behind Moonshot AI's Kimi. It also says Ergo trails the best closed models from Anthropic and OpenAI. The timing matters. CNBC ties the launch to reports that the US government may require companies to disclose use of Chinese AI models, and quotes an Amazon leader describing \"angst\" among customers. In plain words: Amazon is offering a US made option for firms that worry about relying on Chinese models."
+   ],
+   "means": "Cheap, fast models change who can afford to build AI features, and \"where does the model come from\" is becoming a business question, not only a tech one. For marketers, expect clients and managers to ask which AI their tools run on. The benchmark claims are Amazon's, so wait for independent tests. That is our reading.",
+   "clip": "Write two lines: what Amazon says Ergo is good at, and one thing an outside tester would need to check.",
+   "deeper": [
+    "Wired says Amazon compares Ergo's cost on a coding test as about a tenth of Opus 5.5's and 10 percent below Kimi's. Those are Amazon's numbers.",
+    "Some experts worry open models can have their safety limits removed, according to Wired.",
+    "We read CNBC, Wired and Amazon's product page. We did not run the model."
+   ],
+   "sources": "<a href=\"https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html\">CNBC</a> (news report), <a href=\"https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/\">Wired</a> (news report, relays Amazon's scores), <a href=\"https://aws.amazon.com/products/ergo/\">Amazon's Ergo page</a> (the company itself)",
+   "fig": {
+    "title": "Fig. 1. Speed on a coding test, compared with Claude Opus 5.5 (higher is faster)",
+    "rows": [
+     {"label": "Opus 5.5", "value": "1x", "pct": 25, "hi": false},
+     {"label": "Kimi", "value": "2.3x", "pct": 58.3, "hi": false},
+     {"label": "Ergo", "value": "3.5x", "pct": 87.5, "hi": true}
+    ],
+    "note": "Vendor-reported. Wired relays Amazon's claim that Ergo is 3.5 times faster than Opus and 1.5 times faster than Kimi. We worked out Kimi at about 2.3 times Opus by dividing 3.5 by 1.5. Bars share one zero-based scale from 0 to 4. Speed is not quality, and Ergo lags the top closed models."
+   }
+  },
+  {
+   "kicker": "Google",
+   "headline": "Search Console now shows how AI answers link to your site",
+   "teaser_title": "Google now shows sites how often AI answers link to them.",
+   "teaser_line": "New numbers for anyone who cares about being found.",
+   "paragraphs": [
+    "<strong>Google.</strong> On Google's Search Central blog, the company announced a new \"Generative AI features\" card in the Search Console Insights report. Search Console is Google's free tool for website owners. The card groups similar searches together, because Google will not show single queries for privacy reasons, and shows two numbers per group: impressions, meaning how often your site appeared in AI answers, and \"impression share.\" Impression share is the portion of AI answers for that group that linked to your site, shown as a range such as 40 to 60 percent.",
+    "Google also added clicks and click through rate to its reports for AI Overviews, AI Mode and Discover, so site owners can finally compare AI traffic with regular search traffic. It says the data is for properties that appear in these features, and it extends to verified accounts on platforms such as YouTube, Instagram, TikTok and X. This is Google describing its own tool, and we did not see independent tests of how accurate the numbers are."
+   ],
+   "means": "For a long time AI search was a black box for brands. Now there is a number to track. If you manage a website, a brand page or a client site, this is a free way to see whether AI answers send people your way, and a useful number to put in a monthly marketing report. That is our reading.",
+   "clip": "If you manage a site in Google Search Console, open Insights and look for the new card. If not, write down which two numbers you would check first for a brand you follow, and why.",
+   "deeper": [
+    "Impression share only appears for query groups with more than 100 impressions.",
+    "We read Google's post. We did not open other reports about it, so this is one source."
+   ],
+   "sources": "<a href=\"https://developers.google.com/search/blog/2026/12/search-generative-ai-insights\">Google Search Central Blog</a> (primary, the company's own announcement, read in full, one source)",
+   "fig": null
+  },
+  {
+   "kicker": "Meta",
+   "headline": "Meta's Muse Charm is a $299 pocket AI agent",
+   "teaser_title": "Meta's $299 Muse Charm is an AI gadget you wear.",
+   "teaser_line": "Will anyone want a new device type? Earlier AI pins did not catch on.",
+   "paragraphs": [
+    "<strong>Meta.</strong> CNBC reports Meta set the price of Muse Charm at $299, with a year of Verizon 5G service in the US, and plans to ship in time for the holidays. It is a small pendant with a speaker, microphone, two cameras, a 2 inch screen and a fingerprint sensor. Meta says the battery lasts up to 24 hours and that it is not always listening. You wake it by voice or by tapping the screen, and it pairs by Bluetooth with earbuds and glasses. These details come from the company as relayed by one outlet, so treat them as vendor-reported.",
+    "<strong>Open question:</strong> CNBC points out that earlier AI pins did not win over mainstream buyers, and that stores such as Amazon, eBay and Kohl's limit AI agents, which could make shopping tasks hard. We have not tried it."
+   ],
+   "means": "Watch whether people carry this instead of using a phone, because that decides if \"AI device\" ads and campaigns become a real category. If shopping agents stay blocked by big stores, brands may need other ways to reach people who shop through an assistant. That is our reading.",
+   "clip": "Write a one-line holiday social post for Muse Charm, then list one claim in it you would need to confirm before it runs.",
+   "deeper": [
+    "The $299 price includes a year of Verizon 5G service in the US, according to CNBC.",
+    "Meta says the device is not always listening. That is the company's claim.",
+    "We read one news report. We did not open Meta's own announcement."
+   ],
+   "sources": "<a href=\"https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html\">CNBC</a> (one outlet, relays the vendor's claims)",
+   "fig": null
+  }
+ ],
+ "newai": [
+  {
+   "tags": [
+    "Amazon",
+    "Ergo",
+    "Dec 1"
+   ],
+   "title": "Amazon's Ergo is free to download and cheap to run",
+   "paragraphs": [
+    "CNBC says Ergo is free to download from Hugging Face, a site that hosts AI models, and also runs on Amazon's Bedrock service for $1 per million input tokens and $3 per million output tokens. Amazon aims it at coding and agent work. See the lead story for the details and the caveats.",
+    "<strong>For marketers:</strong> you will not run it yourself, but if your team or an agency builds AI features, ask which model sits underneath and why. The speed and score claims are Amazon's own. We have not tried it."
+   ],
+   "sources": "<a href=\"https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html\">CNBC</a> (news report), <a href=\"https://aws.amazon.com/products/ergo/\">Amazon's Ergo page</a> (the company itself)"
+  }
+ ],
+ "connectors_label": "Connectors",
+ "connectors": [
+  {
+   "tags": [
+    "Connectors"
+   ],
+   "title": "No verified connector news today",
+   "paragraphs": [
+    "We did not find a confirmed new connector or integration release that we could read in full, so we are not padding this section."
+   ],
+   "sources": "Our own note."
+  },
+  {
+   "tags": [
+    "Tip",
+    "Prompts"
+   ],
+   "title": "Tip: save today's prompt for review rounds",
+   "paragraphs": [
+    "Keep the advice only prompt below on one page in any notes app or document, and paste it into any AI chat tool whenever a draft needs feedback before anyone rewrites it. It takes about two minutes."
+   ],
+   "sources": "Our own suggestion."
+  }
+ ],
+ "worth": null,
+ "prompt": {
+  "title": "Say if you want advice or action",
+  "intro": "Anthropic's prompting guide warns that a polite question like \"can you suggest some changes?\" may get you suggestions only, when you wanted the change made. So say which one you want. The reverse case, asking for advice only so the AI does not rewrite your words, is our adaptation.",
+  "weak": "Can you look at my campaign brief? [paste text]",
+  "strong": "Here is my campaign brief:\n\n[Paste your campaign brief, social post or product description]\n\nMode: ADVICE ONLY. Do not rewrite my text.\n\nGive me 3 specific suggestions, ranked from most to least important. For each one, quote the exact line it applies to and say in one sentence why it would help. Do not add facts I did not write.\n\nWhen I reply \"apply 1 and 3\", switch to ACTION mode and rewrite the text with only those changes.",
+  "why": [
+   {
+    "title": "Named mode",
+    "text": "\"Advice only\" and \"action\" leave no room to guess what you meant."
+   },
+   {
+    "title": "Ranked list",
+    "text": "Three ranked ideas keep you from drowning in tips."
+   },
+   {
+    "title": "Quoted lines",
+    "text": "Seeing the exact line shows you where to look."
+   },
+   {
+    "title": "You decide",
+    "text": "Nothing changes until you reply \"apply\", so your voice stays yours."
+   }
+  ],
+  "try": "Paste a campaign brief or a social post you are working on into the strong prompt. Pick two suggestions, reply \"apply\" with their numbers, and compare before and after. About 5 minutes.",
+  "sources": "<a href=\"https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices\">Anthropic, Prompting best practices</a> (the note that Claude may give suggestions instead of making changes unless you ask for action). The two mode prompt and the wording are our adaptation."
+ },
+ "brief": [
+  {
+   "name": "Limited shopping",
+   "text": "CNBC notes that Amazon, eBay and Kohl's block or limit personal AI agents. A pocket assistant that cannot finish a purchase is a harder sell.",
+   "sources": "<a href=\"https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html\">CNBC</a> (one outlet)"
+  },
+  {
+   "name": "Not copied?",
+   "text": "Wired says Amazon claims Ergo was built without distilling, meaning copying answers from other models. That is Amazon's claim, and we saw no outside check.",
+   "sources": "<a href=\"https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/\">Wired</a> (one outlet, vendor-reported)"
+  },
+  {
+   "name": "Beyond websites",
+   "text": "Google says its AI reporting also reaches verified YouTube, Instagram, TikTok and X accounts. Creators may get numbers soon.",
+   "sources": "<a href=\"https://developers.google.com/search/blog/2026/12/search-generative-ai-insights\">Google Search Central</a> (the company itself)"
+  }
+ ],
+ "quiz": null,
+ "subject_hook": "Amazon's open Ergo model, Google's AI search numbers",
+ "subtitle": "Amazon releases Ergo, a free to download open-weight AI model, Google shows site owners how often AI answers link to them, and Meta prices its Muse Charm AI pendant at $299.",
+ "your_turn": "Would you track how often AI answers link to your brand as closely as regular search traffic?",
+ "prev_url": "https://luiss-newsletter.beehiiv.com/p/luis-s-ai-brief-december-1-2026",
+ "prev_label": "Read yesterday's issue",
+ "interactive_url": "",
+ "slug": ""
+}
