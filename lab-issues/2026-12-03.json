@@ -1,0 +1,172 @@
+{
+ "vol": 1,
+ "no": 22,
+ "date_long": "Thursday, December 3, 2026",
+ "tiles": [
+  {
+   "label": "Lead story",
+   "title": "US officials and eight tech companies say: switch to new encryption faster.",
+   "line": "No immediate threat, they say, but the clock is running."
+  },
+  {
+   "label": "Story 2",
+   "title": "Google's Gemini 4 Live talks back in under half a second.",
+   "line": "Google's numbers, and what they do and do not tell you."
+  },
+  {
+   "label": "Story 3",
+   "title": "Instagram will limit the reach of unlabeled, realistic AI content.",
+   "line": "A new rule for anyone who posts visuals, including marketers."
+  },
+  {
+   "label": "Skill of the day",
+   "title": "Show examples that differ from each other.",
+   "line": "A prompt for LinkedIn posts that teaches a style without copying one post."
+  }
+ ],
+ "stories": [
+  {
+   "kicker": "Security",
+   "headline": "Officials and big tech say: upgrade the digital locks now",
+   "teaser_title": "US officials and eight tech companies say: switch to new encryption faster.",
+   "teaser_line": "No immediate threat, they say, but the clock is running.",
+   "hero": {
+    "headline": "Officials and big tech say: upgrade the digital locks now",
+    "svg": "<svg viewBox=\"0 0 320 240\" role=\"img\" aria-label=\"Illustration of an old padlock on the left, an arrow, and a new lime padlock on the right, showing the swap to new encryption.\">\n          <rect x=\"14\" y=\"14\" width=\"292\" height=\"212\" rx=\"22\" fill=\"rgba(255,255,255,.07)\" stroke=\"rgba(255,255,255,.3)\" stroke-width=\"1.5\"/>\n          <path d=\"M70 104 V86 a20 20 0 0 1 40 0 V104\" fill=\"none\" stroke=\"rgba(255,255,255,.55)\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n          <rect x=\"52\" y=\"104\" width=\"76\" height=\"64\" rx=\"12\" fill=\"rgba(255,255,255,.35)\"/>\n          <circle cx=\"90\" cy=\"132\" r=\"7\" fill=\"#0B0B0F\"/><rect x=\"87\" y=\"134\" width=\"6\" height=\"16\" rx=\"3\" fill=\"#0B0B0F\"/>\n          <path d=\"M60 96 L120 176\" stroke=\"#FF6B5E\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-dasharray=\"2 9\"/>\n          <path d=\"M142 136 H178\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n          <path d=\"M168 122 L184 136 L168 150\" fill=\"none\" stroke=\"#fff\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n          <path d=\"M230 104 V86 a20 20 0 0 1 40 0 V104\" fill=\"none\" stroke=\"#C6F432\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n          <rect x=\"212\" y=\"104\" width=\"76\" height=\"64\" rx=\"12\" fill=\"#C6F432\"/>\n          <circle cx=\"250\" cy=\"132\" r=\"7\" fill=\"#0B0B0F\"/><rect x=\"247\" y=\"134\" width=\"6\" height=\"16\" rx=\"3\" fill=\"#0B0B0F\"/>\n          <text x=\"160\" y=\"205\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Figtree,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\">old lock out, new lock in</text>\n        </svg>",
+    "stats": [
+     {"value": "8", "label": "Companies on the joint statement (Anthropic)"},
+     {"value": "3", "label": "US offices in the official statement: ONCD, NSA, CISA"},
+     {"value": "June", "label": "When Executive Order 14412 was signed to speed the switch (CISA)"}
+    ]
+   },
+   "paragraphs": [
+    "<strong>Security.</strong> Our November 30 and December 1 issues covered the reports about AI and encryption. What is new is that officials are now saying it on the record. On December 2, the Office of the National Cyber Director, the NSA and CISA issued a joint statement. It says frontier AI models have solved math problems nobody had solved before, with effects on cryptography, and that US AI companies have disclosed discoveries touching the security of some cryptography in use today. Their current assessment, made with those companies, is that this is not an immediate and widespread threat. They still say industry and government must upgrade quickly.",
+    "The upgrade they mean is a move to \"post-quantum\" cryptography, which is locks built to hold up against future quantum computers, using standards from NIST (a US standards agency). Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle signed a joint statement backing that guidance and urging a faster move. Separately, the NSA told owners of national security systems to speed up right away. It says adversaries are already collecting encrypted data so they can unlock it later, and warns that firmware signatures and hardware chips are hard to update. Euronews reported on December 1 that Anthropic's theory papers describe a method that only works on very large key sizes, and that Anthropic says it could not be stretched into a practical threat."
+   ],
+   "means": "Marketers will not fix encryption, but clients in finance, health and tech will start asking if their vendors can swap out old locks quickly. The word for that is \"crypto-agility,\" and it may show up in client briefs, vendor reviews and product messaging. The official line is that there is no immediate threat, so this is about planning, not panic. That is our reading.",
+   "clip": "Write one sentence that explains \"crypto-agility\" to a client who is not technical. Use the idea of changing a lock on a door.",
+   "deeper": [
+    "The NSA's steps for system owners: list every place cryptography is used, put quantum-resistant firmware signatures first, ask for the CNSA 2.0 standard when buying, plan hardware replacement, build in the ability to swap algorithms, and track systems that are still vulnerable.",
+    "An outside security researcher told Euronews the result poses no such threat. Those are two views, and we cannot judge the math ourselves.",
+    "We read the CISA, NSA and Anthropic pages and the Euronews report. We did not read the technical papers."
+   ],
+   "sources": "<a href=\"https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities\">CISA joint statement</a> (US government), <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">NSA press release</a> (US government), <a href=\"https://www.anthropic.com/news/joint-statement-post-quantum-cryptography\">Anthropic, joint statement</a> (the companies themselves), <a href=\"https://www.euronews.com/2026/12/01/anthropics-claude-finds-theoretical-way-to-crack-complex-data-encryption\">Euronews</a> (news report)",
+   "fig": null
+  },
+  {
+   "kicker": "Google",
+   "headline": "Gemini 4 Live is faster, and Google has numbers",
+   "teaser_title": "Google's Gemini 4 Live talks back in under half a second.",
+   "teaser_line": "Google's numbers, and what they do and do not tell you.",
+   "paragraphs": [
+    "<strong>Google.</strong> On December 2, Google released Gemini 4 Live and Gemini 4 Live Translate, voice models for talking with Gemini in real time. Google says the first sound arrives in 0.39 seconds, more than three times faster than Gemini 3.8 Live, which took over a second. On Tau Voice v2, a test of how well voice agents finish tasks, Google reports 79.6 percent at high thinking, up from 65.1 percent. Ars Technica confirms the speed claim and the translation timing below, but these are all Google's own figures.",
+    "Live Translate works in more than 70 languages and, per Google, starts in 1.83 seconds instead of 3.2, with better handling of echo. Developers get more than 2,000 preset voices in AI Studio and the Live API. It is available now in the Gemini app, Google Translate and AI Studio, and is coming to Gemini for business and to smart glasses launching December 10."
+   ],
+   "means": "Voice AI that answers with almost no pause feels more like a person, which is why brands are interested in it for customer service and live translation. For a marketer, the question to ask is not \"how fast\" but \"does it make customers happier.\" That is our reading.",
+   "clip": "Open the Gemini app or Google Translate and try a live voice chat for two minutes. Note one moment where the pause felt natural and one where it did not.",
+   "deeper": [
+    "Google says custom voice replication is limited to Tier 3 projects and needs a spoken consent check.",
+    "Google also describes proactive video and visual answers for Search Live, rolling out globally over the coming weeks.",
+    "We read Google's post and the Ars Technica summary. We did not test the models or see an independent benchmark."
+   ],
+   "sources": "<a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/\">Google blog</a> (the company itself, all figures vendor-reported), <a href=\"https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/\">Ars Technica</a> (news report)",
+   "fig": {
+    "title": "Fig. 1. Tau Voice v2 score, voice agents finishing tasks (higher is better)",
+    "rows": [
+     {"label": "3.8 Live", "value": "65.1%", "pct": 65.1, "hi": false},
+     {"label": "4 Live", "value": "79.6%", "pct": 79.6, "hi": true}
+    ],
+    "note": "Vendor-reported by Google, at high thinking. Both bars share one zero-based scale from 0 to 100. A company's own test is a starting point, not proof."
+   }
+  },
+  {
+   "kicker": "Meta",
+   "headline": "Instagram will limit unlabeled, realistic AI content",
+   "teaser_title": "Instagram will limit the reach of unlabeled, realistic AI content.",
+   "teaser_line": "A new rule for anyone who posts visuals, including marketers.",
+   "paragraphs": [
+    "<strong>Meta.</strong> On December 2, Meta announced that Instagram will require a label on AI-made content that could reasonably be mistaken for a real photo, video or audio recording. Stylized work, such as cartoons and digital art, and small AI edits do not need one. TechCrunch reports the label itself does not hurt reach. The penalty is for skipping it: realistic AI content without a label is not eligible to be recommended to new audiences, and profiles that keep posting it can lose that eligibility.",
+    "Creators get a notice and can add the label or ask for a review. Instagram says it will also warn people before they publish if a file carries industry-standard AI signals. A separate \"Captured with a camera\" label will mark confirmed camera photos. On Facebook, the \"AI creator\" label becomes \"AI-generated Page,\" with less reach for Pages that do not label."
+   ],
+   "means": "If you post realistic AI-made images for a brand or a campaign, label them, and say how you used AI. Clients and managers will want a clear policy. A line like \"AI-assisted, human reviewed\" shows good judgment. That is our reading.",
+   "clip": "Write a two-line AI disclosure policy for a made-up brand's Instagram. Say what gets a label and what does not.",
+   "deeper": [
+    "Meta's rule of thumb, as PetaPixel relays it, is whether someone could reasonably mistake the content for the real thing.",
+    "We did not open Meta's creator blog directly. We read TechCrunch and PetaPixel, which both describe it.",
+    "Whether the system catches unlabeled content well is untested so far. We saw no independent results."
+   ],
+   "sources": "<a href=\"https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/\">TechCrunch</a> (news report), <a href=\"https://petapixel.com/2026/12/03/ai-generated-photos-that-look-real-now-require-a-label-on-instagram/\">PetaPixel</a> (news report, relays Meta's announcement)",
+   "fig": null
+  }
+ ],
+ "newai": [
+  {
+   "tags": ["OpenAI", "Dots", "Dec 2"],
+   "title": "OpenAI's always-on agent, Dots, is reaching ChatGPT Plus",
+   "paragraphs": [
+    "Bloomberg reports that OpenAI is rolling Dots out to ChatGPT Plus customers, who pay $20 a month, and to Plus and Pro users in Europe who did not have it before. OpenAI's help page describes a dot as an agent that keeps work moving across a user's tools and projects. In plain words, it is an assistant that keeps working in the background instead of waiting for the next message.",
+    "<strong>Open question:</strong> background agents act without anyone watching, so the key things to check are what it can access and when it asks first. <strong>For marketers:</strong> if you have ChatGPT Plus, try one low-risk task, such as tracking a list of competitor product launches, and read the permission screen before you say yes. Without Plus, any AI chat tool can do the same task when you ask it each time. We have not tried Dots, and we saw only excerpts of the Bloomberg report and the help page (excerpt only), so treat details as company-described."
+   ],
+   "sources": "<a href=\"https://www.bloomberg.com/news/articles/2026/12/02/openai-rolls-out-its-always-on-agent-dots-to-more-users\">Bloomberg</a> (news report, excerpt only), <a href=\"https://learn.chatgpt.com/docs/dots\">OpenAI help page</a> (the company itself, excerpt only)"
+  }
+ ],
+ "connectors_label": "Connectors",
+ "connectors": [
+  {
+   "tags": ["Connectors"],
+   "title": "No verified connector news today",
+   "paragraphs": [
+    "We did not find a verified new connector or integration release today, so we are not padding this section."
+   ],
+   "sources": "Our own note."
+  },
+  {
+   "tags": ["Tip", "Agents"],
+   "title": "Tip: ask for the plan before the action",
+   "paragraphs": [
+    "If you connect any AI assistant to a calendar, email or task tool, ask it to propose a one-week plan with deadlines first. Tell it not to create any events or send anything until you say \"approve.\" That keeps you in control. It takes about five minutes."
+   ],
+   "sources": "Our own suggestion."
+  }
+ ],
+ "worth": null,
+ "prompt": {
+  "title": "Show examples that differ from each other",
+  "intro": "Anthropic's prompting guide says examples are one of the most reliable ways to steer the format, tone and structure of an answer. It adds that examples should be varied enough that Claude does not pick up an accidental pattern, and should cover edge cases. The trick is making them different on purpose, and adding one tricky case.",
+  "weak": "Write me a LinkedIn post about our latest campaign. Here is one post I like: [paste one post]",
+  "strong": "I need a LinkedIn post about a recent campaign: [one sentence about the campaign].\n\nHere are 3 example posts that show the style I want. They are different on purpose.\n\n<examples>\n<example>\n[Paste a short post you like]\n</example>\n<example>\n[Paste a post with a different opening or length]\n</example>\n<example>\n[Paste a tricky one, such as a post about a campaign that did not go as planned]\n</example>\n</examples>\n\nCopy what these share: [for example, plain words, one real result, no buzzwords]. Do not copy any one example's topic or exact wording.\n\nWrite 2 versions of my post. Then tell me which example each version leaned on most.",
+  "why": [
+   {"title": "Several examples", "text": "Three posts show a range, so the AI learns the style and not one post."},
+   {"title": "Different on purpose", "text": "If all examples look alike, the AI may copy a pattern you did not mean, such as the same opening line."},
+   {"title": "One tricky case", "text": "A hard example, like a campaign that went wrong, shows the AI how to handle the cases that are not easy."},
+   {"title": "Say what to copy", "text": "Naming the shared style, and what not to copy, keeps the AI from repeating wording."}
+  ],
+  "try": "Pick three public posts from marketers you admire that look different from each other. Fill in the strong prompt and run it in any AI chat tool. Then run the weak one with a single post and compare which draft sounds more like your brand. About 5 minutes.",
+  "sources": "<a href=\"https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices\">Anthropic, Prompting best practices</a> (the sections on examples, variety and edge cases). The LinkedIn version and the wording are our adaptation. Please write your own post text, and do not copy other people's posts."
+ },
+ "brief": [
+  {
+   "name": "40, then 11, then 18",
+   "text": "TechCrunch reports that Sonar's CEO says Claude Code found 40 issues, then 11, then 18 on repeat runs over one codebase, and that adding more agents does not fix it. His advice is to tell the model the exact problem type and what a good and bad result look like.",
+   "sources": "<a href=\"https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/\">TechCrunch</a> (interview, one outlet)"
+  },
+  {
+   "name": "New Page label",
+   "text": "On Facebook, the \"AI creator\" label becomes \"AI-generated Page,\" and Pages that do not label may get less reach. This is part of the same Meta change as the Instagram rule.",
+   "sources": "<a href=\"https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/\">TechCrunch</a> (one outlet)"
+  },
+  {
+   "name": "Voice cloning limits",
+   "text": "Google says custom voice replication in Gemini 4 Live is limited to Tier 3 projects and requires a spoken consent check.",
+   "sources": "<a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/\">Google blog</a> (the company itself)"
+  }
+ ],
+ "quiz": null,
+ "subject_hook": "Officials urge new encryption, Instagram's AI labels",
+ "subtitle": "US officials and eight tech companies urge a faster move to new encryption, Google releases faster Gemini 4 Live voice models, and Instagram limits the reach of unlabeled, realistic AI content.",
+ "your_turn": "When you ask an AI tool to match a writing style, do you give it one example or several?",
+ "prev_url": "https://luiss-newsletter.beehiiv.com/p/luis-s-ai-brief-december-2-2026",
+ "prev_label": "Read yesterday's issue",
+ "interactive_url": "",
+ "slug": ""
+}
