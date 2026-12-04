@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-04",
+  "date_long": "Friday, December 4, 2026",
+  "title": "Luis's AI Brief: December 4, 2026",
+  "headline": "Researchers deleted the key code from 48 papers. AI agents wrote it back.",
+  "subtitle": "Berkeley tests whether AI agents can rebuild deleted research code, Databricks shows that letting coding agents try again changes which AI looks best, and Cognition raises over $3 billion for its AI coding coworker.",
+  "thumb": "https://luis-dorta.github.io/python-learning/img/2026-12-04/thumb.jpg"
+ },
+ {
   "date": "2026-12-03",
   "date_long": "Thursday, December 3, 2026",
   "title": "Luis's AI Brief: December 3, 2026",
