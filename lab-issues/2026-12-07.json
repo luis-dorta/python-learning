@@ -1,0 +1,224 @@
+{
+ "vol": 1,
+ "no": 24,
+ "date_long": "Monday, December 7, 2026",
+ "tiles": [
+  {
+   "label": "Lead story",
+   "title": "The NSA is quietly screening unreleased AI models, Axios reports.",
+   "line": "What is new since our earlier encryption stories."
+  },
+  {
+   "label": "Story 2",
+   "title": "DeepMind turned 27,939 papers into code a computer can check.",
+   "line": "Why 1,109 \"refuted\" flags are leads, not findings."
+  },
+  {
+   "label": "Story 3",
+   "title": "YouTube will stop paying subscription money to fully AI songs.",
+   "line": "A rule to know before you use AI music in a campaign."
+  },
+  {
+   "label": "Skill of the day",
+   "title": "Tell the AI to stay in scope.",
+   "line": "A campaign-edit prompt that keeps the AI on task."
+  }
+ ],
+ "stories": [
+  {
+   "kicker": "Axios",
+   "headline": "Before an AI model ships, the NSA may already have looked at it",
+   "teaser_title": "The NSA is quietly screening unreleased AI models, Axios reports.",
+   "teaser_line": "What is new since our earlier encryption stories.",
+   "hero": {
+    "headline": "Before an AI model ships, the NSA may already have looked at it",
+    "svg": "<svg viewBox=\"0 0 320 240\" role=\"img\" aria-label=\"Illustration of a box labeled model passing between two pillars that act as a checkpoint, then arriving on the other side with a lime check mark.\">\n          <rect x=\"14\" y=\"14\" width=\"292\" height=\"212\" rx=\"22\" fill=\"rgba(255,255,255,.07)\" stroke=\"rgba(255,255,255,.3)\" stroke-width=\"1.5\"/>\n          <rect x=\"34\" y=\"96\" width=\"62\" height=\"56\" rx=\"12\" fill=\"rgba(255,255,255,.3)\"/>\n          <text x=\"65\" y=\"130\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Figtree,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\">model</text>\n          <path d=\"M104 124 H128\" stroke=\"#fff\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n          <rect x=\"136\" y=\"62\" width=\"14\" height=\"124\" rx=\"7\" fill=\"#FF6B5E\"/>\n          <rect x=\"170\" y=\"62\" width=\"14\" height=\"124\" rx=\"7\" fill=\"#FF6B5E\"/>\n          <rect x=\"130\" y=\"52\" width=\"60\" height=\"14\" rx=\"7\" fill=\"#FF6B5E\"/>\n          <circle cx=\"160\" cy=\"124\" r=\"14\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/>\n          <path d=\"M170 134 L182 146\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n          <path d=\"M196 124 H220\" stroke=\"#fff\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n          <rect x=\"228\" y=\"96\" width=\"62\" height=\"56\" rx=\"12\" fill=\"#C6F432\"/>\n          <path d=\"M244 124 L255 135 L274 112\" fill=\"none\" stroke=\"#0B0B0F\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n          <text x=\"160\" y=\"208\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Figtree,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\">a checkpoint before release</text>\n        </svg>",
+    "stats": [
+     {
+      "value": "3+",
+      "label": "Labs that told the NSA they are moving faster than expected (Axios)"
+     },
+     {
+      "value": "H1 2027",
+      "label": "When OpenAI and Anthropic say their own systems will move to new encryption"
+     },
+     {
+      "value": "Dec 5",
+      "label": "Date of the two labs' joint statement"
+     }
+    ]
+   },
+   "paragraphs": [
+    "<strong>Axios.</strong> Our earlier issues covered the public warnings to move to new encryption. What is new is a look behind the scenes. In an exclusive on December 6, Axios reports that at least three frontier AI companies, Anthropic, OpenAI and, to a lesser degree, Google, told the NSA and a federal AI standards office that their progress on the math behind code-breaking was faster than expected. The labs have not cracked encryption, Axios says, but believe they plausibly could with enough computing power. The administration asked them to pause that work, and it is unclear whether every lab did. Axios also says the government has rejected or pulled back several models, and calls the NSA's review of unreleased models \"a secret regulatory regime.\"",
+    "The labs answered on the record the day before. In a joint statement dated December 5, OpenAI and Anthropic say researchers at each company separately found weaknesses in some of the cryptography that protects the internet while testing unreleased models. They describe the weaknesses as flaws in the underlying math that were always there, say they do not affect the new post-quantum standards from NIST, and say they are not an immediate threat to the public. Both companies say they are moving their own systems to the new encryption in the first half of 2027, with the most critical systems finishing sooner, years ahead of the old plan."
+   ],
+   "means": "Notice who is saying what. The labs' statement is on the record. The Axios details come from people it does not name. Good marketers and analysts keep those two piles separate, and that habit makes you more trusted by clients and teammates. For marketing work, the practical point is the same as in our earlier encryption coverage: banks, retailers and software clients will start asking vendors how fast they can upgrade their security. That is our reading.",
+   "clip": "Make two columns for this story: \"On the record\" and \"Reported by sources.\" Put each fact above in the right column. Do the same for the next news story you plan to quote in a report, a pitch or a social post.",
+   "deeper": [
+    "Axios says one fear among intelligence officials is that China could steal this work, and notes that the labs largely police themselves.",
+    "The labs say they restricted access to the findings, tightened security around their most capable models, and will not publish their methods or exact timelines.",
+    "The statement says the weaknesses are unrelated to Anthropic's recent papers on lattice cryptography, which had been a source of rumors.",
+    "The statement does not confirm the pause requests or the rejected models. Those claims rest on Axios's sources. We read the Axios story and the OpenAI statement."
+   ],
+   "sources": "<a href=\"https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models\">Axios</a> (news report, unnamed sources), <a href=\"https://openai.com/index/joint-statement-recent-advances-cryptography/\">OpenAI, joint statement with Anthropic</a> (the companies themselves)",
+   "fig": null
+  },
+  {
+   "kicker": "Google DeepMind",
+   "headline": "DeepMind had AI rewrite 27,939 math papers as checkable code",
+   "teaser_title": "DeepMind turned 27,939 papers into code a computer can check.",
+   "teaser_line": "Why 1,109 \"refuted\" flags are leads, not findings.",
+   "paragraphs": [
+    "<strong>Google DeepMind.</strong> DeepMind quietly posted a collection on GitHub called Formal Papers. It holds AI-written versions of published math and computer science papers in Lean, a programming language where a computer checks every step of an argument. An independent count by the news site i10X found 27,939 papers spread over 42 repositories, almost all of them made by Gemini 4. DeepMind's own page says the work was \"generated autonomously by AI systems\" and that it expects mistakes.",
+    "The headline number that spread online is 1,109 papers, or 4.0 percent, that carry a section called \"Refuted Key Results.\" That sounds like AI catching bad science, but DeepMind says the flags often come from missing assumptions or translation slips by the AI, and should not be read as errors in the original papers. A proof in Lean only shows that the AI's version of the claim follows from the AI's definitions. i10X also found that for about 24 percent of the flagged papers (219 of the 920 it could compare), the authors had already posted a newer version than the one the AI used."
+   ],
+   "means": "This is a pattern you will see more: a strict checker handles the logic, and a human confirms the AI understood the assignment. Any time AI drafts something you are accountable for, such as a case study summary or a client report, the check that matters is whether it matched your source. A flag from a machine is where your review starts, not where it ends. That is our reading.",
+   "clip": "Ask an AI to summarize a case study or article you have read. Then reply: \"List every claim in your summary, and quote the line from the source that supports each one. Mark any claim you cannot support.\" Check three of the quotes yourself.",
+   "deeper": [
+    "i10X says every entry is marked \"agent-reviewed\" and that the authors were not contacted for any of them, so no human review is recorded.",
+    "Posts online called it \"every era of math.\" i10X found the oldest formalized paper is from 2004, and 94 percent date from 2020 or later.",
+    "DeepMind says no file contains a \"sorry,\" Lean's placeholder for an unfinished step, and it only used papers under open licenses.",
+    "DeepMind has not said how it chose the papers or how much computing it took. We read the GitHub page and the i10X report. We did not run any Lean code."
+   ],
+   "sources": "<a href=\"https://github.com/google-deepmind/formal-papers\">DeepMind, Formal Papers on GitHub</a> (the company itself), <a href=\"https://i10x.ai/news/deepmind-formal-papers-lean-4-gemini-4-27939-papers-refuted-results\">i10X News</a> (independent count and analysis)",
+   "fig": {
+    "title": "Fig. 1. Share of formalized papers flagged with \"Refuted Key Results\" (a count, not a score)",
+    "rows": [
+     {
+      "label": "Math papers",
+      "value": "2.1%",
+      "pct": 26.25,
+      "hi": false
+     },
+     {
+      "label": "All papers",
+      "value": "4.0%",
+      "pct": 50,
+      "hi": true
+     },
+     {
+      "label": "Computer science",
+      "value": "5.9%",
+      "pct": 73.75,
+      "hi": false
+     }
+    ],
+    "note": "Counted by i10X from DeepMind's files on December 5, not by DeepMind or an independent lab. One zero-based scale from 0 to 8 percent. A flag is a lead for a person to check, not a proven error."
+   }
+  },
+  {
+   "kicker": "YouTube",
+   "headline": "YouTube stops paying subscription money to fully AI songs",
+   "teaser_title": "YouTube will stop paying subscription money to fully AI songs.",
+   "teaser_line": "A rule to know before you use AI music in a campaign.",
+   "paragraphs": [
+    "<strong>YouTube.</strong> On December 4, YouTube announced three changes for music. Tracks that are fully AI-generated will be left out of subscription payouts, the shared pool of money from paid music subscribers that goes to artists. A new tool will scan for AI voices that imitate a singer's voice, and artists who opt in can ask for those videos to be removed or leave them up. YouTube also says it is reducing how often low-quality AI tracks are recommended, and it labels songs where AI played a big part.",
+    "YouTube is not banning AI music. Axios reports that fully AI tracks can still earn ad money, and a YouTube executive said using AI as a helper should not cost a creator revenue or recommendations. Other services are tougher. Axios says Tidal will ban fully AI-generated music starting December 9, while Spotify and Deezer use labels and limits on recommendations. The new voice tool does not yet let artists earn money from what it finds."
+   ],
+   "means": "Platforms now treat \"fully AI\" and \"AI-assisted\" differently, and the rules vary by site. If you use AI music or a synthetic voice in a campaign, a brand video or a client mockup, check each platform's rule before you post, and never imitate a real singer's voice. Saying exactly how you used AI protects your brand. That is our reading.",
+   "clip": "Write a three-line checklist for any AI audio you might use: which tool made it, what its license allows, and what the platform where you will post it says about AI music.",
+   "deeper": [
+    "YouTube says its voice detection builds on Content ID, a tool it launched nearly 20 years ago that lets rights holders control and earn from their music.",
+    "The YouTube post quotes Universal Music Group welcoming the change. That is one side of the industry, and we did not look for artist reactions.",
+    "Axios says Spotify's 1,000-stream royalty threshold is meant to block monetizing AI-made tracks. That figure is Spotify's, relayed by Axios.",
+    "We read YouTube's post and the Axios story. We found no independent test of how well the voice detection works."
+   ],
+   "sources": "<a href=\"https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/\">YouTube blog</a> (the company itself), <a href=\"https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections\">Axios</a> (news report with a YouTube interview)",
+   "fig": null
+  }
+ ],
+ "newai": [
+  {
+   "tags": [
+    "MiniMax",
+    "Language model",
+    "This week"
+   ],
+   "title": "MiniMax M4 is a huge, low-priced model, with open weights promised",
+   "paragraphs": [
+    "MiniMax, a Chinese AI company, released M4 this week. It says the model has 2.74 trillion total parameters (the numbers a model learns), handles text and images, and reads up to 1 million tokens of context at once. API pricing is $0.80 per million input tokens and $3.10 per million output tokens. MiniMax says it will release the model's weights, which lets others download and run it, within a few weeks, after safety checks. VentureBeat says it posts the top open-weight score on 27 of 30 benchmarks in MiniMax's report, at roughly a third to a twelfth of the output price of leading Western models.",
+    "On SWE-Marathon v1.2, a test of long software tasks, MiniMax reports M4 at 44.0, against 72.5 for Opus 5.5 and 58.3 for Gemini 4 Neon (vendor-reported, as tabulated by VentureBeat). MiniMax itself says a \"substantial gap\" remains to the best overseas models.",
+    "<strong>Who can use it:</strong> developers, through the API or MiniMax's own coding app. <strong>Good for:</strong> cheap, high-volume work where being top of the chart is not essential. <strong>For marketers:</strong> it is a useful reminder that price and quality now vary a lot between models. Check where your data goes before pasting anything private into a tool from any company. We have not tried it."
+   ],
+   "sources": "<a href=\"https://www.minimax.io/blog/m4\">MiniMax announcement</a> (the company itself, vendor-reported), <a href=\"https://venturebeat.com/ai/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come\">VentureBeat</a> (news report)"
+  }
+ ],
+ "connectors_label": "Connectors",
+ "connectors": [
+  {
+   "tags": [
+    "Notion",
+    "Meeting notes"
+   ],
+   "title": "Notion adds a built-in meeting notetaker",
+   "paragraphs": [
+    "On December 1, Notion, a notes and project workspace app, introduced Notion Notetaker. It transcribes a call and writes a summary with action items, works with common video-call tools, and can start on its own when synced to a calendar. On Zoom and Google Meet it labels who said what. Notion says the notes then live next to tasks and docs, and that AI agents connected to Notion can use them as context. Workspace owners can set consent notices, where notes are saved and how long transcripts are kept.",
+    "<strong>How you might use it:</strong> for a campaign kickoff or a client check-in, a notetaker can capture the action items, and any AI chat tool can then turn them into a task list. Tell everyone on the call before you record. We did not find the plan or price, so check Notion's own page first. If you do not use Notion, many video-call and notes apps offer similar summaries. We have not tried it."
+   ],
+   "sources": "<a href=\"https://www.notion.com/releases/2026-12-01\">Notion release notes</a> (the company itself)"
+  },
+  {
+   "tags": [
+    "Tip",
+    "Context"
+   ],
+   "title": "Tip: ask the AI to read first, then draft",
+   "paragraphs": [
+    "No other verified connector news today. Here is a small habit for any AI tool that can read a file you share with it. Before a writing task, say: \"Read [the document or file] first. Tell me in three bullets what you found, then draft.\" You catch a wrong file before it shapes the draft. It takes about two minutes."
+   ],
+   "sources": "Our own suggestion, not a news item."
+  }
+ ],
+ "worth": null,
+ "prompt": {
+  "title": "Tell the AI to stay in scope",
+  "intro": "Anthropic's prompting guide warns that some Claude models can do more than you asked, such as adding extra files or flexibility nobody requested. Its fix is to say plainly to make only the changes that are directly requested. That advice is written for coding. Using it for marketing writing edits is our adaptation. Earlier prompts asked for more detail. This one fences the edges so you stay in charge.",
+  "weak": "Make my campaign brief better.",
+  "strong": "Here is one paragraph from a campaign brief for [brand or product]:\n[Paste your paragraph]\n\nTask: tighten the wording of this one paragraph. Nothing else.\n\nStay in scope:\n- Change only the wording of this paragraph.\n- Do not add claims, numbers, product features or results that are not in the text I pasted.\n- Do not touch any other part of the brief.\n- If you notice something else worth changing, list it in one line at the end under \"Noticed, not changed,\" and wait for me to say yes.\n\nGive me the new paragraph first. Then list exactly what you changed.",
+  "why": [
+   {
+    "title": "One job",
+    "text": "\"Tighten this one paragraph\" names the task, so the AI has no reason to rewrite your whole brief."
+   },
+   {
+    "title": "No invented facts",
+    "text": "Banning new numbers and features keeps the brief true. A made-up claim can end up in an ad."
+   },
+   {
+    "title": "A parking spot for extras",
+    "text": "\"Noticed, not changed\" lets the AI share extra ideas without acting on them. You decide."
+   },
+   {
+    "title": "A receipt",
+    "text": "The list of changes lets you check the edit in seconds instead of comparing line by line."
+   }
+  ],
+  "try": "Pick one paragraph from a campaign brief or a social post you are working on. Run the weak prompt, then the strong one, in any AI chat tool. Count how many facts in the weak answer were not in your original text. Then check that the strong answer's change list matches what actually changed. About 5 minutes.",
+  "sources": "<a href=\"https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices\">Anthropic, Prompting best practices</a> (the \"Overeagerness\" section, which is about coding). The campaign wording is our adaptation."
+ },
+ "brief": [
+  {
+   "name": "Tidal",
+   "text": "Tidal said last month it will ban fully AI-generated music starting December 9, according to Axios, which is a stricter rule than YouTube's.",
+   "sources": "<a href=\"https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections\">Axios</a> (one outlet)"
+  },
+  {
+   "name": "Anything",
+   "text": "The AI app-builder startup Anything is shutting down. Its editor goes offline December 11, hosted apps go offline January 4, and users have until March 4 to export their work, TechCrunch reports. Lesson: keep a backup of anything you build on a platform.",
+   "sources": "<a href=\"https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/\">TechCrunch</a> (one outlet)"
+  },
+  {
+   "name": "Pangram",
+   "text": "The CEO of the AI-text detector Pangram says it should not be treated as infallible, and that text mixing human and AI writing is its weakest spot, per TechCrunch. Do not rely on a detector score alone.",
+   "sources": "<a href=\"https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/\">TechCrunch</a> (one outlet)"
+  }
+ ],
+ "quiz": null,
+ "subject_hook": "The NSA screens AI models, YouTube's AI music rule",
+ "subtitle": "Axios reports the NSA is screening unreleased AI models as OpenAI and Anthropic speed up their move to new encryption, DeepMind turns 27,939 papers into checkable code, and YouTube stops paying subscription money to fully AI songs.",
+ "your_turn": "Would you quote a news claim that rests only on unnamed sources in a client deck or a brand post?",
+ "prev_url": "https://luiss-newsletter.beehiiv.com/p/luis-s-ai-brief-december-4-2026",
+ "prev_label": "Read Friday's issue",
+ "interactive_url": "",
+ "slug": ""
+}
