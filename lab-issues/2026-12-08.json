@@ -1,0 +1,253 @@
+{
+ "vol": 1,
+ "no": 25,
+ "date_long": "Tuesday, December 8, 2026",
+ "tiles": [
+  {
+   "label": "Lead story",
+   "title": "Ads inside AI answers are forecast to more than double next year.",
+   "line": "What WPP Media's new numbers mean for marketers."
+  },
+  {
+   "label": "Story 2",
+   "title": "Employers say they may be rejecting real applicants as \"AI.\"",
+   "line": "Why specific details beat generic writing."
+  },
+  {
+   "label": "Story 3",
+   "title": "Four tech firms pledge to let your AI setup move with you.",
+   "line": "A promise so far, with no deadline."
+  },
+  {
+   "label": "Skill of the day",
+   "title": "Write a handoff note before you start a fresh chat.",
+   "line": "A copy-ready prompt for long AI chats."
+  }
+ ],
+ "stories": [
+  {
+   "kicker": "WPP Media",
+   "headline": "The AI answer is becoming a place to buy ads",
+   "teaser_title": "Ads inside AI answers are forecast to more than double next year.",
+   "teaser_line": "What WPP Media's new numbers mean for marketers.",
+   "hero": {
+    "headline": "The AI answer is becoming a place to buy ads",
+    "svg": "<svg viewBox=\"0 0 320 240\" role=\"img\" aria-label=\"Illustration of a chat answer card with a small lime box marked Ad inside it, above three rising bars.\">\n          <rect x=\"14\" y=\"14\" width=\"292\" height=\"212\" rx=\"22\" fill=\"rgba(255,255,255,.07)\" stroke=\"rgba(255,255,255,.3)\" stroke-width=\"1.5\"/>\n          <rect x=\"36\" y=\"34\" width=\"178\" height=\"98\" rx=\"16\" fill=\"rgba(255,255,255,.18)\"/>\n          <rect x=\"52\" y=\"52\" width=\"138\" height=\"8\" rx=\"4\" fill=\"#fff\"/>\n          <rect x=\"52\" y=\"70\" width=\"110\" height=\"8\" rx=\"4\" fill=\"rgba(255,255,255,.6)\"/>\n          <rect x=\"52\" y=\"92\" width=\"64\" height=\"26\" rx=\"8\" fill=\"#C6F432\"/>\n          <text x=\"84\" y=\"110\" text-anchor=\"middle\" fill=\"#0B0B0F\" font-family=\"Figtree,Arial,sans-serif\" font-size=\"13\" font-weight=\"800\">Ad</text>\n          <rect x=\"150\" y=\"170\" width=\"30\" height=\"24\" rx=\"6\" fill=\"#FF6B5E\"/>\n          <rect x=\"194\" y=\"142\" width=\"30\" height=\"52\" rx=\"6\" fill=\"#FF6B5E\"/>\n          <rect x=\"238\" y=\"58\" width=\"30\" height=\"136\" rx=\"6\" fill=\"#FFB020\"/>\n          <text x=\"160\" y=\"214\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Figtree,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\">answers, now with a price</text>\n        </svg>",
+    "stats": [
+     {
+      "value": "11%",
+      "label": "Forecast growth in global ad revenue for 2026, excluding US political ads (WPP Media)"
+     },
+     {
+      "value": "$9.8B",
+      "label": "Forecast generative search ad revenue, 2026"
+     },
+     {
+      "value": "$22.9B",
+      "label": "Same forecast for 2027"
+     }
+    ]
+   },
+   "paragraphs": [
+    "<strong>WPP Media.</strong> The ad-buying group published its year-end forecast on December 7. It now expects global ad revenue to grow 11% in 2026, up from the 8.9% it predicted in June, and 8.5% in 2027. PPC Land, citing a trade account of the full client report, puts the 2026 total near $1.31 trillion. The part to watch is generative search, meaning ads tied to AI-written answers. WPP Media sees it at $9.8 billion this year, $22.9 billion next year and more than $120 billion in 2030.",
+    "AI is still a small slice. By PPC Land's math, generative search is about 3.5% of all search advertising in 2026. Social media is far bigger: WPP Media forecasts $453.9 billion this year, up 21.5%, or about a third of all ad revenue. It also expects social growth to slow from 2027 as regulation builds. These are forecasts from a company that buys ads for a living, not measured results."
+   ],
+   "means": "If you plan media or advertising, build two skills side by side: social, where most of the growth money is now, and how brands show up inside AI answers, which is growing fastest from a small base. When you present a forecast like this to a client or manager, giving both the size and the growth rate shows you read past the headline. That is our reading.",
+   "clip": "Ask an AI assistant to recommend a product in a category you know well. Note which brands it names and which sources it cites. Write two lines on how a brand left off the list could earn a mention.",
+   "deeper": [
+    "WPP's June forecast had 2026 generative search at $5.2 billion, according to PPC Land, so the new figure is nearly double that.",
+    "WPP Media expects retail media (ads sold by retailers) to pass TV and audio combined in 2027.",
+    "Total TV is forecast to be flat in 2026 at $174.7 billion, with streaming up 16.5% and traditional TV down 6.9%.",
+    "PPC Land notes that creator fees for branded content and agency fees are not counted in these totals. The full report is for WPP clients, and we did not read it."
+   ],
+   "sources": "<a href=\"https://www.wppmedia.com/news/report-this-year-next-year-end-of-year-2026\">WPP Media announcement</a> (the company itself, forecast), <a href=\"https://ppc.land/ad-market-beats-forecasts-again-as-wpp-media-lifts-2026-growth-to-11/\">PPC Land</a> (trade news analysis)",
+   "fig": {
+    "title": "Fig. 1. Forecast generative search ad revenue, billions of dollars",
+    "rows": [
+     {
+      "label": "2026",
+      "value": "$9.8B",
+      "pct": 8.2,
+      "hi": false
+     },
+     {
+      "label": "2027",
+      "value": "$22.9B",
+      "pct": 19.1,
+      "hi": false
+     },
+     {
+      "label": "2030",
+      "value": "$120B+",
+      "pct": 100,
+      "hi": true
+     }
+    ],
+    "note": "Vendor-reported forecast by WPP Media. Zero-based scale from 0 to 120. The 2030 figure is \"more than $120 billion.\""
+   }
+  },
+  {
+   "kicker": "Greenhouse",
+   "headline": "Real applicants are getting mistaken for AI",
+   "teaser_title": "Employers say they may be rejecting real applicants as \"AI.\"",
+   "teaser_line": "Why specific details beat generic writing.",
+   "paragraphs": [
+    "<strong>Greenhouse.</strong> This one is a few weeks old but new to this brief. Greenhouse, a company that sells hiring software, surveyed 1,347 hiring managers and recruiters, 568 of them in the US, from September 24 to October 12. It says 90% of US employers believe they have turned away real candidates because an application looked fake or AI-written. Fast Company reported on December 3 that the figure for the UK and Ireland was 89%. This measures what employers believe, not how often it was proven.",
+    "Applicants are reacting. In a separate Greenhouse report on more than 2,800 job seekers in five countries, Fast Company says 60% had changed or considered changing how they write so they would not sound like AI, and 39% had rewritten an application for that reason. Employers are changing too: Greenhouse says 86% have adjusted hiring because of fake or AI applications, and 57% of that group added another human interview."
+   ],
+   "means": "The lesson reaches past hiring: writing that sounds generic now gets read as AI. For brand copy, a specific detail only your team could know, such as a real customer moment or what you tested and changed, is harder to mistake for filler. Expect readers to trust specifics more than polish. That is our reading.",
+   "clip": "Open your latest social post or campaign email. Underline every sentence a competitor could publish unchanged. Replace two of them with a specific detail about your product or a real customer.",
+   "deeper": [
+    "Greenhouse says 81% of employers in its multi-country sample saw applicants try new ways to get past screening.",
+    "In the UK and Ireland, Fast Company reports that 55% of employers saw applicants claim skills they do not have.",
+    "Greenhouse also says 52% of employers already use AI interviews.",
+    "Greenhouse sells hiring tools, so it has a stake in this topic. We found no independent study that tests how often real applicants are wrongly flagged."
+   ],
+   "sources": "<a href=\"https://finance.yahoo.com/technology/ai/articles/nine-ten-employers-believe-theyve-120000552.html\">Greenhouse press release</a> (the company itself, vendor-reported), <a href=\"https://www.fastcompany.com/91651591/employers-are-rejecting-real-candidates-because-they-think-their-applications-are-ai-generated\">Fast Company</a> (news report)",
+   "fig": {
+    "title": "Fig. 2. Job seekers changing their writing to avoid sounding like AI (percent)",
+    "rows": [
+     {
+      "label": "Changed or considered it",
+      "value": "60%",
+      "pct": 60,
+      "hi": false
+     },
+     {
+      "label": "Rewrote an application",
+      "value": "39%",
+      "pct": 39,
+      "hi": true
+     }
+    ],
+    "note": "Vendor-reported by Greenhouse, as cited by Fast Company. Zero-based scale from 0 to 100."
+   }
+  },
+  {
+   "kicker": "Interoperable Context",
+   "headline": "Your AI setup may one day move with you",
+   "teaser_title": "Four tech firms pledge to let your AI setup move with you.",
+   "teaser_line": "A promise so far, with no deadline.",
+   "paragraphs": [
+    "<strong>Interoperable Context.</strong> On December 7, OpenAI, Microsoft, Nvidia and Notion published an open letter and started a working group with that name. The goal is that the material you give one AI agent (software that carries out multi-step tasks) can be used by another. That includes shared reference libraries, written instructions, skills, plugins and documents an agent creates.",
+    "The limits matter. The letter says chat history, memories and personalization may stay inside each product. It names four existing standards to build on, including MCP, the common plug that lets assistants connect to apps. SiliconANGLE points out that Anthropic, which created MCP and the Agent Skills format, is not in the group. The letter gives no deadline, and no new product came with it."
+   ],
+   "means": "Switching tools should get easier for the instructions you write down, and not for what a chatbot quietly remembers. So write your brand and writing preferences down. For marketers, this is also a brand story: companies are competing to look open. Judge them by what ships. That is our reading.",
+   "clip": "Start a note called \"How our brand writes.\" Add five lines: tone, length, words to avoid, who usually reads it and one sample sentence. Paste it into any AI chat tool you use.",
+   "deeper": [
+    "The four standards named are MCP, AGENTS.md, Agent Skills and Agent Plugins.",
+    "SiliconANGLE says Microsoft and OpenAI created the Agent Plugins format.",
+    "The letter also says providers may need to protect private information about their models and systems.",
+    "The letter invites others to join. Google is not among the four listed."
+   ],
+   "sources": "<a href=\"https://interoperable-context.org/letter\">The open letter</a> (the companies themselves), <a href=\"https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/\">SiliconANGLE</a> (news report)",
+   "fig": null
+  }
+ ],
+ "newai": [
+  {
+   "tags": [
+    "ElevenLabs",
+    "Audio and video",
+    "Dec 7"
+   ],
+   "title": "AI voiceovers can now sound like they are somewhere",
+   "paragraphs": [
+    "ElevenLabs, an AI voice and audio company, added Audio Effects, which make a generated voice sound like a phone call or radio, add background noise such as a cafe or rain, and set the room size and distance. The same day it added a video timeline to Flows, its visual workspace, where an agent can assemble an edit from a written description.",
+    "<strong>Who can use it:</strong> ElevenCreative users. The posts do not state plans or prices. <strong>Good for:</strong> radio spot mockups, ad storyboards and social video drafts. <strong>Watch out:</strong> label AI audio, check the license, and never imitate a real person's voice. We have not tried it."
+   ],
+   "sources": "<a href=\"https://elevenlabs.io/blog/introducing-audio-effects\">ElevenLabs on Audio Effects</a>, <a href=\"https://elevenlabs.io/blog/whats-new-in-flows\">ElevenLabs on Flows</a> (the company itself)"
+  },
+  {
+   "tags": [
+    "Cohere",
+    "Speech to text",
+    "Open"
+   ],
+   "title": "Transcribe 2 turns speech into text, with a small version for your own device",
+   "paragraphs": [
+    "Cohere released an updated open transcription model and a smaller Nano version with 450 million parameters that can run on consumer hardware. It adds word-level timestamps, language detection, and a choice between word-for-word and cleaned-up text. Cohere says it ranks first among open models on a public speech leaderboard (vendor-reported).",
+    "<strong>Who can use it:</strong> mostly developers and people comfortable running models. <strong>Good for:</strong> customer interview notes and video captions. Ask permission before you record anyone."
+   ],
+   "sources": "<a href=\"https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/\">TechCrunch</a> (news report)"
+  }
+ ],
+ "connectors_label": "Connectors",
+ "connectors": [
+  {
+   "tags": [
+    "Claude",
+    "Deadline"
+   ],
+   "title": "Old Claude Design projects need moving by December 14",
+   "paragraphs": [
+    "Claude Design, Anthropic's tool for making mockups and visual designs, now lives inside the Claude app as a type of artifact, on every plan. The separate site at claude.ai/design closes on December 14. For each project you want to keep, choose \"Move to Claude\" (rolling out to paid plans in stages) or download it as a ZIP file. Chats and comments do not come along either way, and a move cannot be undone.",
+    "<strong>How you might use it:</strong> if you or your team made mockups or campaign drafts on the old site, check them this week and save anything you care about. Copy out any useful comments first. It takes about five minutes. If you never used Claude Design, there is nothing to do."
+   ],
+   "sources": "<a href=\"https://claude.com/changelog/claude-design-has-moved-into-claude\">Claude changelog, Claude Design</a> (the company itself, December 1)"
+  },
+  {
+   "tags": [
+    "Tip",
+    "Email"
+   ],
+   "title": "Tip: ask for a status list, not a reply",
+   "paragraphs": [
+    "Some AI assistants can search an email inbox through a connector. If yours can, try: \"Search the last two weeks for replies about [topic]. List who wrote, the date and what they asked of me. Do not draft or send anything.\" If it cannot, paste the email thread into any AI chat tool and ask for the same list. Check two rows against your inbox before you rely on it."
+   ],
+   "sources": "Our own suggestion, not a news item."
+  }
+ ],
+ "worth": null,
+ "prompt": {
+  "title": "Write a handoff note, then start a fresh chat",
+  "intro": "Long chats pile up old drafts and dropped ideas. Anthropic's prompting guide, writing about long coding tasks, says its models can save their state and continue in a fresh context window (the AI's working memory). Doing the same for a campaign brief or content calendar is our adaptation.",
+  "weak": "Summarize our chat.",
+  "strong": "We are moving this work to a new chat. Write a handoff note that someone with no memory of this conversation could follow.\n\nUse these headings:\n1. Goal: what I am trying to make and who it is for.\n2. Facts to keep: only facts I gave you or confirmed.\n3. Decisions made: what we settled, and why.\n4. Rejected: ideas I turned down, so they do not come back.\n5. Current draft: the latest full version, word for word.\n6. Next step: the one thing to do first.\n\nMark anything you are unsure about as UNCONFIRMED. Keep everything except the current draft under [number] words.",
+  "why": [
+   {
+    "title": "A reader with no memory",
+    "text": "It tells the AI the next chat knows nothing, so it spells things out instead of using shorthand."
+   },
+   {
+    "title": "Facts kept apart",
+    "text": "Only confirmed facts go in, and doubts are marked, so a guess does not harden into truth."
+   },
+   {
+    "title": "Dead ideas stay dead",
+    "text": "The \"Rejected\" list stops the new chat from suggesting what you already turned down."
+   },
+   {
+    "title": "A clear first move",
+    "text": "The exact draft and one next step let the new chat start working right away."
+   }
+  ],
+  "try": "Find a long AI chat about a campaign brief, a content calendar or a social post audit. Run the strong prompt in any AI chat tool, check the facts, then paste the note into a new chat and ask for the next step. Note anything the new chat still had to ask you. About 5 minutes.",
+  "sources": "<a href=\"https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices\">Anthropic, Prompting best practices</a> (the long-horizon reasoning section, which is about agent tasks). The headings and the marketing use are our adaptation."
+ },
+ "brief": [
+  {
+   "name": "DoorDash",
+   "text": "A November breach, which DoorDash says involved AI tools, exposed more than 273 million email addresses along with names, phone numbers and addresses. Be wary of delivery-themed messages.",
+   "sources": "<a href=\"https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/\">TechCrunch</a>, <a href=\"https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992\">The Register</a>"
+  },
+  {
+   "name": "Suno",
+   "text": "Yesterday's issue covered new platform rules for AI music. What is new: Suno plans a label showing some human involvement, which could cover multi-prompt songs even if AI made all the music. Platforms have not promised to accept it.",
+   "sources": "<a href=\"https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/\">TechCrunch</a> (one outlet)"
+  },
+  {
+   "name": "Anthropic",
+   "text": "Claude Tag, Anthropic's Claude assistant inside Slack, can now get read-only access to GitHub, so people on Team and Enterprise plans can ask about code without Claude changing it.",
+   "sources": "<a href=\"https://claude.com/changelog/claude-tag-read-only-github-access\">Claude changelog</a> (the company itself)"
+  }
+ ],
+ "quiz": null,
+ "subject_hook": "Ads inside AI answers, real applicants flagged as AI",
+ "subtitle": "WPP Media forecasts that ads inside AI answers will more than double next year, employers say they may be rejecting real applicants as AI, and four tech firms pledge to make AI setups portable.",
+ "your_turn": "Would your brand pay to appear inside AI-written answers next year, or wait for proof it works?",
+ "prev_url": "https://luiss-newsletter.beehiiv.com/p/luis-s-ai-brief-december-7-2026",
+ "prev_label": "Read yesterday's issue",
+ "interactive_url": "",
+ "slug": ""
+}
