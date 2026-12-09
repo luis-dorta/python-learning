@@ -1,0 +1,259 @@
+{
+ "vol": 1,
+ "no": 26,
+ "date_long": "Wednesday, December 9, 2026",
+ "tiles": [
+  {
+   "label": "Lead story",
+   "title": "Google's new image model can edit one object and leave the rest alone.",
+   "line": "What Nano Banana 3 means for marketing and design work."
+  },
+  {
+   "label": "Story 2",
+   "title": "Canva's new AI builds whole projects you can still edit.",
+   "line": "Cora arrives after a costly first try."
+  },
+  {
+   "label": "Story 3. Update",
+   "title": "Microsoft asks Congress for AI safety law. Anthropic fences off code breaking.",
+   "line": "What is new since our December 1 and 3 encryption stories."
+  },
+  {
+   "label": "Skill of the day",
+   "title": "Name the format and the columns you want back.",
+   "line": "A copy-ready prompt for comparing options side by side."
+  }
+ ],
+ "stories": [
+  {
+   "kicker": "Google",
+   "headline": "Edit one thing in a picture, not the whole picture",
+   "teaser_title": "Google's new image model can edit one object and leave the rest alone.",
+   "teaser_line": "What Nano Banana 3 means for marketing and design work.",
+   "hero": {
+    "headline": "Edit one thing in a picture, not the whole picture",
+    "svg": "<svg viewBox=\"0 0 320 240\" role=\"img\" aria-label=\"Illustration of a flat picture splitting into three stacked layers: a background, a shape and a text bar, with a lime selection box around the shape.\">\n          <rect x=\"14\" y=\"14\" width=\"292\" height=\"212\" rx=\"22\" fill=\"rgba(255,255,255,.07)\" stroke=\"rgba(255,255,255,.3)\" stroke-width=\"1.5\"/>\n          <polygon points=\"60,96 150,70 260,96 170,122\" fill=\"rgba(0,163,224,.55)\" stroke=\"rgba(255,255,255,.6)\" stroke-width=\"1.5\"/>\n          <polygon points=\"60,128 150,102 260,128 170,154\" fill=\"rgba(255,176,32,.6)\" stroke=\"rgba(255,255,255,.6)\" stroke-width=\"1.5\"/>\n          <polygon points=\"60,160 150,134 260,160 170,186\" fill=\"rgba(255,107,94,.7)\" stroke=\"rgba(255,255,255,.6)\" stroke-width=\"1.5\"/>\n          <circle cx=\"160\" cy=\"128\" r=\"16\" fill=\"#fff\"/>\n          <rect x=\"136\" y=\"104\" width=\"48\" height=\"48\" rx=\"8\" fill=\"none\" stroke=\"#C6F432\" stroke-width=\"3\" stroke-dasharray=\"7 5\"/>\n          <rect x=\"36\" y=\"34\" width=\"86\" height=\"10\" rx=\"5\" fill=\"#fff\"/>\n          <rect x=\"36\" y=\"52\" width=\"58\" height=\"8\" rx=\"4\" fill=\"rgba(255,255,255,.6)\"/>\n          <text x=\"160\" y=\"214\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Figtree,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\">pick a layer, change only that</text>\n        </svg>",
+    "stats": [
+     {
+      "value": "8K",
+      "label": "Largest upscale option, from native 1K or 2K output (Google)"
+     },
+     {
+      "value": "$30",
+      "label": "Per million image output tokens in the API, reported unchanged (Computing.net)"
+     },
+     {
+      "value": "30%",
+      "label": "Faster 4K renders, says partner Pixelcut (vendor-reported)"
+     }
+    ]
+   },
+   "paragraphs": [
+    "<strong>Google.</strong> On December 8, Google released Nano Banana 3, its newest image model. The big idea is control. You tap, doodle or describe one object and change only that, while the rest of the scene stays put. It can also split a flat image into layers for the background, objects and text, and it fills in what each piece was hiding. Other new tools include transparent backgrounds, recoloring with an exact hex code, and restyling text by naming a font.",
+    "Access depends on the product. Google says you can start in the Gemini app, Google AI Studio and Flow, with Adobe, Figma Weave, Comfy and Unreal Engine integrations rolling out. Computing.net adds that Google AI Pro and Ultra subscribers get it in Docs, Slides and Drive, and that every image carries an invisible SynthID watermark plus C2PA content credentials. The praise from partners in Google's post is marketing. We have not tested the model, and Google says features vary by app."
+   ],
+   "means": "In marketing, the slow part of design is often revision: swap a headline, shift a product color, resize for another platform. A model that changes only what you point at can shorten those rounds. It also rewards people who can describe design exactly, with hex codes, font names and clear layout words. Check each tool's labeling rules before you publish AI-made visuals. That is our reading.",
+   "clip": "Take one flat graphic, such as a social post image or a product banner. In the Gemini app (Google's AI assistant) or any image tool that can edit a single object, ask it to recolor one object with a hex code from your brand palette and keep everything else unchanged. Compare with the original and write down anything that shifted.",
+   "deeper": [
+    "Computing.net reports the Gemini app now gives free and Plus users up to four images per prompt, and Pro and Ultra users up to 10.",
+    "In the API or Flow, you can ask for SVG files, which keep text editable and let shadows and reflections react to the scene (Google).",
+    "Computing.net notes Google no longer uses Gemini lineage names for this model and describes it as built on Gemini's core intelligence.",
+    "Google says it is working with Zaha Hadid Architects and designer Temi Coker, but shows no results from that work yet."
+   ],
+   "sources": "<a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/\">Google announcement</a> (the company itself, vendor-reported), <a href=\"https://computing.net/google-launches-nano-banana-3-with-layers-transparency-and-unchanged-api-pricing/\">Computing.net</a> (news report)",
+   "fig": {
+    "title": "Fig. 1. Image size options, in K (thousands of pixels)",
+    "rows": [
+     {
+      "label": "Native 1K",
+      "value": "1K",
+      "pct": 12.5,
+      "hi": false
+     },
+     {
+      "label": "Native 2K",
+      "value": "2K",
+      "pct": 25,
+      "hi": false
+     },
+     {
+      "label": "Upscale",
+      "value": "4K",
+      "pct": 50,
+      "hi": false
+     },
+     {
+      "label": "Upscale",
+      "value": "8K",
+      "pct": 100,
+      "hi": true
+     }
+    ],
+    "note": "Vendor-reported by Google. Zero-based scale from 0 to 8. Native output is 1K and 2K, with upscaling to 4K and 8K."
+   }
+  },
+  {
+   "kicker": "Canva",
+   "headline": "Canva bets on one AI that builds the whole project",
+   "teaser_title": "Canva's new AI builds whole projects you can still edit.",
+   "teaser_line": "Cora arrives after a costly first try.",
+   "paragraphs": [
+    "<strong>Canva.</strong> On December 8, Canva introduced Cora, an AI assistant that works inside its editor. Instead of making one picture, it takes on a whole job, such as a campaign, a week of social posts, a resume or a website, and Canva says everything it makes stays fully editable. Canva says Cora uses a team's Canva Brand Kit and context from connected apps such as Slack, Gmail and Zoom, and can keep working in the background. It has three levels: Standard, Premium and Ultra.",
+    "The backstory matters. Fast Company reports that usage of Canva AI 2.0 tripled after its April launch, the cost became too high, and Canva halted it in August. In November, Canva restructured and affected 1,271 people, or 22% of its workforce. Canva now says Cora cuts the cost of delivering its AI by up to 95%, which it says is why it can offer Cora to free users too. Rollout details do not match. Canva's post says Free and Pro worldwide, while Fast Company says the US, UK, Canada, Australia and New Zealand first. If you use Canva, check what your account shows."
+   ],
+   "means": "Canva is a widely used design tool, and Canva says Cora reaches free users too, so it is a low-cost place to practice turning one written brief into a deck, social posts and a one-pager. That is a useful marketing skill. Two cautions. Keep your own brand voice in the words, and check what connected apps such as Gmail it can read before you turn them on. That is our reading.",
+   "clip": "In Canva, give Cora a short campaign brief: a five-slide deck and three social posts. Do not connect any apps yet. Then edit one slide by hand to confirm it really is editable. No Canva account? Ask any AI chat tool for the same deck as a slide-by-slide outline.",
+   "deeper": [
+    "Canva says Cora is one agent that understands the Canva Design Format, replacing many separate task agents, and uses frontier models plus Canva's own Craft and Brush models.",
+    "Canva says that when you start from a creator's template, the creator is paid through its Creator Fund.",
+    "Fast Company says Canva claims Cora ranks in the top three on performance tests against OpenAI and Google models. That is a company claim.",
+    "Canva's summary lists Free, Pro and Business, but its closing section says Free and Pro, with more plans \"coming soon.\" Fast Company says price effects for users are not yet disclosed."
+   ],
+   "sources": "<a href=\"https://www.canva.com/newsroom/news/cora-ai-creative-partner/\">Canva newsroom</a> (the company itself, vendor-reported), <a href=\"https://www.fastcompany.com/91652729/canva-ai-ambitions-new-agent-cora\">Fast Company</a> (news report)",
+   "fig": {
+    "title": "Fig. 2. Cost of delivering Canva's AI, index (April 2026 AI = 100)",
+    "rows": [
+     {
+      "label": "April AI",
+      "value": "100",
+      "pct": 100,
+      "hi": false
+     },
+     {
+      "label": "Cora",
+      "value": "5",
+      "pct": 5,
+      "hi": true
+     }
+    ],
+    "note": "Vendor-reported by Canva, as \"up to 95%\" cheaper, so 5 is the best case. Zero-based scale from 0 to 100."
+   }
+  },
+  {
+   "kicker": "Microsoft",
+   "headline": "Two answers to the AI code-breaking worry",
+   "teaser_title": "Microsoft asks Congress for AI safety law. Anthropic fences off code breaking.",
+   "teaser_line": "What is new since our December 1 and 3 encryption stories.",
+   "paragraphs": [
+    "<strong>Microsoft.</strong> An update to our December 1 and December 3 encryption stories. What is new: on December 8, Microsoft published a white paper and asked Congress to pass a bipartisan AI safety law in the first half of 2027. It proposes five steps: legal limits on the most dangerous AI capabilities, government testing of top models, rules that make cloud companies know who uses powerful AI, plans for AI incidents, and more international work. President Brad Smith writes that AI is \"slipping beyond our control.\" One example of an off-limits use is AI built to break encryption.",
+    "The same day, Anthropic added safeguards so users cannot use Claude to find new ways to break widely used encryption. TechCrunch says the rule is live in Mythos 5.2, Opus 5.5 and Fable 5.2, applies to everyone, and even covers Anthropic's verified security researchers. Anthropic warns it may block some legitimate math, and says fixing old cipher settings and updating code to best practices should still work. For balance, a TechCrunch explainer says the threat to today's encryption appears mostly theoretical for now."
+   ],
+   "means": "This is a proposal, not a law. Still, expect companies to be asked how they use AI, so clear, honest AI policy language is becoming a useful skill for marketing and communications teams. Microsoft also sells AI and cloud services, so it has a stake in how rules are written. That is our reading.",
+   "clip": "Write a three-sentence plain-English summary of Microsoft's five steps for a coworker with no tech background. Then pick the step you think would be hardest to carry out and say why in one line.",
+   "deeper": [
+    "Microsoft says the same week Anthropic announced a short waiting period after training a model before using it to help train the next one, and OpenAI backed new safety standards.",
+    "Microsoft suggests the most advanced AI work may need to sit closer to government labs, as nuclear research does, and says a similar approach \"should be considered.\"",
+    "TechCrunch says the New York Times reported that both Anthropic and OpenAI found a weakness in elliptic curve cryptography. Anthropic found it in October and OpenAI reproduced it in November.",
+    "CNBC says the two companies' joint statement said their findings were not an immediate threat to the public."
+   ],
+   "sources": "<a href=\"https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/\">Microsoft blog</a> (the company itself), <a href=\"https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/\">TechCrunch on the ban</a>, <a href=\"https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/\">TechCrunch explainer</a>, <a href=\"https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html\">CNBC</a>",
+   "fig": null
+  }
+ ],
+ "newai": [
+  {
+   "tags": [
+    "Google",
+    "Visual explainers",
+    "Dec 8"
+   ],
+   "title": "Turn notes into a comic that explains an idea",
+   "paragraphs": [
+    "Gemini Notebook, Google's notes and research tool, added Comics, which turns notes or ideas into a comic that tells a story or explains a core concept, using Nano Banana 3. You choose a style, language, format and length, and you can ask for changes with \"Revise.\"",
+    "<strong>Who can use it:</strong> anyone with Gemini Notebook on web or mobile. Google's post does not say whether some plans get it later, so check the app. <strong>Good for:</strong> a visual explainer of a product feature or a campaign idea. <strong>Watch out:</strong> image models can get small facts wrong, so check every panel against your notes. We have not tried it."
+   ],
+   "sources": "<a href=\"https://blog.google/innovation-and-ai/products/gemini-notebook/comic/\">Google blog</a> (the company itself, one source)"
+  },
+  {
+   "tags": [
+    "Roblox",
+    "Games",
+    "US launch"
+   ],
+   "title": "Roblox Build turns a typed idea into a basic game",
+   "paragraphs": [
+    "Roblox launched Build in the US on December 8. It lets players make a simple mobile game from a text prompt, with no coding. Roblox says more than 1.3 million players have used it to make over 300,000 games, and it plans a global release next year.",
+    "<strong>Good for:</strong> quickly testing what a game idea feels like. It makes basic games on Roblox only, so it is a sketchpad, not a full engine."
+   ],
+   "sources": "<a href=\"https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/\">TechCrunch</a> (one outlet, vendor-reported numbers)"
+  }
+ ],
+ "connectors_label": "Connectors",
+ "connectors": [
+  {
+   "tags": [
+    "Claude",
+    "Slack"
+   ],
+   "title": "Claude Tag in Slack is now generally available",
+   "paragraphs": [
+    "Claude Tag is Anthropic's Claude assistant inside Slack, the workplace chat app. Anthropic says it is now generally available on Claude Team and Enterprise plans. People can tag Claude in a channel it has been added to and hand it a task. Yesterday's issue covered its read-only GitHub option.",
+    "<strong>How you might use it:</strong> only if your team uses Slack together with a Claude Team or Enterprise plan. Check the tool's own setup page for steps. If not, you can paste a thread into any AI chat tool and ask for the same help."
+   ],
+   "sources": "<a href=\"https://claude.com/changelog/claude-tag-in-slack-is-generally-available\">Claude changelog</a> (the company itself)"
+  },
+  {
+   "tags": [
+    "Tip",
+    "Design"
+   ],
+   "title": "Tip: write the plan in a chat tool, then build in a design tool",
+   "paragraphs": [
+    "Canva says Cora works inside its own editor. We did not see it announced for Canva's connector in Claude, which lets Claude work with Canva, so treat them as separate for now. A good split: ask any AI chat tool for the audience, the one-line message and a slide-by-slide outline, then take that outline into Canva or any design tool and build from it."
+   ],
+   "sources": "<a href=\"https://www.canva.com/newsroom/news/cora-ai-creative-partner/\">Canva newsroom</a> for Cora. The tip is ours."
+  }
+ ],
+ "worth": null,
+ "prompt": {
+  "title": "Name the format and the columns you want back",
+  "intro": "Anthropic's prompting guide says to give explicit guidance when you want a specific format. Asking for a table with columns you choose is our adaptation. It makes answers easy to scan and compare.",
+  "weak": "Compare these two email marketing tools.",
+  "strong": "I am comparing [Option A], [Option B] and [Option C] to decide [the decision, for example which email marketing tool to use].\n\nPut the comparison in a table. Use one row per option. Use these columns: [Column 1, for example price], [Column 2, for example key features], [Column 3, for example risk], [Column 4, for example setup time].\n\nKeep each cell under [number] words. Use only the facts I paste below. If a fact is missing, write \"not given\" in that cell instead of guessing.\n\nAfter the table, write two sentences: which option best fits [my main goal], and the one fact I should check first.\n\nFacts:\n[Paste what you know about each option]",
+  "why": [
+   {
+    "title": "You pick the yardstick",
+    "text": "The columns are your criteria, so the AI does not decide for you what matters."
+   },
+   {
+    "title": "Side by side",
+    "text": "One row per option lines everything up, so gaps and differences jump out."
+   },
+   {
+    "title": "No guessing",
+    "text": "The \"not given\" rule stops the AI from inventing facts to fill empty cells."
+   },
+   {
+    "title": "Short, then a verdict",
+    "text": "A word limit keeps cells scannable, and the two closing sentences give a pick you can challenge."
+   }
+  ],
+  "try": "Pick a real choice from this week: two campaign concepts, two social channels or two content calendar plans. Fill in the placeholders, run the prompt in any AI chat tool, then check two cells against your own notes. Change any column that was not useful and run it again. About 5 minutes.",
+  "sources": "<a href=\"https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices\">Anthropic, Prompting best practices</a> (the section on controlling the format of responses). The table, columns and \"not given\" rule are our adaptation."
+ },
+ "brief": [
+  {
+   "name": "NYT",
+   "text": "The New York Times sued SpaceXAI, saying in its lawsuit that Grok was trained on Times articles without permission. The Times has filed similar suits against OpenAI, Microsoft and Perplexity. SpaceXAI had not responded.",
+   "sources": "<a href=\"https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/\">TechCrunch</a> (one outlet)"
+  },
+  {
+   "name": "Anthropic",
+   "text": "Claude Sonnet 4.6 left the model selector on Claude's Free, Pro, Max and Ultra plans on December 8. Claude users with an old chat that still points to it can switch to Claude Sonnet 5.5.",
+   "sources": "<a href=\"https://claude.com/changelog/claude-sonnet-4-6-leaves-the-model-selector\">Claude changelog</a> (the company itself)"
+  },
+  {
+   "name": "QuickBooks",
+   "text": "Intuit QuickBooks, the accounting software, is now a plugin in Claude, Anthropic's AI assistant, for sorting transactions, reconciling accounts and managing bills. Anthropic's note says Claude users can add it now. Check the tool's own setup page for steps.",
+   "sources": "<a href=\"https://claude.com/changelog/intuit-quickbooks-in-claude\">Claude changelog</a> (the company itself)"
+  }
+ ],
+ "quiz": null,
+ "subject_hook": "Google's one-object image edits, Canva's Cora",
+ "subtitle": "Google releases Nano Banana 3 for editing one object in an image, Canva launches Cora to build whole editable projects, and Microsoft and Anthropic respond to fears of AI code breaking.",
+ "your_turn": "Would you let an AI tool make a small edit to your brand's visuals, like a color swap, without a designer checking it first?",
+ "prev_url": "https://luiss-newsletter.beehiiv.com/p/luis-s-ai-brief-december-8-2026",
+ "prev_label": "Read yesterday's issue",
+ "interactive_url": "",
+ "slug": ""
+}
