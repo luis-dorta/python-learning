@@ -1,0 +1,293 @@
+{
+ "vol": 1,
+ "no": 27,
+ "date_long": "Thursday, December 10, 2026",
+ "tiles": [
+  {
+   "label": "Lead story",
+   "title": "Google's business AI agent is now global, and it can run on Claude.",
+   "line": "Plus \"minis,\" AI coworkers with their own email address."
+  },
+  {
+   "label": "Story 2",
+   "title": "72% of US adults say AI is moving too fast, Pew finds.",
+   "line": "What a growing trust gap means for marketers."
+  },
+  {
+   "label": "Story 3",
+   "title": "OpenAI says a typical ChatGPT query uses about a sesame seed of water.",
+   "line": "Real numbers, but the average tells a bigger story."
+  },
+  {
+   "label": "Skill of the day",
+   "title": "Name a design direction, not \"make it modern.\"",
+   "line": "A copy-ready prompt for any landing page, poster or slide."
+  }
+ ],
+ "stories": [
+  {
+   "kicker": "Google",
+   "headline": "Google's AI coworker gets its own email address",
+   "teaser_title": "Google's business AI agent is now global, and it can run on Claude.",
+   "teaser_line": "Plus \"minis,\" AI coworkers with their own email address.",
+   "hero": {
+    "headline": "Google's AI coworker gets its own email address",
+    "svg": "<svg viewBox=\"0 0 320 240\" role=\"img\" aria-label=\"Illustration of three app tiles on the left, an envelope, a document and a grid, connected to a central round agent with a lime approval gate, which connects to two small mini circles on the right.\">\n          <rect x=\"14\" y=\"14\" width=\"292\" height=\"212\" rx=\"22\" fill=\"rgba(255,255,255,.07)\" stroke=\"rgba(255,255,255,.3)\" stroke-width=\"1.5\"/>\n          <rect x=\"34\" y=\"42\" width=\"52\" height=\"42\" rx=\"10\" fill=\"rgba(255,255,255,.28)\"/>\n          <path d=\"M42 52 L60 66 L78 52\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n          <rect x=\"34\" y=\"98\" width=\"52\" height=\"42\" rx=\"10\" fill=\"rgba(255,255,255,.28)\"/>\n          <rect x=\"44\" y=\"108\" width=\"32\" height=\"5\" rx=\"2.5\" fill=\"#fff\"/><rect x=\"44\" y=\"119\" width=\"24\" height=\"5\" rx=\"2.5\" fill=\"rgba(255,255,255,.7)\"/>\n          <rect x=\"34\" y=\"154\" width=\"52\" height=\"42\" rx=\"10\" fill=\"rgba(255,255,255,.28)\"/>\n          <path d=\"M44 164 H76 M44 175 H76 M44 186 H76 M60 160 V190\" stroke=\"#fff\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/>\n          <path d=\"M92 63 L128 112 M92 119 L126 119 M92 175 L128 128\" stroke=\"rgba(255,255,255,.7)\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/>\n          <circle cx=\"160\" cy=\"120\" r=\"34\" fill=\"#FFB020\"/>\n          <circle cx=\"160\" cy=\"120\" r=\"14\" fill=\"#0B0B0F\"/>\n          <circle cx=\"160\" cy=\"120\" r=\"6\" fill=\"#C6F432\"/>\n          <rect x=\"204\" y=\"98\" width=\"10\" height=\"44\" rx=\"5\" fill=\"#C6F432\"/>\n          <path d=\"M218 120 H236\" stroke=\"rgba(255,255,255,.7)\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n          <circle cx=\"262\" cy=\"84\" r=\"20\" fill=\"#FF6B5E\"/><circle cx=\"262\" cy=\"84\" r=\"6\" fill=\"#0B0B0F\"/>\n          <circle cx=\"262\" cy=\"156\" r=\"20\" fill=\"#4C9AFF\"/><circle cx=\"262\" cy=\"156\" r=\"6\" fill=\"#0B0B0F\"/>\n          <path d=\"M238 120 L248 96 M238 120 L248 144\" stroke=\"rgba(255,255,255,.7)\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/>\n          <text x=\"160\" y=\"214\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Figtree,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\">one agent, many apps, one approval step</text>\n        </svg>",
+    "stats": [
+     {
+      "value": "20+",
+      "label": "Open-standard partner integrations Google lists for the agent (Google)"
+     },
+     {
+      "value": "2",
+      "label": "Claude models admins can opt into today, Opus 5.5 and Sonnet 5.5 (Google)"
+     },
+     {
+      "value": "Next week",
+      "label": "When OpenAI models are due in preview inside the agent (Google)"
+     }
+    ]
+   },
+   "paragraphs": [
+    "<strong>Google.</strong> On December 9, Google opened its Gemini agent for business to companies worldwide, on the web and on mobile. It is an assistant that takes a goal and works through several steps across Gmail, Docs, Sheets and other apps. In Gmail's AI Inbox, one click can start jobs like drafting replies or pulling data into Sheets. Google also previewed \"minis,\" specialized coworker agents. A team mini gets its own verified account with an address like name@agents.yourcompany.com, plus Drive storage and a calendar, and starts with zero access to private data. Google says a personal mini cannot send outside messages without your explicit approval.",
+    "The model behind a task does not have to be Google's. Google's post says admins can opt in to Anthropic's Claude Opus 5.5 and Sonnet 5.5 today, and Axios reports that OpenAI models arrive in preview next week and that the agent can pick a model for each task. Pricing is not stated in Google's posts. Axios says it will be pay-as-you-go or subscriptions with a set amount of AI use. Eligibility matters: Google's Workspace post lists Business Standard and Plus plans, and says Education accounts and personal Google One accounts are not included. Google's two posts and Axios also disagree on whether personal or team minis come first, so check what your own admin sees."
+   ],
+   "means": "The useful idea is the permission model: an AI coworker with its own identity, limited access, and a human approval gate before anything leaves the building. For a marketing team, that means deciding in advance which tasks an agent may do alone, such as pulling campaign numbers into a sheet, and which need sign-off, such as any email to customers. This is a company tool for eligible Google Workspace business plans, so a personal Gmail account will not get it. That is our reading.",
+   "clip": "Write a half-page \"job description\" for an imaginary AI coworker on your marketing team. List three things it may read, two things it may draft, and one thing it may never send without a person's approval.",
+   "deeper": [
+    "Google says its Knowledge Catalog, in preview, is \"nearly 4x more accurate,\" with up to 33% lower latency and up to 75% less token use. These are Google's own claims, with no outside test.",
+    "Safety controls Google describes: code and web browsing run in isolated sandboxes, outside tool traffic passes through a gateway for inspection, and admins can set approval rules. Custom data-loss rules are \"coming soon.\"",
+    "Creating team minis is off by default for enterprise organizations. Residency and compliance controls for regulated companies roll out in early 2027.",
+    "Google says Workspace content is not reviewed by humans or used to train its core Gemini models without permission. We read the posts, not the governance paper, and we did not test the agent."
+   ],
+   "sources": "<a href=\"https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/\">Google, Sundar Pichai post</a> (the company itself, vendor-reported), <a href=\"https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace\">Google Workspace blog</a> (the company itself), <a href=\"https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic\">Axios</a> (news report)",
+   "fig": null
+  },
+  {
+   "kicker": "Pew Research",
+   "headline": "Americans are getting more wary of AI, not less",
+   "teaser_title": "72% of US adults say AI is moving too fast, Pew finds.",
+   "teaser_line": "What a growing trust gap means for marketers.",
+   "paragraphs": [
+    "<strong>Pew Research.</strong> On December 9, Pew published a new survey of 5,273 US adults, taken October 12 to 18 with a margin of error of plus or minus 1.5 percentage points. It found that 72% now say AI is advancing too quickly, up from 63% in February. Looking 20 years out, 45% expect AI to have a negative effect on society (40% in February) and 16% a positive one. For their own lives, 36% expect a negative effect, up from 31%.",
+    "The concern is spread unevenly. Compared with Pew's 2024 survey, the share expecting AI to hurt the environment rose from 25% to 52%, and K-12 education from 34% to 51%. The share expecting a bad effect on how people do their jobs rose from 36% to 44%. Medical care is the only area where people expect more help than harm. On rules, 62% worry the government will not go far enough, versus 19% who worry it will go too far. Adults under 30 are the most negative on the environment, at 74%, about twice the rate of those 65 and older."
+   ],
+   "means": "If most of your audience feels uneasy about AI, the winning marketing is honest and specific, not breathless. Plain claims, clear labels and a human in the loop build trust, while \"AI-powered\" slapped on everything may not. It also helps to know the audience splits by age and topic, so one message will not fit everyone. This is a single survey, so use it as context, not as proof of what any ad will do. That is our reading.",
+   "clip": "Pick an AI product ad you have seen. Rewrite its main line in two ways: one that sounds like hype, and one that is plain and specific about what it does and who checks the work. Say which you would trust.",
+   "deeper": [
+    "Pew says 51% of adults feel they have little or no control over AI in their lives, down from 59% in 2024, and 60% would like more control.",
+    "Pew finds 42% say it is extremely or very likely that AI will harm humans in the next 20 years, up from 35% in 2024.",
+    "Pew's regulation table appears to have its column headers swapped, so we followed the text of the report for the 62% and 19% figures. Treat those two numbers with a little extra care.",
+    "We read Pew's report and its methodology page. We did not find a second, independent poll for the same month, so this rests on one source."
+   ],
+   "sources": "<a href=\"https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/\">Pew Research Center report</a> (independent research group), <a href=\"https://www.pewresearch.org/internet/2026/12/09/ai-attitudes-methodology/\">Pew methodology page</a>",
+   "fig": {
+    "title": "Fig. 1. Pew: share of US adults, in percent",
+    "rows": [
+     {
+      "label": "Too fast, Feb",
+      "value": "63%",
+      "pct": 63,
+      "hi": false
+     },
+     {
+      "label": "Too fast, Oct",
+      "value": "72%",
+      "pct": 72,
+      "hi": true
+     },
+     {
+      "label": "Env., 2024",
+      "value": "25%",
+      "pct": 25,
+      "hi": false
+     },
+     {
+      "label": "Env., 2026",
+      "value": "52%",
+      "pct": 52,
+      "hi": true
+     },
+     {
+      "label": "Jobs, 2024",
+      "value": "36%",
+      "pct": 36,
+      "hi": false
+     },
+     {
+      "label": "Jobs, 2026",
+      "value": "44%",
+      "pct": 44,
+      "hi": true
+     }
+    ],
+    "note": "Reported by Pew Research Center. \"Too fast\" is the share saying AI advances too quickly. \"Env.\" and \"Jobs\" are the share expecting a negative effect on the environment and on how people do their jobs. One zero-based scale from 0 to 100."
+   }
+  },
+  {
+   "kicker": "OpenAI",
+   "headline": "OpenAI shares its own numbers on AI's water and power use",
+   "teaser_title": "OpenAI says a typical ChatGPT query uses about a sesame seed of water.",
+   "teaser_line": "Real numbers, but the average tells a bigger story.",
+   "paragraphs": [
+    "<strong>OpenAI.</strong> On December 9, OpenAI published a study of the electricity and water behind ChatGPT and Codex, using real requests from July 2026. It says the median query used 0.33 watt-hours of electricity, about a TV running for 15 seconds, and 0.002 milliliters of water at the data center, about a sesame seed. The average is much higher: 2.9 watt-hours and 0.97 milliliters, about a fifth of a teaspoon, because a small share of long, demanding jobs pull it up. From March to July, OpenAI says the average query used 27% less electricity and 49% less data-center water, mostly from software improvements.",
+    "The limits are large, and OpenAI states them. The data covers just over a quarter of its inference capacity, which means answering questions. It leaves out training, API traffic, building data centers and making chips. Water used to generate the electricity is counted separately, for US sites only, at 0.91 milliliters for the median query and 11 milliliters on average. The post says it \"measures queries, not communities,\" so it does not show local impact. This is a company reporting on itself, and we found no independent check yet."
+   ],
+   "means": "This is a good lesson in reading statistics. The median says a typical query is tiny, while the average is far larger because of a few heavy jobs. A brand or a critic can pick whichever number fits their story. In marketing, claims about \"green AI\" or \"AI's huge footprint\" both need the same questions: which number, measured how, and what is left out. That is our reading.",
+   "clip": "Take OpenAI's median and average figures. Write one sentence that uses only the median and one that uses only the average. Then write a third, honest sentence that uses both.",
+   "deeper": [
+    "OpenAI says its 90th-percentile query used 2.7 watt-hours and 1.0 milliliter of data-center water, so the heavy end is real. It says the medians \"shouldn't be added together.\"",
+    "For one recent flagship model, OpenAI says training adds about 2.43 watt-hours per query so far, a number that falls as the model serves more queries.",
+    "On emissions, OpenAI reports a median of 0.15 grams of CO2e per query at US sites, based on the local power grid, not clean-energy purchases.",
+    "It also says its sampled data centers match the rest of its fleet on the measures it checked, but there may be differences elsewhere. This is a one-month snapshot."
+   ],
+   "sources": "<a href=\"https://openai.com/index/how-much-water-and-electricity-does-ai-use/\">OpenAI, \"How much water and electricity does AI use?\"</a> (the company itself, all figures vendor-reported, one source)",
+   "fig": {
+    "title": "Fig. 2. Average cost of one query, index (March 2026 = 100, lower is less)",
+    "rows": [
+     {
+      "label": "Power, Mar",
+      "value": "100",
+      "pct": 100,
+      "hi": false
+     },
+     {
+      "label": "Power, Jul",
+      "value": "73",
+      "pct": 73,
+      "hi": true
+     },
+     {
+      "label": "Water, Mar",
+      "value": "100",
+      "pct": 100,
+      "hi": false
+     },
+     {
+      "label": "Water, Jul",
+      "value": "51",
+      "pct": 51,
+      "hi": true
+     }
+    ],
+    "note": "Vendor-reported by OpenAI. We turned its stated 27% and 49% drops in the average query into an index, so 73 and 51 are our arithmetic. \"Water\" means water at the data center. One zero-based scale from 0 to 100."
+   }
+  }
+ ],
+ "newai": [
+  {
+   "tags": [
+    "ElevenLabs",
+    "Notes and dictation",
+    "Dec 9"
+   ],
+   "title": "ElevenAI writes meeting notes and lets you type by talking",
+   "paragraphs": [
+    "ElevenLabs launched ElevenAI, a desktop app for dictation and meeting notes. For a meeting it produces a transcript, a summary, action items and a draft follow-up message. It is in early access, so you have to request a spot, and the page gives no plan or price.",
+    "ElevenLabs says notes are stored on your device unless you choose to share them, that Claude, ChatGPT, Gemini and Codex can read the notes through a read-only connection, and that the app can show a recording notice. <strong>Who can use it:</strong> anyone who gets early access. <strong>Good for:</strong> client calls and team meetings, with the follow-up drafted for you. <strong>Watch out:</strong> tell everyone before you record, and check each note against what was said. We have not tried it."
+   ],
+   "sources": "<a href=\"https://elevenlabs.io/blog/elevenai\">ElevenLabs announcement</a> (the company itself, one source)"
+  },
+  {
+   "tags": [
+    "Black Forest Labs",
+    "Video"
+   ],
+   "title": "FLUX 3.1 Video builds clips from reference images",
+   "paragraphs": [
+    "Black Forest Labs released a video model that takes images, clips and audio as references and makes video with sound. It says a 5-second 720p clip takes 28.1 seconds and that it tops the Design Arena leaderboards (vendor-reported). It is available through its API, and pricing is on its pricing page.",
+    "<strong>Good for:</strong> short product shots and mood reels for campaigns. The company itself lists long videos and action-heavy scenes as harder. Label AI video you post."
+   ],
+   "sources": "<a href=\"https://bfl.ai/blog/flux-3-1-video\">Black Forest Labs</a> (the company itself, vendor-reported)"
+  },
+  {
+   "tags": [
+    "Ideogram",
+    "Open weights"
+   ],
+   "title": "Ideogram 4.6 Dev is an image editor you can download",
+   "paragraphs": [
+    "Ideogram released the weights of a 9.3 billion parameter image editing model. The smaller versions fit on one 24 GB graphics card, so this is for people with serious hardware. The license is the catch: the page calls it non-commercial in one place, and we could not confirm the commercial terms, so read the license before using it for client or brand work."
+   ],
+   "sources": "<a href=\"https://ideogram.ai/models/4.6-dev\">Ideogram model page</a> (the company itself, one source)"
+  }
+ ],
+ "connectors_label": "Connectors",
+ "connectors": [
+  {
+   "tags": [
+    "Claude",
+    "Explore"
+   ],
+   "title": "Claude's new Explore page lets coworkers remix each other's artifacts",
+   "paragraphs": [
+    "Artifacts are the documents, pages and small apps Claude, Anthropic's AI assistant, can make. On December 9, Anthropic put Explore in beta on web and desktop for eligible Claude Team and Enterprise plans. It is on by default for Team and off until an owner turns it on for Enterprise. A person lists an artifact by sharing it with their company and leaving \"Show on Explore\" on. Coworkers can use it as it is, or choose \"Make your own\" for a private copy they edit with Claude.",
+    "Two cautions from the notes. A copy can include the artifact's files and any saved data the coworker can see. And there is also a public Explore page anyone can browse without logging in, not available in the EU or UK. <strong>How you might use it:</strong> only if your team has a Claude Team or Enterprise plan, where a shared campaign tracker or template could save everyone time. On other plans nothing changes. Check the sharing choice before you publish."
+   ],
+   "sources": "<a href=\"https://claude.com/changelog/explore-is-now-in-beta\">Claude changelog</a> (the company itself)"
+  },
+  {
+   "tags": [
+    "Tip",
+    "Email and calendar"
+   ],
+   "title": "Tip: ask for a deadline list, not a reply",
+   "paragraphs": [
+    "Some AI chat tools, Claude among them, can connect to an email inbox and a calendar such as Gmail and Google Calendar. If yours can, try: \"Search the last two weeks of email and calendar for campaign deadlines and client meetings. List the date, who it is with and what is owed. Do not draft, send or create anything.\" Check two rows against your own records before you trust the list. No connection? Paste a week of project emails into any AI chat tool and ask the same. It takes about two minutes."
+   ],
+   "sources": "Our own suggestion."
+  }
+ ],
+ "worth": null,
+ "prompt": {
+  "title": "Name a design direction, not \"make it modern\"",
+  "intro": "Anthropic's prompting guide, in its frontend design advice, says to avoid generic fonts and clichéd looks, and to commit to a cohesive theme with a dominant color and sharp accents. Vague words get you the same average design everyone gets. Turning that advice into a reusable prompt for landing pages, posters and slides is our adaptation.",
+  "weak": "Make our campaign landing page look modern and professional.",
+  "strong": "I am designing [what: a landing page, a poster, a slide deck] for [who will see it and what they should do].\n\nGive me a design direction before any layout. Be specific and avoid generic defaults.\n\n1. Mood: [three words, for example calm, confident, playful].\n2. Fonts: one display font and one body font that fit the mood. Avoid generic fonts like Arial and Inter.\n3. Colors: one dominant color, one sharp accent color and two neutrals. Give hex codes.\n4. Layout idea: one sentence on how the page is organized and what the eye sees first.\n5. One thing to avoid: [a cliche you dislike, for example purple gradients on white].\n\nThen show how this direction applies to [the page or slide I am designing]. Explain each choice in one line so I can say yes or no to each.",
+  "why": [
+   {
+    "title": "Specific beats vague",
+    "text": "\"Modern\" means a hundred things. Mood words, fonts and hex codes leave far less room for a bland default."
+   },
+   {
+    "title": "One main color",
+    "text": "A dominant color with a sharp accent gives the design a clear look. Many equal colors tend to look timid."
+   },
+   {
+    "title": "A \"no\" list",
+    "text": "Naming one thing to avoid keeps the AI away from the clichés you already know you dislike."
+   },
+   {
+    "title": "Reasons you can judge",
+    "text": "A one-line reason for each choice lets you accept or reject pieces, and teaches you why the design works."
+   }
+  ],
+  "try": "Pick a landing page, poster or social graphic for a campaign. Run the weak prompt in any AI chat tool, then the strong one. Circle the choices in the strong answer that surprised you, and keep the color and font pair you like best. About 5 minutes.",
+  "sources": "<a href=\"https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices\">Anthropic, Prompting best practices</a> (the frontend design section, which is written for web pages). The five-part direction and the wording are our adaptation."
+ },
+ "brief": [
+  {
+   "name": "OpenAI",
+   "text": "ChatGPT will now warn people fixated on violence, can end a chat, and can pause an account for 24 hours if it continues. OpenAI says about 60% of reviewed accounts would have been caught earlier (a backward-looking estimate) and that protected accounts sent 43% fewer risky messages, with no sample sizes given.",
+   "sources": "<a href=\"https://openai.com/index/violence-interventions-in-chatgpt/\">OpenAI</a> (the company itself, vendor-reported)"
+  },
+  {
+   "name": "Hawley",
+   "text": "Sen. Josh Hawley introduced a bill for a one-year pause on new AI data centers, unless they meet five conditions, including paying their own utility costs and holding public hearings. His office's release gives no bill number.",
+   "sources": "<a href=\"https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/\">Sen. Hawley's office</a> (the sponsor himself)"
+  },
+  {
+   "name": "Anthropic",
+   "text": "A University of Toronto PhD student used Claude to search public telescope archives and found a candidate dwarf planet beyond Neptune, about 700 to 900 km wide. It is unconfirmed, and a separate MIT team found the same object.",
+   "sources": "<a href=\"https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data\">Anthropic research post</a> (the company itself)"
+  }
+ ],
+ "quiz": null,
+ "subject_hook": "Google's AI coworkers, Pew's AI trust gap",
+ "subtitle": "Google opens its Gemini business agent worldwide with Claude models inside, Pew finds 72% of US adults say AI is moving too fast, and OpenAI publishes its own water and power numbers.",
+ "your_turn": "Should an AI coworker ever send a routine marketing email on its own, or should a person always approve it first?",
+ "prev_url": "https://luiss-newsletter.beehiiv.com/p/luis-s-ai-brief-december-9-2026",
+ "prev_label": "Read yesterday's issue",
+ "interactive_url": "",
+ "slug": ""
+}
