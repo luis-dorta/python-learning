@@ -1,0 +1,241 @@
+{
+ "vol": 1,
+ "no": 28,
+ "date_long": "Friday, December 11, 2026",
+ "tiles": [
+  {
+   "label": "Lead story",
+   "title": "Claude Duet, the AI agent that starts work before you ask, is now in 150+ countries.",
+   "line": "Plus the FBI's warning about AI agents that read untrusted email."
+  },
+  {
+   "label": "Story 2",
+   "title": "TIME names Anthropic's Dario Amodei its Person of the Year.",
+   "line": "What a \"for better or for worse\" title means for marketers."
+  },
+  {
+   "label": "Story 3",
+   "title": "The FBI says attackers are using AI to automate break-ins.",
+   "line": "Why hidden prompts matter if an AI helper reads an inbox."
+  },
+  {
+   "label": "Skill of the day",
+   "title": "Ask twice, then compare the answers.",
+   "line": "A copy-ready prompt, plus the Friday recap quiz."
+  }
+ ],
+ "stories": [
+  {
+   "kicker": "Anthropic",
+   "headline": "The AI agent that works before you ask goes global",
+   "teaser_title": "Claude Duet, the AI agent that starts work before you ask, is now in 150+ countries.",
+   "teaser_line": "Plus the FBI's warning about AI agents that read untrusted email.",
+   "hero": {
+    "headline": "The AI agent that works before you ask goes global",
+    "svg": "<svg viewBox=\"0 0 320 240\" role=\"img\" aria-label=\"Illustration of an envelope, a calendar and a chat bubble feeding a round agent in the middle, which sends work to a checklist on the right, with a lime ask-first gate in between.\">\n          <rect x=\"14\" y=\"14\" width=\"292\" height=\"212\" rx=\"22\" fill=\"rgba(255,255,255,.07)\" stroke=\"rgba(255,255,255,.3)\" stroke-width=\"1.5\"/>\n          <rect x=\"30\" y=\"38\" width=\"52\" height=\"40\" rx=\"10\" fill=\"rgba(255,255,255,.28)\"/>\n          <path d=\"M38 48 L56 62 L74 48\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n          <rect x=\"30\" y=\"96\" width=\"52\" height=\"44\" rx=\"10\" fill=\"rgba(255,255,255,.28)\"/>\n          <rect x=\"30\" y=\"96\" width=\"52\" height=\"12\" rx=\"6\" fill=\"#fff\"/>\n          <circle cx=\"44\" cy=\"122\" r=\"3\" fill=\"#fff\"/><circle cx=\"56\" cy=\"122\" r=\"3\" fill=\"#fff\"/><circle cx=\"68\" cy=\"122\" r=\"3\" fill=\"#fff\"/><circle cx=\"44\" cy=\"132\" r=\"3\" fill=\"#fff\"/>\n          <rect x=\"30\" y=\"158\" width=\"52\" height=\"38\" rx=\"14\" fill=\"rgba(255,255,255,.28)\"/>\n          <path d=\"M42 196 L38 208 L54 196\" fill=\"rgba(255,255,255,.28)\"/>\n          <rect x=\"40\" y=\"170\" width=\"32\" height=\"4\" rx=\"2\" fill=\"#fff\"/><rect x=\"40\" y=\"180\" width=\"22\" height=\"4\" rx=\"2\" fill=\"rgba(255,255,255,.7)\"/>\n          <path d=\"M88 58 L122 108 M88 118 L120 118 M88 177 L122 130\" stroke=\"rgba(255,255,255,.7)\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/>\n          <circle cx=\"150\" cy=\"118\" r=\"30\" fill=\"#FFB020\"/>\n          <circle cx=\"150\" cy=\"118\" r=\"38\" fill=\"none\" stroke=\"rgba(255,176,32,.5)\" stroke-width=\"2\" stroke-dasharray=\"4 6\"/>\n          <circle cx=\"150\" cy=\"118\" r=\"12\" fill=\"#0B0B0F\"/><circle cx=\"150\" cy=\"118\" r=\"5\" fill=\"#C6F432\"/>\n          <path d=\"M192 118 H204\" stroke=\"rgba(255,255,255,.7)\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n          <rect x=\"206\" y=\"94\" width=\"10\" height=\"48\" rx=\"5\" fill=\"#C6F432\"/>\n          <path d=\"M220 118 H232\" stroke=\"rgba(255,255,255,.7)\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n          <rect x=\"234\" y=\"60\" width=\"62\" height=\"116\" rx=\"14\" fill=\"rgba(255,255,255,.18)\" stroke=\"rgba(255,255,255,.4)\" stroke-width=\"1.5\"/>\n          <path d=\"M244 82 L249 88 L259 76\" fill=\"none\" stroke=\"#C6F432\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"264\" y=\"80\" width=\"24\" height=\"5\" rx=\"2.5\" fill=\"#fff\"/>\n          <path d=\"M244 110 L249 116 L259 104\" fill=\"none\" stroke=\"#C6F432\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"264\" y=\"108\" width=\"24\" height=\"5\" rx=\"2.5\" fill=\"#fff\"/>\n          <rect x=\"244\" y=\"132\" width=\"12\" height=\"12\" rx=\"3\" fill=\"none\" stroke=\"#FFB020\" stroke-width=\"2.5\"/><rect x=\"264\" y=\"136\" width=\"24\" height=\"5\" rx=\"2.5\" fill=\"rgba(255,255,255,.7)\"/>\n          <text x=\"160\" y=\"218\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Figtree,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\">watches, drafts, asks first</text>\n        </svg>",
+    "stats": [
+     {
+      "value": "150+",
+      "label": "Countries where Duet is now available (Anthropic)"
+     },
+     {
+      "value": "4",
+      "label": "Paid plan types that include it: Pro, Max, Ultra and Team (Anthropic)"
+     },
+     {
+      "value": "50",
+      "label": "Days from the Oct 21 preview to the Dec 10 wider release (our count)"
+     }
+    ]
+   },
+   "paragraphs": [
+    "<strong>Anthropic.</strong> On December 10, Anthropic said Claude Duet is out of research preview and no longer needs a waitlist. It is open in more than 150 countries on the paid Claude Pro, Max, Ultra and Team plans, with apps for iPhone, Android and Mac, plus a web version. Duet is a \"proactive\" agent: it looks at connected tools such as email and calendar and starts tasks on its own, instead of waiting for a prompt. It runs on its own cloud computer and browser, so it keeps working after you close the app. Anthropic says it uses Claude Opus 5.5 by default.",
+    "The limits matter. The EEA, the UK and Switzerland are not included yet, and Anthropic says they are next. Enterprise customers can ask for a private beta. There is no separate price: Anthropic says Duet work counts against the same limits as Claude and Claude Code, and complex tasks can use more. On safety, Anthropic says Duet asks for approval before higher-risk actions such as payments and deletions, and that a separate check reviews actions before they run. Those are the company's own claims, and we did not test them."
+   ],
+   "means": "For marketers, the skill shifts from asking an AI to supervising one. The work becomes setting rules: what an agent may watch, what it may draft, and what needs a person's yes, such as anything sent to customers or any change to ad spend. It also raises the risk question in story 3: a helper that reads an inbox is reading text anyone can send. That is our reading.",
+   "clip": "Write three standing rules for an imaginary AI helper on a campaign launch: one thing it may watch (for example, the content calendar), one thing it may draft (for example, social posts), and one thing it may never do without a person's approval (for example, publish or email customers).",
+   "deeper": [
+    "Anthropic says Duet connects to tools through \"over 15,000 connectors and plugins\" in the Claude Marketplace, and uses a remote browser for sites without a connector. Mac computer use and read-only file access are opt-in.",
+    "The October launch was for Pro and Max in the US by waitlist, and 9to5Mac listed Stripe invoice checks and purchases through Link and Shop Pay, each with user approval.",
+    "Anthropic lists a live webinar with the team on December 17 at 11 AM PT. A \"Tasks\" tab works as a shared to-do list, and a standing rule can let Duet post to a Slack channel without asking.",
+    "We read Anthropic's page and 9to5Mac's launch report. We did not test Duet. If you have no Duet plan, any AI chat tool can still help you draft the rules in this story."
+   ],
+   "sources": "<a href=\"https://claude.com/resources/articles/claude-duet-waitlist-lifted\">Anthropic, Claude Duet waitlist lifted</a> (the company itself, vendor-reported), <a href=\"https://9to5mac.com/2026/10/21/anthropic-takes-on-chatgpt-dots-and-meta-muse-with-claude-duet/\">9to5Mac, October launch report</a> (news report)",
+   "fig": null
+  },
+  {
+   "kicker": "TIME",
+   "headline": "TIME picks the CEO who built Claude",
+   "teaser_title": "TIME names Anthropic's Dario Amodei its Person of the Year.",
+   "teaser_line": "What a \"for better or for worse\" title means for marketers.",
+   "paragraphs": [
+    "<strong>TIME.</strong> On December 10, TIME named Dario Amodei, Anthropic's CEO, its 2026 Person of the Year. The magazine says the title goes to whoever shaped the year most, \"for better or for worse,\" and is not an award for a job well done. Amodei is the eighth solo business leader to get it, after people like Jeff Bezos and Elon Musk. TIME's reasons include Anthropic's November 19 IPO at an initial value of $1.5 trillion, a February fight with the Pentagon over using its technology in war, and the spring release of Mythos. TIME also says Claude is used by more than half the Fortune 500, which is TIME's claim, not a number we could check.",
+    "The profile is not a victory lap. TIME calls Amodei a billionaire who disdains other billionaires and quotes him calling his peers a \"cabal\" in a November 30 interview. It also notes the AI backlash and data-center build-out helped shape this fall's midterm elections. One detail stands out for a marketer: TIME discloses that Anthropic's investors include Salesforce, where TIME's owner Marc Benioff is CEO. This story rests on TIME's editor's note alone. We did not find a second independent account of the choice."
+   ],
+   "means": "When a company becomes the biggest story of the year, scrutiny rises with it, and so does the value of being straight with an audience. The disclosure TIME made is the habit to copy: if your brand or client has a tie to something you write about, say so. AI companies are now a mainstream business beat, so being able to explain the claims and the criticisms separately is a useful skill for any marketer writing about AI. That is our reading.",
+   "clip": "Write a three-sentence neutral summary of why TIME chose Amodei. Include one fact in favor, one concern, and one disclosure, and keep every adjective out.",
+   "deeper": [
+    "TIME says former Google boss Eric Schmidt's roughly 1% stake would be worth more than $11 billion on paper by the end of IPO day.",
+    "TIME's 2025 pick was a group, the \"Architects of AI,\" so this year's choice narrows the spotlight to one person.",
+    "TIME describes Anthropic as a public-benefit company that began as an AI-safety lab and first meant to avoid commercial products.",
+    "We read TIME's editor-in-chief note, not the full profile or interview."
+   ],
+   "sources": "<a href=\"https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/\">TIME, \"Why Dario Amodei Is TIME's 2026 Person of the Year\"</a> (the publication itself, one source), <a href=\"https://time.com/7339685/person-of-the-year-2025-ai-architects/\">TIME, 2025 pick</a>",
+   "fig": null
+  },
+  {
+   "kicker": "FBI",
+   "headline": "The FBI warns that AI is running attacks on its own",
+   "teaser_title": "The FBI says attackers are using AI to automate break-ins.",
+   "teaser_line": "Why hidden prompts matter if an AI helper reads an inbox.",
+   "paragraphs": [
+    "<strong>FBI.</strong> In a public service announcement released on Saturday, December 5, the FBI said attackers have used AI agents to automate several stages of break-ins, from scouting a target to stealing data. It names one framework, ARTEX, and says campaigns have run since at least October 2026 against organizations worldwide, including government, law enforcement and other critical infrastructure. Telltale signs include very fast decisions, quick changes after a failed attempt, and reuse of newly found passwords.",
+    "Part of the advice applies to anyone using AI helpers. The FBI says that when an AI tool reads untrusted outside text, such as emails, vendor invoices or customer tickets, attackers can hide instructions in it that trick the tool. Any system that reads such text, it says, should be barred from making payments or changing records or settings without a human check. Bloomberg's report, carried by Insurance Journal, says US agencies have not confirmed who is behind the campaigns, and that the full extent remains unclear."
+   ],
+   "means": "Any AI helper connected to an email inbox, a shared drive or a customer support queue is a door. A stranger's email or a customer ticket can carry text meant for the helper, not for the person. The safe habit for marketing teams is simple: let AI read and draft, and keep publishing, sending, paying and deleting behind a person's yes. That is our reading.",
+   "clip": "List the AI tools your team uses for marketing work. For each, write what it can read, what it can do, and whether it asks first before sending, publishing or deleting. Turn on \"ask first\" wherever the tool offers it.",
+   "deeper": [
+    "The FBI says ARTEX activity can include the word \"artex\" in user-agent names and file names, bursts of network traffic, and accounts created within seconds.",
+    "Other FBI advice: automate containment steps like revoking stolen credentials, replace permanent machine passwords with short-lived tokens, and use automated testing, since yearly human testing measures only human-speed attacks.",
+    "Unconfirmed: who is behind it and how far the intrusions reach. Insurance Journal says the full extent remains unclear.",
+    "The PSA points to an earlier ARTEX report from November 13, which we did not read. We did not verify anything beyond these two sources."
+   ],
+   "sources": "<a href=\"https://www.ic3.gov/PSA/2026/PSA261205\">FBI Internet Crime Complaint Center, public service announcement</a> (US government), <a href=\"https://insurancejournal.com/news/national/2026/12/07/894723.htm\">Insurance Journal, Bloomberg report</a> (news report)",
+   "fig": null
+  }
+ ],
+ "newai": [
+  {
+   "tags": [
+    "Alibaba Qwen",
+    "Research",
+    "Dec 9"
+   ],
+   "title": "Qwen-SVG writes pictures, text and sound as one code file",
+   "paragraphs": [
+    "On December 9, Alibaba's Qwen team described a model that produces images, animation, text and audio as a single SVG file. A browser draws the scene, and a short script rebuilds the sound. Code and a technical report are on GitHub. It is a research release, so expect to read about it more than to use it.",
+    "<strong>Good for:</strong> seeing where lightweight, editable graphics could go. Our guess is it could suit small animated graphics for a website, but that is our reading, not the team's claim."
+   ],
+   "sources": "<a href=\"https://qwen.ai/blog?id=qwen-svg\">Qwen blog</a> (the company itself, vendor-reported)"
+  }
+ ],
+ "connectors_label": "Connectors",
+ "connectors": [
+  {
+   "tags": [
+    "Claude Duet",
+    "Agents"
+   ],
+   "title": "Agents run on connectors, so start with read-only",
+   "paragraphs": [
+    "Anthropic says Duet reaches apps through the same connector system its Claude assistant uses, and falls back to a remote browser when a site has no connector. Duet needs a paid Claude Pro, Max, Ultra or Team plan. A connector is a link that lets an AI tool read from, and sometimes act in, another app such as an email inbox, a calendar or a document folder.",
+    "<strong>How you might use it:</strong> with Duet or any AI agent, begin with a low-risk watch job, such as \"check the campaign tracker each morning and draft a list of what is due, without sending anything.\" Add sending or editing rules later, one at a time, after you have checked its work for a week. Without an agent, you can paste the tracker into any AI chat tool and ask the same question."
+   ],
+   "sources": "<a href=\"https://claude.com/resources/articles/claude-duet-waitlist-lifted\">Anthropic</a> (the company itself)"
+  },
+  {
+   "tags": [
+    "Tip",
+    "Safety"
+   ],
+   "title": "Tip: give every connected AI tool a \"draft only\" rule",
+   "paragraphs": [
+    "If an AI tool you use is connected to email, files or a notes app, add one line to any prompt that touches them: \"Read and draft only. Do not send, delete or change anything until I say yes.\" The FBI's advice this week is the reason: tools that read outside text should not act on it without a human check. Test it once by asking for a draft and confirming nothing was sent. It takes about two minutes."
+   ],
+   "sources": "<a href=\"https://www.ic3.gov/PSA/2026/PSA261205\">FBI public service announcement</a> (US government). The one-line wording is our adaptation."
+  }
+ ],
+ "worth": null,
+ "prompt": {
+  "title": "Ask twice, then compare the answers",
+  "intro": "Anthropic's guide on reducing made-up facts lists \"best-of-N verification\": run the same prompt more than once and compare. It says \"Inconsistencies across outputs could indicate hallucinations.\" Where answers disagree, you know exactly what to check. The comparison prompt below is our adaptation.",
+  "weak": "Is this answer right? [pastes one answer]",
+  "strong": "I will paste two answers to the same question. Your job is to compare them, not to write a new answer.\n\nQuestion I asked both times: [Paste the question]\n\nAnswer A:\n[Paste answer A]\n\nAnswer B:\n[Paste answer B]\n\nDo this:\n1. List the claims both answers agree on.\n2. List the claims where they disagree, side by side.\n3. List claims that only one answer makes.\n4. For each disagreement or one-sided claim, tell me what to check and where I could check it, such as an official page, a document I have, or a person. Do not guess which answer is right.\n5. End with one line: which parts I can use now, and which I must verify first.",
+  "why": [
+   {
+    "title": "Two tries, not one",
+    "text": "An AI can sound just as sure when it is wrong. Two separate answers give you something to test against."
+   },
+   {
+    "title": "Disagreement is a pointer",
+    "text": "Where the answers differ is where a made-up detail is most likely hiding, so that is where you look first."
+   },
+   {
+    "title": "It does not pick a winner",
+    "text": "Telling the AI not to guess which is right keeps the final call, and the checking, with you."
+   },
+   {
+    "title": "A to-do list comes out",
+    "text": "You finish with \"use now\" and \"verify first,\" which turns a vague worry into a short checklist."
+   }
+  ],
+  "try": "Open two fresh chats in any AI chat tool and ask both the same question about a competitor brand, for example \"What does [brand] sell, and what are two recent news items about it?\" Paste both answers into the strong prompt. Check one disagreement on the brand's own website. About 5 minutes.",
+  "sources": "<a href=\"https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations\">Anthropic, Reduce hallucinations</a> (best-of-N verification). The page says these methods reduce, but do not remove, errors, so check anything high stakes. The comparison wording is our adaptation."
+ },
+ "brief": [
+  {
+   "name": "Black Forest Labs",
+   "text": "The image-model company bought Zurich robotics startup mimic robotics on December 10. About 60 people join a new robotics division, and the company says its total team passes 175.",
+   "sources": "<a href=\"https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics\">Black Forest Labs</a> (the company itself)"
+  },
+  {
+   "name": "TRACE Act",
+   "text": "A bipartisan pair of House members introduced a bill that would make sites like Hugging Face and GitHub verify who uploads or downloads powerful AI models tied to China, Iran or North Korea. Fines reach $50,000 for platforms and $10,000 for users.",
+   "sources": "<a href=\"https://www.semafor.com/article/12/09/2026/bipartisan-duo-wants-to-trace-ai-model-use\">Semafor</a> (news report)"
+  },
+  {
+   "name": "Apple",
+   "text": "Bloomberg reports Apple is aiming to launch a robotic-arm version of its HomeView display by the end of 2027, possibly previewed at WWDC in June. Apple has not settled a price, which it has considered anywhere from several hundred dollars to $1,000. This is a report, not confirmed by Apple.",
+   "sources": "<a href=\"https://9to5mac.com/2026/12/08/report-apple-makes-progress-on-robotic-homeview-eyes-2027-launch/\">9to5Mac, citing Bloomberg</a> (report, not confirmed by Apple)"
+  }
+ ],
+ "quiz": {
+  "recap": [
+   "<strong>The week in brief.</strong> Monday: Axios reported the NSA is screening unreleased AI models, DeepMind turned 27,939 math papers into checkable code, and YouTube stopped paying subscription money to fully AI songs. Tuesday: WPP Media forecast that ads inside AI answers grow from $9.8 billion in 2026 to $22.9 billion in 2027. Wednesday: Google's Nano Banana 3 edits one object and leaves the rest alone, and Canva's Cora builds whole editable projects. Thursday: Google's business agent and its \"minis\" went global, Pew found 72% of US adults say AI is moving too fast, and OpenAI published its own water and power numbers. Friday: Claude Duet went global, TIME named Amodei, and the FBI warned about automated attacks.",
+   "This week's prompt skills: tell the AI to stay in scope, write a handoff note before a fresh chat, name the format and the columns, name a design direction, and now ask twice, then compare. Try the quiz."
+  ],
+  "questions": [
+   {
+    "question": "Why does the forecast of ads inside AI answers matter to a marketer?",
+    "options": [
+     "Brands may need to plan for how they show up where people now ask AI questions",
+     "It means print ads are banned",
+     "It proves AI answers are always accurate",
+     "It means ad budgets are shrinking"
+    ],
+    "answer": 0,
+    "explain": "If more questions are answered by AI, the answer itself becomes ad space, and brands need a plan for it."
+   },
+   {
+    "question": "What is the best marketing takeaway from Pew finding that 72% say AI is advancing too fast?",
+    "options": [
+     "Nobody uses AI tools",
+     "Many people are uneasy, so honest and specific claims can build trust",
+     "Ads that say \"AI-powered\" always win",
+     "Brands should hide that they use AI"
+    ],
+    "answer": 1,
+    "explain": "It is one survey, but it points toward plain, honest messaging."
+   },
+   {
+    "question": "Why ask the same question twice and compare the answers?",
+    "options": [
+     "The longer answer is always right",
+     "Two answers are always both correct",
+     "Where the answers disagree shows what to verify first",
+     "It makes the AI cheaper"
+    ],
+    "answer": 2,
+    "explain": "Disagreement is a pointer to the claims most worth checking before you rely on them."
+   }
+  ],
+  "sources": "<a href=\"https://www.wppmedia.com/news/report-this-year-next-year-end-of-year-2026\">WPP Media</a> (the company itself, forecast), <a href=\"https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/\">Pew Research Center</a> (independent research group), <a href=\"https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations\">Anthropic, Reduce hallucinations</a> (the company itself)"
+ },
+ "subject_hook": "Claude Duet goes global, the FBI's AI attack warning",
+ "subtitle": "Anthropic opens its proactive Claude Duet agent in more than 150 countries, TIME names Anthropic CEO Dario Amodei its 2026 Person of the Year, and the FBI warns that attackers are using AI agents to automate break-ins.",
+ "your_turn": "Would you let an AI agent draft your brand's social posts on its own, as long as a person approves each one before it goes live?",
+ "prev_url": "https://luiss-newsletter.beehiiv.com/p/luis-s-ai-brief-december-10-2026",
+ "prev_label": "Read yesterday's issue",
+ "interactive_url": "",
+ "slug": ""
+}
