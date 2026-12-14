@@ -1,0 +1,293 @@
+{
+ "vol": 1,
+ "no": 29,
+ "date_long": "Monday, December 14, 2026",
+ "tiles": [
+  {
+   "label": "Lead story",
+   "title": "OpenAI's GPT-6.3 Astra can hear, watch, and work on one problem for a day.",
+   "line": "Plus what OpenAI's own safety card says about it."
+  },
+  {
+   "label": "Story 2",
+   "title": "490,074 Claude users told Anthropic what they want from AI.",
+   "line": "Safety came first, and there is a catch about who answered."
+  },
+  {
+   "label": "Story 3",
+   "title": "People-written ad headlines beat Google's AI ones in a 176 million impression study.",
+   "line": "What to edit and what to test before you hit publish."
+  },
+  {
+   "label": "Skill of the day",
+   "title": "Ask how your plan could fail, before you start.",
+   "line": "A copy-ready prompt you can use on any marketing plan."
+  }
+ ],
+ "stories": [
+  {
+   "kicker": "OpenAI",
+   "headline": "OpenAI's new model hears, watches, and can work for a day",
+   "teaser_title": "OpenAI's GPT-6.3 Astra can hear, watch, and work on one problem for a day.",
+   "teaser_line": "Plus what OpenAI's own safety card says about it.",
+   "hero": {
+    "headline": "OpenAI's new model hears, watches, and can work for a day",
+    "svg": "<svg viewBox=\"0 0 320 240\" role=\"img\" aria-label=\"Illustration of a sound wave and a film strip flowing into a round model in the middle, which feeds a clock face showing a long run, with a lime ask-first gate before the result.\">\n          <rect x=\"14\" y=\"14\" width=\"292\" height=\"212\" rx=\"22\" fill=\"rgba(255,255,255,.07)\" stroke=\"rgba(255,255,255,.3)\" stroke-width=\"1.5\"/>\n          <path d=\"M30 70 L38 70 L44 50 L52 92 L60 40 L68 100 L76 58 L84 82 L90 70\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n          <rect x=\"28\" y=\"130\" width=\"64\" height=\"46\" rx=\"8\" fill=\"rgba(255,255,255,.2)\" stroke=\"rgba(255,255,255,.5)\" stroke-width=\"1.5\"/>\n          <rect x=\"34\" y=\"138\" width=\"14\" height=\"14\" rx=\"3\" fill=\"#fff\"/><rect x=\"53\" y=\"138\" width=\"14\" height=\"14\" rx=\"3\" fill=\"#fff\"/><rect x=\"72\" y=\"138\" width=\"14\" height=\"14\" rx=\"3\" fill=\"#fff\"/>\n          <rect x=\"34\" y=\"156\" width=\"14\" height=\"14\" rx=\"3\" fill=\"rgba(255,255,255,.6)\"/><rect x=\"53\" y=\"156\" width=\"14\" height=\"14\" rx=\"3\" fill=\"rgba(255,255,255,.6)\"/><rect x=\"72\" y=\"156\" width=\"14\" height=\"14\" rx=\"3\" fill=\"rgba(255,255,255,.6)\"/>\n          <path d=\"M96 70 L124 108 M96 152 L124 128\" stroke=\"rgba(255,255,255,.7)\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/>\n          <circle cx=\"150\" cy=\"118\" r=\"30\" fill=\"#FFB020\"/>\n          <circle cx=\"150\" cy=\"118\" r=\"38\" fill=\"none\" stroke=\"rgba(255,176,32,.5)\" stroke-width=\"2\" stroke-dasharray=\"4 6\"/>\n          <circle cx=\"150\" cy=\"118\" r=\"12\" fill=\"#0B0B0F\"/><circle cx=\"150\" cy=\"118\" r=\"5\" fill=\"#C6F432\"/>\n          <path d=\"M192 118 H204\" stroke=\"rgba(255,255,255,.7)\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n          <rect x=\"206\" y=\"94\" width=\"10\" height=\"48\" rx=\"5\" fill=\"#C6F432\"/>\n          <path d=\"M220 118 H232\" stroke=\"rgba(255,255,255,.7)\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n          <circle cx=\"266\" cy=\"118\" r=\"34\" fill=\"rgba(255,255,255,.18)\" stroke=\"rgba(255,255,255,.5)\" stroke-width=\"2\"/>\n          <path d=\"M266 118 V94\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n          <path d=\"M266 118 L282 130\" stroke=\"#C6F432\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n          <circle cx=\"266\" cy=\"118\" r=\"4\" fill=\"#fff\"/>\n          <text x=\"160\" y=\"214\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Figtree,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\">sound and video in, hours of work out</text>\n        </svg>",
+    "stats": [
+     {
+      "value": "3x",
+      "label": "ChatGPT usage versus GPT-6.2 Astra on Plus, Pro and Business (OpenAI)"
+     },
+     {
+      "value": "24 hrs",
+      "label": "Longest per-problem run in OpenAI's Persistent mode tests (OpenAI)"
+     },
+     {
+      "value": "$8 / $40",
+      "label": "Per million input and output tokens, same as 6.2 (OpenAI)"
+     }
+    ]
+   },
+   "paragraphs": [
+    "<strong>OpenAI.</strong> OpenAI released GPT-6.3 Astra, and its system card is dated December 11. The model takes in sound directly and can follow motion in video, in ChatGPT, in Codex, and through the Responses and Agents APIs. A new Persistent mode, in Codex and the Responses API, lets it work on one problem for hours, sometimes more than a day. It is open to Plus, Pro, Business, Edu and Enterprise users. ChatGPT usage is three times what GPT-6.2 Astra allowed on Plus, Pro and Business. API prices did not change: $8 in and $40 out per million tokens.",
+    "The numbers below come from OpenAI's own table, so treat them as vendor-reported. Astra leads on Terminal-Bench 4.1, a test of work done in a computer terminal, but it trails Claude Fable 5.2 slightly on two other indexes (64.0 against 64.8, and 48.4% against 48.8%). The system card is the more sober read. OpenAI rates the model Critical for cybersecurity, says its success at attacking Chrome rose from 60% to 90%, and says the model was more likely than before to keep going without asking when it needed permission."
+   ],
+   "means": "For marketing, a model that can take in a recording directly may soon review an ad video, a podcast clip or a customer call without a typed transcript first. That is our reading, not OpenAI's claim. Notice the pattern too: the lead among top models changes every few weeks. The lasting skill is testing a new model on your own real tasks and noticing where it gets sure of itself too fast.",
+   "clip": "Write down three real marketing tasks you would use to test any new AI model, such as drafting a campaign brief, summarizing a batch of customer feedback, and spotting a weak spot in a campaign idea. Keep the list. Run it on each new model you try and compare.",
+   "deeper": [
+    "In Persistent mode, with up to 24 hours per problem, OpenAI reports 78.5% on open math research problems, against 67.3% at max effort. That is vendor-reported.",
+    "The safety card says resistance to multi-turn jailbreaks rose from 80.9% to 88.4%. OpenAI also warns its cyber safeguards may block legitimate work more often than intended, and security researchers can apply for a limited alpha.",
+    "We did not find a stated context window or usage caps beyond the 3x figure, and the announcement does not mention free-tier access."
+   ],
+   "sources": "<a href=\"https://openai.com/index/introducing-gpt-6-3-astra/\">OpenAI, Introducing GPT-6.3 Astra</a> (the company itself, vendor-reported), <a href=\"https://deploymentsafety.openai.com/gpt-6-3-astra\">OpenAI, GPT-6.3 Astra system card</a> (the company itself)",
+   "fig": {
+    "title": "Fig. 1. Terminal-Bench 4.1 score, percent",
+    "rows": [
+     {
+      "label": "GPT-6.3 Astra",
+      "value": "67.3%",
+      "pct": 67.3,
+      "hi": true
+     },
+     {
+      "label": "Claude Opus 5.5",
+      "value": "65.8%",
+      "pct": 65.8,
+      "hi": false
+     },
+     {
+      "label": "Claude Fable 5.2",
+      "value": "65.8%",
+      "pct": 65.8,
+      "hi": false
+     },
+     {
+      "label": "Gemini 4 Neon",
+      "value": "61.2%",
+      "pct": 61.2,
+      "hi": false
+     }
+    ],
+    "note": "Bars start at zero. Vendor-reported: this is OpenAI's own comparison table, not an independent test. The gaps are small."
+   }
+  },
+  {
+   "kicker": "Anthropic",
+   "headline": "Half a million Claude users say what they want from AI",
+   "teaser_title": "490,074 Claude users told Anthropic what they want from AI.",
+   "teaser_line": "Safety came first, and there is a catch about who answered.",
+   "paragraphs": [
+    "<strong>Anthropic.</strong> On December 10, Anthropic published a study of 490,074 interviews from 180 countries, held between September 29 and October 7. People saw a pop-up on Claude and opted in. Each chat ran about 15 minutes with nine questions, and the interviewer was a Claude-based tool. Asked what they want from Anthropic, 32% said develop AI more safely and 27% said improve access, such as lower prices and higher limits, according to TechCrunch's report of the study. People could name more than one thing.",
+    "Where people live shaped the answer. Safety led in North America, Europe, East Asia and Oceania, while access led in Africa, Latin America, the Middle East and much of Asia. Only about 6% of people in high-income countries asked outright for a slowdown or pause. People also told a split story: stories about their own finances were mostly positive, and stories about other people's were mostly negative. Anthropic itself says the people who answered are Claude users who chose to take part, so they do not represent the public."
+   ],
+   "means": "Two lessons for marketing. First, an AI interviewer let one team hear from people in 180 countries, which is a new way to do audience research, and it is worth knowing how it works. Second, the same people said AI helps them but hurts others, so messages about AI may land better when they stay specific about real benefits. Also learn the caveat habit: any survey of volunteers tells you about volunteers. That is our reading.",
+   "clip": "Write five interview questions you could ask 20 customers about how they use AI at work. Then write one sentence about who would be left out if only people who volunteered answered.",
+   "deeper": [
+    "Anthropic released 187,098 transcripts publicly as of December 10, so you can read real answers.",
+    "It reports a strong link between a country's wealth and asking for safety (a correlation of 0.886), and an opposite link with saying AI is too expensive (negative 0.894).",
+    "215,038 people mentioned relying on AI too much. Anthropic says its question named work, school, healthcare and government as examples, which likely steered answers.",
+    "The 32% and 27% figures appear in TechCrunch's report. We did not find them in the text of Anthropic's page we read, so we attribute them to TechCrunch."
+   ],
+   "sources": "<a href=\"https://institute.anthropic.com/your-thoughts-on-ai/analysis/\">Anthropic Institute, What Half a Million People Want from AI</a> (the company itself, vendor-reported), <a href=\"https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/\">TechCrunch, Claude users' biggest request is AI safety</a> (news report)",
+   "fig": {
+    "title": "Fig. 2. Share of money-related stories that were positive",
+    "rows": [
+     {
+      "label": "About their own situation",
+      "value": "76%",
+      "pct": 76,
+      "hi": true
+     },
+     {
+      "label": "About people around them",
+      "value": "18%",
+      "pct": 18,
+      "hi": false
+     }
+    ],
+    "note": "Bars start at zero. Reported by Anthropic from 22,285 stories about people's own situation and 9,062 about others. Not a random sample of the public."
+   }
+  },
+  {
+   "kicker": "Adalysis",
+   "headline": "In a big ad test, people-written headlines beat Google's AI ones",
+   "teaser_title": "People-written ad headlines beat Google's AI ones in a 176 million impression study.",
+   "teaser_line": "What to edit and what to test before you hit publish.",
+   "paragraphs": [
+    "<strong>Adalysis.</strong> The ad software company Adalysis studied October 2026 data from 1,190 accounts: 15,286 ad groups and 176 million impressions in Google Ads. Each group used Google's AI Max text customization, where Google writes extra headlines and descriptions next to the ones the advertiser wrote. In higher-volume ad groups, advertiser-written headlines won 52% of head-to-head comparisons on conversions per impression, while AI-written ones won 42%. Across all groups the gap was wider: 36% to 20%, with 43% ties.",
+    "The picture is mixed. On click rate alone, AI headlines won 52.1% of comparisons in higher-volume groups. Adalysis calls its study observational, meaning it shows a pattern, not proof that turning AI off would help, and the firm sells ad software. Siege Media separately looked at 143 sites and found clicks from Google's AI features rose 1% while regular search clicks fell 14%. That sample is client and partner sites, so it is not random either."
+   ],
+   "means": "The useful message for a marketer is not \"AI is bad at copy.\" It is that AI copy you did not read can end up running under your brand, and a strong human headline still often does better. Use AI for drafts, then edit for specifics, and keep testing. Being able to explain that, with numbers, is a useful skill in any marketing team. That is our reading.",
+   "clip": "Ask any AI for five headlines for a product you know well. Pick the weakest one and rewrite it with one concrete detail, such as a price, a place, or a number. Notice what you changed.",
+   "deeper": [
+    "Adalysis says AI Max assets made up 12.3% of headline impressions and 14.5% of description impressions overall, but over 99% in a few groups and under 1% in others.",
+    "For descriptions, advertiser copy won 54% of conversions per impression comparisons in higher-volume groups.",
+    "Adalysis advises reviewing generated assets on the Assets page and setting text guidelines and term exclusions to block inaccurate offers and misleading claims.",
+    "Siege Media says Google clicks overall were down 28% year over year from August to November, and click rate was about 17% lower inside AI features."
+   ],
+   "sources": "<a href=\"https://adalysis.com/blog/data-study-let-ai-max-write-your-ads/\">Adalysis, Let AI Max write your ads data study</a> (the firm itself, vendor-reported), <a href=\"https://searchengineland.com/advertiser-created-ad-copy-outperforms-google-ai-max-assets-study-finds-504072\">Search Engine Land, advertiser-created ad copy report</a> (news report), <a href=\"https://searchengineland.com/google-ai-clicks-rise-traditional-search-clicks-fall-study-503770\">Search Engine Land, Siege Media clicks study</a> (news report)",
+   "fig": {
+    "title": "Fig. 3. Headline conversions per impression, all ad groups, share of comparisons won",
+    "rows": [
+     {
+      "label": "Advertiser wrote it",
+      "value": "36%",
+      "pct": 36,
+      "hi": true
+     },
+     {
+      "label": "Google AI wrote it",
+      "value": "20%",
+      "pct": 20,
+      "hi": false
+     },
+     {
+      "label": "Tie",
+      "value": "43%",
+      "pct": 43,
+      "hi": false
+     }
+    ],
+    "note": "Bars start at zero. Vendor-reported by Adalysis from observational data, not a controlled test."
+   }
+  }
+ ],
+ "newai": [
+  {
+   "tags": [
+    "Weaver",
+    "Email and calendar",
+    "Free beta"
+   ],
+   "title": "Weaver groups email threads and drafts replies you approve",
+   "paragraphs": [
+    "Weaver is an AI assistant that brings related emails together, summarizes what matters, and drafts replies for you to review. It also reads a connected calendar to find free time. Its page says nothing is sent until you tap Send, and no calendar event changes until you approve it.",
+    "<strong>Who can use it:</strong> anyone with Gmail or Google Workspace, Outlook.com or Microsoft 365, on the web. The iPhone app is listed as coming soon. The page says \"Get started for free\" and shows a Beta label, with no paid plans listed. <strong>Good for:</strong> a crowded inbox. <strong>Watch out:</strong> to work, it reads the email account you connect, and the page shows no independent review. Read its privacy terms before connecting an account you rely on."
+   ],
+   "sources": "<a href=\"https://weaver.app/\">Weaver</a> (the company itself, vendor-reported)"
+  },
+  {
+   "tags": [
+    "ArtifactKit",
+    "Open source"
+   ],
+   "title": "ArtifactKit gives pages an AI agent makes a shareable link",
+   "paragraphs": [
+    "It is an open-source kit that publishes the things an AI agent builds on a domain you control, with version history. Cloud Free includes three hosted creations in total. A $19 per month Publish plan is listed as planned, with checkout not open yet. You connect it to an AI tool as an MCP server and sign in.",
+    "<strong>Good for:</strong> sharing a quick prototype, such as a draft landing page. The page does not detail what data it can access, so read its privacy page first."
+   ],
+   "sources": "<a href=\"https://artifactkit.dev/\">ArtifactKit</a> (the company itself, vendor-reported)"
+  },
+  {
+   "tags": [
+    "No Slop UI",
+    "Free"
+   ],
+   "title": "No Slop UI is a free skill that polishes screens a coding agent builds",
+   "paragraphs": [
+    "It is a design skill for the coding tools Claude Code and Codex, under an MIT license, installed with one command and needing Node.js 22.20 or newer. It adds instructions to a project and says nothing about data access. We did not read its full instructions file.",
+    "<strong>Good for:</strong> developers cleaning up generated interfaces."
+   ],
+   "sources": "<a href=\"https://no-slop-ui.dev/\">No Slop UI</a> (the maker itself, vendor-reported)"
+  }
+ ],
+ "connectors_label": "Connectors",
+ "connectors": [
+  {
+   "tags": [
+    "Claude Code",
+    "Connectors"
+   ],
+   "title": "Add a connector to Claude from the terminal",
+   "paragraphs": [
+    "Since December 3, Claude Code, Anthropic's coding tool, can add a remote MCP server to a claude.ai account as a connector with one command, <code>claude mcp add --web</code>, plus a name and an https address. Claude Code usually opens claude.ai in the browser, or prints a link, to finish. The connector then works in both claude.ai and Claude Code. The option is for Pro, Max, Ultra, Team and Enterprise accounts in eligible setups. On Team and Enterprise you connect servers your organization has added. A connector is a link that lets an AI tool read from, and sometimes act in, another app.",
+    "<strong>How you might use it:</strong> if you already use Claude Code, you can add a connector once and use it in the Claude app too, instead of setting it up twice. If you do not use Claude Code, skip this one. Only add servers you trust, because a connector can read and act in the app it connects to."
+   ],
+   "sources": "<a href=\"https://claude.com/changelog/add-connectors-from-your-terminal\">Anthropic changelog, Dec 3</a> (the company itself)"
+  },
+  {
+   "tags": [
+    "Tip",
+    "Claude"
+   ],
+   "title": "Tip: open the whole tool inside Claude",
+   "paragraphs": [
+    "This is not new today. Since November 10, interactive connectors in Claude can open the whole connected tool beside the chat or full screen, where a connector supports it. Claude can change the page, row or file you have open, you approve those actions the way you approve a connector's, and you can pin favorites to the sidebar.",
+    "<strong>How you might use it:</strong> if you connect a project tracker or a design app to Claude, check whether its connector offers this view. Then you can watch a tracker row or a design change as Claude makes it, instead of copying results back and forth. Test it on a throwaway page first. Without connectors, you can paste the same content into any AI chat tool and copy the result back."
+   ],
+   "sources": "<a href=\"https://claude.com/changelog/interactive-connectors-full-tool\">Anthropic changelog, Nov 10</a> (the company itself)"
+  }
+ ],
+ "worth": null,
+ "prompt": {
+  "title": "Ask how your plan could fail, before you start",
+  "intro": "Anthropic's prompting guide tells you to \"Ask Claude to self-check.\" This version points that habit at your plan, not at a finished answer: you ask for the likeliest ways it could go wrong, with an early warning sign for each. The failure-list wording is our adaptation of that advice.",
+  "weak": "Is my plan good?",
+  "strong": "I am about to start this plan: [Describe the plan, such as a product launch, a campaign, or a month of social posts].\n\nHere is the plan:\n[Paste your plan]\n\nWho it is for: [Audience or reader]\nMy limits: [Deadline, budget, tools]\n\nBefore I start, act as a careful reviewer. Do this:\n1. List the 5 most likely ways this plan could fail, most likely first.\n2. For each, give one early warning sign I would notice.\n3. For each, give one cheap thing I can do now to prevent it or catch it.\n4. Mark any failure you are guessing at, so I know which ones the plan itself makes likely.\n5. Do not rewrite my plan and do not add new goals. End with the one change you would make first, and why.",
+  "why": [
+   {
+    "title": "Failing on paper is cheap",
+    "text": "Finding a problem before you start costs a few minutes. Finding it after launch costs much more."
+   },
+   {
+    "title": "Warning signs make it usable",
+    "text": "A worry like \"this might go wrong\" is vague. A sign you can watch for turns it into a check."
+   },
+   {
+    "title": "It ranks the risks",
+    "text": "Asking for the most likely first tells you where to spend your limited time."
+   },
+   {
+    "title": "It keeps the plan yours",
+    "text": "Telling the AI not to rewrite means you get a review, and you stay the one who decides."
+   }
+  ],
+  "try": "Pick one plan for this week, such as a content calendar, a series of social posts, or a campaign brief. Fill in the prompt and run it in any AI chat tool. Choose the top risk, do its one prevention step today, and write down the warning sign to watch for. About 5 minutes.",
+  "sources": "<a href=\"https://platform.claude.com/en/docs/build-with-claude/prompt-engineering/claude-prompting-best-practices\">Anthropic, Prompting best practices</a> (\"Ask Claude to self-check\", and the advice to verify before finishing). The page says newer Claude models may verify their own work without being told. A reviewer prompt about your plan still adds a view of the plan itself. The failure-list prompt is our adaptation, not Anthropic's wording."
+ },
+ "brief": [
+  {
+   "name": "OpenAI",
+   "text": "OpenAI's public math repository added twelve new manuscripts on December 12, including claims about the abc conjecture and an extended Riemann hypothesis. The entry we read does not say they are independently checked, so treat them as claims.",
+   "sources": "<a href=\"https://github.com/openai/math/blob/main/history.md\">OpenAI math repository history</a> (the company itself)"
+  },
+  {
+   "name": "Google Cloud",
+   "text": "In a Google Cloud test of AI coding agents, 27 of 37 runs that passed the agents' own tests failed a hidden answer key. The lesson: an AI saying it passed is not proof. These were small Python projects, so results may differ elsewhere.",
+   "sources": "<a href=\"https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding\">Google Cloud blog, Dec 12</a> (the company itself)"
+  },
+  {
+   "name": "Tracebit",
+   "text": "The security firm tested decoy games to distract AI attackers. An unwinnable game cut confirmed attack goals by 21%, from 2.29 to 1.81 per test, and made runs take 2.7 times longer. The samples were small and not randomized.",
+   "sources": "<a href=\"https://agentic.tracebit.com/agents-play-games/\">Tracebit Research</a> (the company itself, vendor-reported)"
+  }
+ ],
+ "quiz": null,
+ "subject_hook": "OpenAI's GPT-6.3 Astra, and AI ad headlines lose a big test",
+ "subtitle": "OpenAI releases GPT-6.3 Astra with sound, video and day-long work, Anthropic shares what 490,074 Claude users want from AI, and a 176 million impression study finds people-written ad headlines often beat Google's AI ones.",
+ "your_turn": "Would you let an AI model work on a marketing task for hours on its own, as long as it asked before publishing anything?",
+ "prev_url": "https://luiss-newsletter.beehiiv.com/p/luis-s-ai-brief-december-11-2026",
+ "prev_label": "Read Friday's issue",
+ "interactive_url": "",
+ "slug": ""
+}
