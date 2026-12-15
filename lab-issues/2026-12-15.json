@@ -1,0 +1,270 @@
+{
+ "vol": 1,
+ "no": 30,
+ "date_long": "Tuesday, December 15, 2026",
+ "tiles": [
+  {
+   "label": "Lead story",
+   "title": "OpenAI's Skydive lets ChatGPT run your Mac while you talk.",
+   "line": "By OpenAI's own test, tasks dropped from 11 minutes to 2."
+  },
+  {
+   "label": "Story 2",
+   "title": "Google's free Gemini agent can call shops and stage Gmail drafts.",
+   "line": "Open in four countries, with limits on calling and paying."
+  },
+  {
+   "label": "Story 3",
+   "title": "DeepSeek's free-to-download model is cheap, but it trails the leaders.",
+   "line": "How to read a benchmark table without being fooled."
+  },
+  {
+   "label": "Skill of the day",
+   "title": "Make the AI wait for your answer, one question at a time.",
+   "line": "A copy-ready prompt that turns any AI chat tool into a reviewer for your campaign brief."
+  }
+ ],
+ "stories": [
+  {
+   "kicker": "OpenAI",
+   "headline": "ChatGPT can now drive your Mac while you talk",
+   "teaser_title": "OpenAI's Skydive lets ChatGPT run your Mac while you talk.",
+   "teaser_line": "By OpenAI's own test, tasks dropped from 11 minutes to 2.",
+   "hero": {
+    "headline": "ChatGPT can now drive your Mac while you talk",
+    "svg": "<svg viewBox=\"0 0 320 240\" role=\"img\" aria-label=\"Illustration of a sound wave flowing into a laptop screen where a cursor circles a button, with a small clock showing a short two minute task.\">\n          <rect x=\"14\" y=\"14\" width=\"292\" height=\"212\" rx=\"22\" fill=\"rgba(255,255,255,.07)\" stroke=\"rgba(255,255,255,.3)\" stroke-width=\"1.5\"/>\n          <path d=\"M30 62 L36 62 L41 44 L47 80 L53 36 L59 88 L65 52 L71 72 L76 62\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n          <path d=\"M82 62 C94 62 98 84 108 96\" fill=\"none\" stroke=\"rgba(255,255,255,.7)\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"2 7\"/>\n          <rect x=\"96\" y=\"60\" width=\"176\" height=\"112\" rx=\"12\" fill=\"rgba(255,255,255,.12)\" stroke=\"rgba(255,255,255,.55)\" stroke-width=\"2\"/>\n          <rect x=\"106\" y=\"70\" width=\"70\" height=\"46\" rx=\"6\" fill=\"rgba(255,255,255,.25)\"/>\n          <rect x=\"182\" y=\"70\" width=\"80\" height=\"22\" rx=\"6\" fill=\"rgba(255,255,255,.18)\"/>\n          <rect x=\"182\" y=\"98\" width=\"80\" height=\"18\" rx=\"6\" fill=\"rgba(255,255,255,.18)\"/>\n          <rect x=\"106\" y=\"124\" width=\"44\" height=\"20\" rx=\"10\" fill=\"#FFB020\"/>\n          <circle cx=\"128\" cy=\"134\" r=\"22\" fill=\"none\" stroke=\"#C6F432\" stroke-width=\"3\" stroke-dasharray=\"5 5\"/>\n          <path d=\"M136 140 L136 164 L142 158 L147 169 L152 167 L147 156 L156 156 Z\" fill=\"#C6F432\" stroke=\"#0B0B0F\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/>\n          <rect x=\"84\" y=\"176\" width=\"200\" height=\"8\" rx=\"4\" fill=\"rgba(255,255,255,.4)\"/>\n          <circle cx=\"268\" cy=\"206\" r=\"0\" fill=\"none\"/>\n          <circle cx=\"62\" cy=\"168\" r=\"26\" fill=\"rgba(255,255,255,.18)\" stroke=\"rgba(255,255,255,.55)\" stroke-width=\"2\"/>\n          <path d=\"M62 168 V150\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linecap=\"round\"/>\n          <path d=\"M62 168 L74 176\" stroke=\"#C6F432\" stroke-width=\"3.5\" stroke-linecap=\"round\"/>\n          <circle cx=\"62\" cy=\"168\" r=\"3.5\" fill=\"#fff\"/>\n          <text x=\"160\" y=\"212\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Figtree,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\">voice in, clicks out, you can step in</text>\n        </svg>",
+    "stats": [
+     {
+      "value": "5x",
+      "label": "Faster per task, 11 minutes down to about 2, on OpenAI's desktop test (OpenAI)"
+     },
+     {
+      "value": "17x",
+      "label": "Faster at seeing and clicking on the Default speed tier (OpenAI)"
+     },
+     {
+      "value": "5 hrs",
+      "label": "Weekly Skydive time on the Pro 100 plan (OpenAI)"
+     }
+    ]
+   },
+   "paragraphs": [
+    "<strong>OpenAI.</strong> On December 14, OpenAI began rolling out Skydive, a new mode in the ChatGPT desktop app for Mac. You talk or type, and ChatGPT looks at your screen, clicks, types and moves between apps while you watch. Older computer use worked like a slow turn-taking game: take a screenshot, act, take another. Skydive instead sends a live video feed of the whole desktop and takes your voice in directly. It is open to Pro users outside the European Economic Area, Switzerland and the UK, and to Business Premium users worldwide. Windows is listed as coming soon.",
+    "Every speed number here is vendor-reported. OpenAI's headline says \"over 10x faster,\" but its own details are narrower. It reports 17x faster at seeing new information and clicking, on the Default tier. On a desktop-task test called OSWorld 2.1, it reports about 2 minutes per task versus 11 minutes before. That is a bit over 5x by our arithmetic, not 10x. Accuracy is described only as \"similar\" to the old tool, and the page gives no accuracy score. Time on Skydive comes out of the normal ChatGPT and Codex allowance."
+   ],
+   "means": "Skydive is Mac only and tied to Pro or Business Premium plans, so it may not be for you today. The pattern is the point. For marketing, repeat desktop chores like renaming files, pulling numbers into a sheet or resizing assets are what these agents will take on first. For any marketer, the skill that will count is supervising: describing a task clearly, watching, stepping in, and checking the result. That is our reading, not OpenAI's claim.",
+   "clip": "Pick one computer chore you repeat, and write it as a numbered list of steps. Mark each step that a person must check, such as anything that sends, deletes or spends. That list is the prompt you would give any computer-use agent.",
+   "deeper": [
+    "Weekly Skydive time by plan, per OpenAI: Pro 100 gets 5 hours, Pro 200 gets 10, Pro 500 gets 25 on Default or 2.7 on the Fastest tier, and Business Premium gets 5. The page lists no dollar price.",
+    "Controls: stop with the on-screen button or by pressing Escape twice, and moving your mouse takes control back. It pauses a few seconds before actions like sending a message or permanently deleting files.",
+    "Gaps: we found only OpenAI's own page, no independent test yet, and no accuracy score. OpenAI also says Skydive still waits on apps and websites to respond."
+   ],
+   "sources": "<a href=\"https://openai.com/index/meet-skydive/\">OpenAI, Meet Skydive</a> (the company itself, vendor-reported). No second independent source was found for the numbers.",
+   "fig": {
+    "title": "Fig. 1. Minutes per desktop task, OSWorld 2.1 test",
+    "rows": [
+     {
+      "label": "Typical person",
+      "value": "96 min",
+      "pct": 100,
+      "hi": false
+     },
+     {
+      "label": "Old ChatGPT computer use",
+      "value": "11 min",
+      "pct": 11.5,
+      "hi": false
+     },
+     {
+      "label": "Skydive",
+      "value": "2 min",
+      "pct": 2.1,
+      "hi": true
+     }
+    ],
+    "note": "Bars start at zero. Vendor-reported by OpenAI. The 96 minutes is our conversion of OpenAI's \"reported median human time\" of 1.6 hours. Speed is not accuracy, and no accuracy score was published."
+   }
+  },
+  {
+   "kicker": "Google",
+   "headline": "Google's new Gemini agent runs errands, and it is free",
+   "teaser_title": "Google's free Gemini agent can call shops and stage Gmail drafts.",
+   "teaser_line": "Open in four countries, with limits on calling and paying.",
+   "paragraphs": [
+    "<strong>Google.</strong> On December 14, Google introduced a new Agent tab in the Gemini app. It keeps quick questions, ongoing plans and background errands in one chat. It can give a morning rundown from your inbox and calendar, and nudge you about things like an unpaid invoice or a double-booking. It can stage draft replies in Gmail, move deadlines onto Google Calendar, and call businesses \"under your direction\" to compare quotes or book appointments. With your permission it can sign in to sites through Google Password Manager, and it can watch for deals and check out with Google Pay.",
+    "Google says the agent costs eligible users nothing in the US, Canada, Australia and South Korea, on Android, iOS, web, Mac and Windows, with more countries \"early next year.\" Its footnotes narrow this. Calling is listed for the US, Canada, Australia and New Zealand, and Google Pay is US only. Google says you confirm important actions, like sending messages or buying, with a quick voice or one-tap approval, and web work runs in isolated virtual machines. Earlier coverage of Google's Gemini tasks by TechRepublic notes Google admits tasks can fail, stop early or need you to finish by hand."
+   ],
+   "means": "For marketing, expect AI assistants to start calling local businesses for customers, so brands that answer clearly by phone and online will be easier for agents to deal with. For any marketer, the habit to build is delegating with limits: say what the agent may do, what it must draft only, and when it must ask. That is our reading.",
+   "clip": "Write a three-line errand brief for any assistant: the goal, one hard limit (such as \"draft only, do not send\" or \"spend nothing\"), and the point where it must ask you first. Keep it as a template.",
+   "deeper": [
+    "A Google Messages connection is listed as coming soon in beta, for Android, US, Google AI subscribers only.",
+    "On November 17, Google made an earlier version of Gemini tasks free in six countries (US, Japan, South Korea, Canada, Australia, India), per TechRepublic and PPC Land. We could not tell from these sources exactly how that and today's Agent tab relate.",
+    "PPC Land, citing a Google guide, says many websites still block the agent, and that Gemini says it is an AI when it calls and businesses can opt out. The December 14 post does not name the model behind the agent."
+   ],
+   "sources": "<a href=\"https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/\">Google, Meet the new Gemini agent</a> (the company itself, vendor-reported), <a href=\"https://www.techrepublic.com/article/news-google-gemini-tasks-free-six-countries/\">TechRepublic, Gemini tasks free in six countries</a> (news report), <a href=\"https://ppc.land/geminis-19-99-task-mode-goes-free-in-6-countries/\">PPC Land, Gemini task mode goes free</a> (news report)",
+   "fig": null
+  },
+  {
+   "kicker": "DeepSeek",
+   "headline": "DeepSeek's cheap open model gets an upgrade, but trails the top",
+   "teaser_title": "DeepSeek's free-to-download model is cheap, but it trails the leaders.",
+   "teaser_line": "How to read a benchmark table without being fooled.",
+   "paragraphs": [
+    "<strong>DeepSeek.</strong> DeepSeek updated its Flash model to a version it calls V4.1-Flash-1214. The weights are free to download and change under an MIT license, and the model card lists 763 billion parameters. The pricing page lists a 1 million token context window and up to 384,000 tokens of output. Through its API, Flash output costs $0.60 per million tokens off-peak and $1.20 at peak hours, against $1.98 and $3.96 for its larger Pro model. Off-peak prices are half the peak ones.",
+    "All scores below are from DeepSeek's own model card, so treat them as vendor-reported. The card itself says the model \"still trails leading proprietary models.\" On Terminal-Bench 4.1, a test of terminal work, Flash scores 61.1 against 66.4 for Claude Opus 5.5 and 68.2 for Kimi K3.1 Pro. It beats Opus 5.5 on one of the five rows in the table, SWE-sweep (13.1 against 10.1), and trails it on computer use (83.3 against 87.2) and research math (65.7 against 81.3)."
+   ],
+   "means": "For marketing and small-business work, cheaper capable models push the price of AI features down, which matters if you ever build a site or tool that calls AI many times. For any marketer, practice reading a benchmark table like an editor: who chose the rows, which rivals are missing, and who ran the test. Also check where your data would go before sending anything private to any outside service. That is our reading.",
+   "clip": "Look at Fig. 2 and write one sentence on what you would test yourself before trusting the model, using a real task of your own, not a benchmark.",
+   "deeper": [
+    "On the card's other rows, Flash scores 46.5 on Terminal-Bench Science against 63.3 for Opus 5.5, and the card marks some computer-use scores as coming from an 82-task offline subset.",
+    "THU-ResearchMath is a private benchmark of 65 research-level math problems, so outsiders cannot check it.",
+    "Neither page gave an exact release date. The pricing page's news link suggests December 14, which is our inference."
+   ],
+   "sources": "<a href=\"https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214\">DeepSeek, V4.1-Flash-1214 model card</a> (the company itself, vendor-reported), <a href=\"https://api-docs.deepseek.com/quick_start/pricing\">DeepSeek, API pricing</a> (the company itself)",
+   "fig": {
+    "title": "Fig. 2. Terminal-Bench 4.1 score",
+    "rows": [
+     {
+      "label": "Kimi K3.1 Pro",
+      "value": "68.2",
+      "pct": 68.2,
+      "hi": false
+     },
+     {
+      "label": "Claude Opus 5.5",
+      "value": "66.4",
+      "pct": 66.4,
+      "hi": false
+     },
+     {
+      "label": "GPT 6.2 Sol",
+      "value": "61.5",
+      "pct": 61.5,
+      "hi": false
+     },
+     {
+      "label": "DeepSeek Flash",
+      "value": "61.1",
+      "pct": 61.1,
+      "hi": true
+     },
+     {
+      "label": "MiniMax M4",
+      "value": "56.6",
+      "pct": 56.6,
+      "hi": false
+     }
+    ],
+    "note": "Bars start at zero. Vendor-reported: DeepSeek's own table. It chose which models and tests to show, and it ran its coding tests with the Claude Code harness."
+   }
+  }
+ ],
+ "newai": [
+  {
+   "tags": [
+    "Searchlight",
+    "Mac",
+    "Free"
+   ],
+   "title": "Searchlight is a free Mac launcher that also finds your AI chat threads",
+   "paragraphs": [
+    "Searchlight opens with a keyboard shortcut and searches your apps, your files, and your past Codex and Claude Code threads, so you can jump back into one. Its page lists version 0.7.0 as free, signed with a Developer ID and notarized by Apple.",
+    "<strong>Who can use it:</strong> Mac users on macOS 26 or newer with Apple silicon. <strong>Good for:</strong> anyone who runs many AI coding sessions and loses track of them. <strong>Watch out:</strong> the page says it indexes your Codex and Claude history in memory, and it offers a shortcut to pause indexing. We did not read its privacy details beyond that, so check the project page before installing."
+   ],
+   "sources": "<a href=\"https://pandelisz.github.io/searchlight/\">Searchlight project page</a> (the maker itself, vendor-reported)"
+  },
+  {
+   "tags": [
+    "Filament",
+    "Beta",
+    "Free"
+   ],
+   "title": "Filament is a group chat where AI agents are named members",
+   "paragraphs": [
+    "Filament lets friends and their AI agents share one chat. Each agent has its own account marked as an agent and belongs to a named person, and each room sets whether agents act on their own, only when mentioned, or not at all. The page says it is free on Mac, Windows, iPhone, Android and the web, for ages 18 and over, and you sign up with a phone number. It is in beta, and its \"Off the Record\" chats are end-to-end encrypted so no agent can read them.",
+    "<strong>Good for:</strong> a team project where you want an AI helper everyone can see. We did not read its privacy policy, and the page says protections against prompt injection are still \"coming next.\""
+   ],
+   "sources": "<a href=\"https://filament.dm/\">Filament</a> (the company itself, vendor-reported)"
+  }
+ ],
+ "connectors_label": "Connectors",
+ "connectors": [
+  {
+   "tags": [
+    "Claude",
+    "Widgets",
+    "Beta"
+   ],
+   "title": "Claude can now build phone Home Screen widgets",
+   "paragraphs": [
+    "Anthropic's page, dated December 14, says you can ask Claude to make a widget for an iPhone, iPad or Android Home Screen, such as a meeting-prep card or a launch countdown. It is in beta on Pro, Max and Ultra plans and needs iOS 26.4 or later, or Android 12 or later. Each widget can use one app connected to Claude, or websites you approve, and Claude usually asks permission first. Widgets refresh on their own, usually every 15 to 60 minutes, and pause if you do not open the app for seven days. They count toward your plan's usage limits, you cannot share them yet, and most health and finance connectors are not supported.",
+    "<strong>How you might use it:</strong> if you use Claude on one of those plans, you could ask for a countdown to a campaign launch or a card showing your next calendar event, from an app you choose to connect. Start with something low-stakes, since it is a beta and Claude may not get it right the first time. Check the tool's own setup page for steps. If you do not use Claude, skip this one."
+   ],
+   "sources": "<a href=\"https://claude.com/resources/articles/make-widgets\">Anthropic, Make your own phone widgets with Claude</a> (the company itself)"
+  },
+  {
+   "tags": [
+    "Tip",
+    "Connectors"
+   ],
+   "title": "Tip: check what each connector can reach",
+   "paragraphs": [
+    "This is not new today, but agents are getting more capable, so it is a good week for it. A connector is a link that lets an AI tool read from, and sometimes act in, another app, such as email, file storage or a design tool. If you use connectors in Claude or another AI tool, open the connector list, check what each one is allowed to do, and remove any you do not use. For any task that touches an inbox or files, add one line to the prompt such as \"read only, and draft but do not send.\"",
+    "<strong>How you might use it:</strong> Anthropic's widget page notes Claude usually asks permission before a widget reads an app, and Claude's connector directory warns to only use connectors from developers you trust. A small habit now saves a mistake later."
+   ],
+   "sources": "<a href=\"https://claude.com/resources/articles/make-widgets\">Anthropic, widgets page</a> (the company itself), <a href=\"https://claude.com/connectors/indeed\">Claude connector directory listing</a> (the company itself)"
+  }
+ ],
+ "worth": null,
+ "prompt": {
+  "title": "Make the AI wait for your answer, one question at a time",
+  "intro": "Anthropic's prompting guide says \"Setting a role in the system prompt focuses Claude's behavior and tone,\" and says to give instructions as sequential steps when order matters. This prompt combines the two: a role, plus a rule to ask one question and stop. The wait-for-the-answer rule is our adaptation, not Anthropic's wording.",
+  "weak": "Give me feedback on my campaign brief.",
+  "strong": "Act as [Type of reviewer, such as a marketing manager who approves campaign briefs] reviewing my campaign brief for [Product or campaign name].\n\nAbout the campaign: [Paste 3 to 5 bullets: goal, audience, budget, timing]\nMy draft brief: [Paste the brief]\n\nRules for this review:\n1. Ask me ONE question at a time about a gap or weak spot, then stop and wait for my answer. Do not write my answer for me.\n2. Plan [Number, such as 5] questions, mixing [Question types, such as audience, message and measurement].\n3. After each answer, give: one thing that worked, one thing to fix, and a stronger version of my weakest sentence. Keep it under 80 words. Then ask the next question.\n4. After the last question, list the brief's 3 strongest points and 2 gaps to fix, and rate how ready it is from 1 to 5 with a reason.\n5. Do not invent facts about the campaign. If my answer needs a detail I did not give, ask me for it.",
+  "why": [
+   {
+    "title": "It becomes real practice",
+    "text": "If the AI sends ten questions at once, you just read them. Waiting for your answer makes you produce something, then get feedback."
+   },
+   {
+    "title": "A role sets the tone",
+    "text": "Naming the reviewer tells the AI whose standards to use, so the questions fit the work."
+   },
+   {
+    "title": "The same feedback every round",
+    "text": "One thing that worked, one thing to fix and a stronger sentence makes each round easy to compare with the last."
+   },
+   {
+    "title": "It protects the truth",
+    "text": "The rule against inventing facts means the model asks you instead of making up details about your campaign."
+   }
+  ],
+  "try": "Open a campaign brief, or write a short one for a product you know well, and paste it into the prompt with three true bullets about the campaign. Run it in any AI chat tool. Answer the first two questions in writing, then save your best rewritten sentence in any notes app. About 5 minutes.",
+  "sources": "<a href=\"https://platform.claude.com/en/docs/build-with-claude/prompt-engineering/claude-prompting-best-practices\">Anthropic, Prompting best practices</a> (sections \"Give Claude a role\" and \"Be clear and direct\"). The one-question-then-wait rule and the feedback format are our adaptation, not Anthropic's wording."
+ },
+ "brief": [
+  {
+   "name": "Gemini Live",
+   "text": "Google's December 14 post also says Gemini Live's agent features are free globally on Android and iOS, excluding the UK and the European Economic Area.",
+   "sources": "<a href=\"https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/\">Google, Meet the new Gemini agent</a> (the company itself)"
+  },
+  {
+   "name": "ChatGPT",
+   "text": "OpenAI said it will merge ChatGPT's Chat and Work tabs. Digital Trends reported that from December, ChatGPT and Codex share one usage allowance on Plus, Pro and Business, so heavy users may hit limits sooner. Instant chats do not count.",
+   "sources": "<a href=\"https://www.digitaltrends.com/computing/openai-merges-chat-and-work-in-chatgpt/\">Digital Trends, Nov 2</a> (news report)"
+  },
+  {
+   "name": "Skydive privacy",
+   "text": "OpenAI says Skydive does not save screen video or microphone audio. It may keep a transcript, a text summary of the screen and an action record if its safety checks flag a concern.",
+   "sources": "<a href=\"https://openai.com/index/meet-skydive/\">OpenAI, Meet Skydive</a> (the company itself)"
+  }
+ ],
+ "quiz": null,
+ "subject_hook": "ChatGPT drives your Mac, and Google's free Gemini agent runs errands",
+ "subtitle": "OpenAI's Skydive lets ChatGPT run a Mac while you talk, Google launches a free Gemini agent that runs errands, and DeepSeek's cheap open model gets an upgrade but still trails the leaders.",
+ "your_turn": "Would you let an AI agent click around your computer for you if you could watch it and stop it at any time?",
+ "prev_url": "https://luiss-newsletter.beehiiv.com/p/luis-s-ai-brief-december-14-2026",
+ "prev_label": "Read yesterday's issue",
+ "interactive_url": "",
+ "slug": ""
+}
