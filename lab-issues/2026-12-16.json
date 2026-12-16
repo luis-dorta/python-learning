@@ -1,0 +1,273 @@
+{
+ "vol": 1,
+ "no": 31,
+ "date_long": "Wednesday, December 16, 2026",
+ "tiles": [
+  {
+   "label": "Lead story",
+   "title": "AI may be lifting productivity, but not yet unemployment.",
+   "line": "Anthropic's new report, and the catch for people just starting out."
+  },
+  {
+   "label": "Story 2",
+   "title": "Google's Lyria 4 can fix one part of a song and keep the rest.",
+   "line": "What it means for ad soundtracks, and what to check first."
+  },
+  {
+   "label": "Story 3",
+   "title": "OpenAI says top firms use AI 8 times more than typical ones.",
+   "line": "The gap is in habits, like plugins and reusable skills."
+  },
+  {
+   "label": "Skill of the day",
+   "title": "Say which rule wins when two instructions clash.",
+   "line": "A launch-email prompt with ranked rules. 5 minutes to try."
+  }
+ ],
+ "stories": [
+  {
+   "kicker": "Anthropic",
+   "headline": "AI shows up in productivity before it shows up in layoffs",
+   "teaser_title": "AI may be lifting productivity, but not yet unemployment.",
+   "teaser_line": "Anthropic's new report, and the catch for people just starting out.",
+   "hero": {
+    "headline": "AI shows up in productivity before it shows up in layoffs",
+    "svg": "<svg viewBox=\"0 0 320 240\" role=\"img\" aria-label=\"Illustration of one line climbing steeply and another staying nearly flat, next to a ladder whose lowest rung is missing.\">\n          <rect x=\"14\" y=\"14\" width=\"292\" height=\"212\" rx=\"22\" fill=\"rgba(255,255,255,.07)\" stroke=\"rgba(255,255,255,.3)\" stroke-width=\"1.5\"/>\n          <path d=\"M36 40 V172 H196\" fill=\"none\" stroke=\"rgba(255,255,255,.55)\" stroke-width=\"2\" stroke-linecap=\"round\"/>\n          <path d=\"M42 158 C80 152 108 130 134 104 C156 82 170 62 190 46\" fill=\"none\" stroke=\"#C6F432\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n          <path d=\"M42 162 C90 160 140 154 190 150\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-dasharray=\"3 9\"/>\n          <circle cx=\"190\" cy=\"46\" r=\"7\" fill=\"#C6F432\"/>\n          <path d=\"M230 42 V182 M278 42 V182\" stroke=\"#fff\" stroke-width=\"4.5\" stroke-linecap=\"round\"/>\n          <path d=\"M230 62 H278 M230 92 H278 M230 122 H278\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n          <path d=\"M232 156 H276\" stroke=\"#FFB020\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"4 8\"/>\n          <text x=\"160\" y=\"208\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Figtree,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\">output up, the first step less clear</text>\n        </svg>",
+    "stats": [
+     {
+      "value": "6 pts",
+      "label": "Extra speed-up in yearly productivity growth in the most AI-exposed industries (Anthropic research)"
+     },
+     {
+      "value": "0.3 to 1",
+      "label": "Points AI may be adding to US productivity growth each year since 2025, Anthropic's cautious estimate"
+     },
+     {
+      "value": "~20%",
+      "label": "Drop in computing majors at four-year US colleges since 2024 (as reported by Anthropic)"
+     }
+    ]
+   },
+   "paragraphs": [
+    "<strong>Anthropic.</strong> On December 15, Anthropic published a new edition of its Economic Index. It finds that output per hour in the industries most exposed to AI is more than 20% above late 2022, compared with 3% in less exposed ones. It also finds no clear sign that AI has raised unemployment so far. The national rate it cites is 4.0%, and the gap between exposed and other workers has held steady. Real hourly pay has moved almost in step for both groups. The authors add that AI is probably not the only cause of the productivity jump.",
+    "The catch is at the entry level. The report notes that junior employment has fallen more than average in AI-exposed jobs, citing outside research. It also says its unemployment measure cannot capture first-time workers, and people aged 22 to 24 are only about 2% of the labor force. So a rough patch for new graduates could be hard to see in the headline number. Anthropic sells AI, so read this as serious research from an interested party."
+   ],
+   "means": "For marketing students and people early in their careers, a calm unemployment rate is not a promise about entry-level jobs. The safer bet is showing that you can use AI to finish real work and check it: a campaign draft, a research summary with sources, a small site. For marketing teams, more output per person can mean fewer junior chores and higher expectations for judgment. That is our reading, not the report's claim.",
+   "clip": "Take one recent piece of marketing work, such as a campaign brief or a social post, and write two lines about it in this shape: what you made, what AI helped with, and what you checked or fixed yourself. The last part is what shows judgment.",
+   "deeper": [
+    "In Anthropic's survey of about 650 Claude users, people in exposed jobs who said AI raises their productivity a lot or more rose from 73% in April to 84% in October. The survey covers personal plans only, not work accounts.",
+    "Workers in more exposed jobs reported slower hiring more often, 34% against 25%, but that gap did not clearly grow from April to October.",
+    "The report cites outside research saying job outcomes have soured for graduates of highly exposed majors, including computer science, statistics and journalism.",
+    "Gaps: the report has no marketing-specific finding, the computing enrollment figures for 2026 are preliminary, and we found summaries but no independent review yet."
+   ],
+   "sources": "<a href=\"https://www.anthropic.com/research/economic-index-december-2026-report\">Anthropic, Economic Index report: Undercurrents</a> (the company's own research), <a href=\"https://mlq.ai/news/anthropic-economic-index-sees-6-point-productivity-jump-20-cs-drop/\">MLQ, summary of the report</a> (AI-produced news summary)",
+   "fig": {
+    "title": "Fig. 1. Growth in output per hour since late 2022",
+    "rows": [
+     {
+      "label": "AI-exposed industries",
+      "value": "20%+",
+      "pct": 100,
+      "hi": true
+     },
+     {
+      "label": "Less exposed",
+      "value": "3%",
+      "pct": 15,
+      "hi": false
+     }
+    ],
+    "note": "Bars start at zero. The top bar is drawn at 20, and the report says \"over 20%.\" Calculated and published by Anthropic from US government data. It is correlation, not proof that AI caused the gap."
+   }
+  },
+  {
+   "kicker": "Google",
+   "headline": "Google's new music model lets you edit a song instead of starting over",
+   "teaser_title": "Google's Lyria 4 can fix one part of a song and keep the rest.",
+   "teaser_line": "What it means for ad soundtracks, and what to check first.",
+   "paragraphs": [
+    "<strong>Google.</strong> On December 15, Google launched Lyria 4, a model that makes music and then lets you change one piece of it. You can rework a single section or instrument, turn a hummed tune into an instrument part, or translate the lyrics while keeping the melody. Translation covers English, Spanish, French, Italian, Portuguese and Japanese. Tracks run from 45 seconds to five minutes, and every one carries Google's invisible SynthID watermark.",
+    "Access differs by product. It is available in Google Flow Music now and rolling out to the Gemini API and AI Studio, where uploads are instrumental only for the moment. In the Gemini app it is an early preview for Google AI Ultra subscribers. YouTube Shorts creators are getting it through Dream Track. Neither Google page we read lists a price. Google also says it is still working on fine mixing, complex timing changes and pronunciation in some languages."
+   ],
+   "means": "For marketing, the useful part is revision. A client who likes a jingle but not the second line can get that line changed, and a campaign can be tried in Spanish and English from one track. Before anything goes in a paid ad, check the usage rights and the platform's AI rules. Music Business Worldwide reports that Google faces a lawsuit over how the earlier Lyria 3 was trained, which Google has asked a court to dismiss. That is a reason to be careful, not a ruling.",
+   "clip": "Write a sound brief for a made-up product in four lines: mood, tempo, length, and the one line people should remember. A brief like this works for a person or a model.",
+   "deeper": [
+    "Google says the model plans a timestamped outline before it generates audio, which is why one section can be edited. Audio is rendered at 48 kHz.",
+    "On the Gemini API, prompts that name certain artists or songs are blocked, and vocal uploads are not permitted.",
+    "Google says broader access and editing tools in the Gemini app arrive in the coming months, and Gemini for business has a private preview.",
+    "We found no independent listening test yet, so how good the edits sound is Google's claim."
+   ],
+   "sources": "<a href=\"https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/\">Google DeepMind, Lyria 4</a> (the company itself, vendor-reported), <a href=\"https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/\">Google Labs, Lyria 4 in Flow Music</a> (the company itself), <a href=\"https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/\">Music Business Worldwide</a> (news report)",
+   "fig": null
+  },
+  {
+   "kicker": "OpenAI",
+   "headline": "The AI gap between companies is mostly about how they work",
+   "teaser_title": "OpenAI says top firms use AI 8 times more than typical ones.",
+   "teaser_line": "The gap is in habits, like plugins and reusable skills.",
+   "paragraphs": [
+    "<strong>OpenAI.</strong> OpenAI published new business usage data on December 15. In November, the top 10% of its business customers produced 8.1 times more AI output per active user than typical firms, up from 4.9 times in May. Output is counted in tokens, the small chunks of text a model writes. OpenAI says this does not directly measure business value or cost, so a bigger number does not mean better work.",
+    "The more useful part is what heavy users do differently. They are more likely to regularly connect AI to work apps with plugins, save instructions as reusable skills, and let it operate a browser or computer. Agent-style products made up 76% of business output by November, up from 38% in May. The most common task in the sample was still writing and recording information, at 22%, ahead of decisions and problem solving at 12%."
+   ],
+   "means": "Even at the top firms, most people do not use these features regularly. That is an opening for any marketer or marketing team. One repeatable workflow, such as a saved set of instructions for a weekly campaign report, is something many teams do not have yet. \"We built a process\" says more than \"we use AI.\" That is our reading.",
+   "clip": "Pick one thing you ask AI for more than twice a week, such as a social post audit or a customer feedback summary. Save the instructions in any notes app, or as a saved skill if your AI tool offers one, with a clear name, so the next run takes one step.",
+   "deeper": [
+    "\"Typical\" means firms from the 45th to 55th percentile, and \"top\" means the highest 10%.",
+    "About 80% of weekly users at top firms were allowed to use plugins, against 59% to 65% at typical firms. Permission and actual use are far apart.",
+    "OpenAI reports that BNY cut legal review time by 75% on vendor agreements. That is a company example, not an average.",
+    "OpenAI says it changed its method, so do not compare these figures directly with the round VKTR covered in August."
+   ],
+   "sources": "<a href=\"https://openai.com/signals/enterprise-data/\">OpenAI, Enterprise Signals</a> (the company itself, vendor-reported), <a href=\"https://openai.com/index/enterprise-ai-in-2027/\">OpenAI, announcement of the data</a> (the company itself), <a href=\"https://www.vktr.com/ai-news/openai-data-shows-top-enterprise-ai-users-now-consume-8x-more-than-typical-firms/\">VKTR, on the earlier round</a> (news report, August)",
+   "fig": {
+    "title": "Fig. 2. Share of users who regularly use each feature",
+    "rows": [
+     {
+      "label": "Skills, top firms",
+      "value": "42%",
+      "pct": 42,
+      "hi": true
+     },
+     {
+      "label": "Skills, typical",
+      "value": "16%",
+      "pct": 16,
+      "hi": false
+     },
+     {
+      "label": "Plugins, top firms",
+      "value": "23%",
+      "pct": 23,
+      "hi": true
+     },
+     {
+      "label": "Plugins, typical",
+      "value": "6%",
+      "pct": 6,
+      "hi": false
+     },
+     {
+      "label": "Computer use, top",
+      "value": "15%",
+      "pct": 15,
+      "hi": true
+     },
+     {
+      "label": "Computer use, typical",
+      "value": "2%",
+      "pct": 2,
+      "hi": false
+     }
+    ],
+    "note": "Bars start at zero. Vendor-reported by OpenAI, for November 15 to 21, counting use on at least three days. It describes OpenAI's own customers only."
+   }
+  }
+ ],
+ "newai": [
+  {
+   "tags": [
+    "Gemini",
+    "Mac",
+    "Free"
+   ],
+   "title": "Gemini's computer use on Mac is now free for more people",
+   "paragraphs": [
+    "Google's release notes for December 15 say Gemini can now work through tasks in your Mac apps without a paid plan. It runs in its own virtual screen. You pick which apps it can touch, you can stop it with one click, and it asks you to confirm sensitive actions.",
+    "<strong>Who can use it:</strong> adults with personal Google accounts in the US, India, Japan and Korea, in English, rolling out now. <strong>Good for:</strong> seeing what a computer-use agent can do without paying. <strong>Watch out:</strong> start with apps that hold nothing private, and watch the first few runs."
+   ],
+   "sources": "<a href=\"https://gemini.google/release-notes/\">Google, Gemini release notes</a> (the company itself, vendor-reported)"
+  },
+  {
+   "tags": [
+    "Claude Code",
+    "Voice",
+    "Beta"
+   ],
+   "title": "You can now talk to Claude Code out loud",
+   "paragraphs": [
+    "Anthropic added voice conversations to Claude Code, its coding assistant, on web and desktop on December 15. You pick \"Talk to Claude\" in a session, say what you want, and it keeps working and reports back.",
+    "<strong>Who can use it:</strong> Pro, Max, Ultra and Team plans. <strong>Good for:</strong> talking through a website fix or a small script while you think. The announcement does not mention the terminal version, and it lists no usage limits, so check your plan's usage as you try it. If you do not use Claude Code, skip this one."
+   ],
+   "sources": "<a href=\"https://claude.com/changelog/voice-conversations-in-claude-code\">Anthropic changelog, Voice conversations in Claude Code</a> (the company itself)"
+  }
+ ],
+ "connectors_label": "Connectors",
+ "connectors": [
+  {
+   "tags": [
+    "Claude",
+    "Design"
+   ],
+   "title": "Update: Claude Design now lives inside Claude",
+   "paragraphs": [
+    "New since our December 8 reminder: the move has happened. In Claude, Anthropic's AI assistant, you can now start a design from any chat, from Claude Code or from the Artifacts page, on every plan from Free up. The old claude.ai/design site closed December 14. Its chats and comments did not move and can no longer be read.",
+    "<strong>How you might use it:</strong> if you had old projects there, follow Anthropic's Help Center steps to move or download them before they are deleted. For new work, try a rough page layout in Claude, then finish graphics in a design tool such as Canva."
+   ],
+   "sources": "<a href=\"https://claude.com/changelog/claude-design-built-into-claude\">Anthropic changelog, Claude Design built into Claude</a> (the company itself)"
+  },
+  {
+   "tags": [
+    "Claude",
+    "Projects",
+    "Beta"
+   ],
+   "title": "Old Claude chats can now be moved into Projects",
+   "paragraphs": [
+    "Since December 14, Claude users on Pro, Max and Ultra plans can take their own existing chats and file them into private Projects. Open a chat's menu, choose \"Move to project,\" and pick one. It is in beta and still rolling out, and a move cannot be undone.",
+    "<strong>How you might use it:</strong> gather scattered chats about one goal, such as a product launch or a research topic, so the history sits in one place. Pick the project carefully before you move anything. Other AI chat tools have similar folders, so the same habit works there."
+   ],
+   "sources": "<a href=\"https://claude.com/changelog/move-chats-into-projects\">Anthropic changelog, Move chats into projects</a> (the company itself)"
+  }
+ ],
+ "worth": null,
+ "prompt": {
+  "title": "Say which rule wins when two instructions clash",
+  "intro": "\"Keep it short\" and \"include everything\" cannot both win. OpenAI's GPT-5 prompting guide warns that \"contradictory or vague instructions can be more damaging\" to that model, which spends effort trying to reconcile them. Numbering your rules by priority settles the fight before it starts. The ranking format is our adaptation, not OpenAI's wording.",
+  "weak": "Write a launch email for our new product. Keep it short, include every feature, and sound exciting but not pushy.",
+  "strong": "Write a launch email for [Product name] to [Audience, such as existing customers].\n\nProduct facts: [Paste 4 to 6 true bullets]\nThe goal: [The one action readers should take]\n\nRules in priority order. If two rules clash, the lower number wins.\n1. Use only facts from my bullets. Never invent or inflate anything.\n2. Stay under [Word limit, such as 150] words.\n3. Cover the [Number, such as 2] features that matter most to this audience.\n4. Sound [Tone, such as warm and confident] without hype.\n\nAfter the email, list any place where rules clashed, or where my bullets could not support a point, one line each.",
+  "why": [
+   {
+    "title": "No silent guessing",
+    "text": "The AI no longer has to decide on its own whether length or completeness matters more."
+   },
+   {
+    "title": "Truth sits on top",
+    "text": "With facts as rule 1, a short word limit or a confident tone can never justify making something up."
+   },
+   {
+    "title": "Limits are exact",
+    "text": "A word count and a number of features are easier to follow and to check than \"short.\""
+   },
+   {
+    "title": "You see the trade-offs",
+    "text": "The list at the end shows what was left out, so you can change the ranking and run it again."
+   }
+  ],
+  "try": "Take a request you use for marketing work, such as a campaign brief or a content calendar. Circle two instructions that could fight, such as \"detailed\" and \"one page.\" Number your rules, run it again in any AI chat tool, and compare the two answers. About 5 minutes.",
+  "sources": "<a href=\"https://developers.openai.com/cookbook/examples/gpt-5/gpt-5_prompting_guide\">OpenAI, GPT-5 prompting guide</a> (an archived guide, the part on instruction following), <a href=\"https://platform.claude.com/en/docs/build-with-claude/prompt-engineering/claude-prompting-best-practices\">Anthropic, Prompting best practices</a> (section \"Be clear and direct\")"
+ },
+ "brief": [
+  {
+   "name": "Salesforce",
+   "text": "Salesforce in Claude is now generally available for Team and Enterprise plans, with new marketing skills. An admin has to connect it first. Worth knowing if your team runs its marketing in Salesforce.",
+   "sources": "<a href=\"https://claude.com/changelog/salesforce-in-claude-is-generally-available\">Anthropic changelog, Dec 15</a> (the company itself)"
+  },
+  {
+   "name": "Anthropic",
+   "text": "Anthropic says about 43,000 AI agents ran at once on its busiest internal platform in October, against about 5,300 employees. It also warns that its activity figures can overstate how much gets done.",
+   "sources": "<a href=\"https://www.anthropic.com/institute/scaling-agents\">Anthropic Institute</a> (the company itself)"
+  },
+  {
+   "name": "Vereigen",
+   "text": "A B2B marketing report promoted by Vereigen Media cites a survey where 95% said their organization uses AI, but only 8% called that use advanced. It is a company press release, and no sample size is given.",
+   "sources": "<a href=\"https://www.globenewswire.com/news-release/2026/12/15/3421543/0/en/ai-in-b2b-marketing-report-finds-95-adoption-but-only-8-of-marketers-have-reached-advanced-implementation.html\">GlobeNewswire release, Dec 15</a> (vendor-reported)"
+  }
+ ],
+ "quiz": null,
+ "subject_hook": "AI lifts productivity but not unemployment, and Google's Lyria 4 edits songs",
+ "subtitle": "Anthropic finds AI may be lifting productivity without raising unemployment yet, Google's Lyria 4 lets you edit one part of a song, and OpenAI says top firms use AI 8 times more than typical ones.",
+ "your_turn": "If an AI tool let you change one line of an ad jingle without redoing the whole track, would you trust it for a real campaign?",
+ "prev_url": "https://luiss-newsletter.beehiiv.com/p/luis-s-ai-brief-december-15-2026",
+ "prev_label": "Read yesterday's issue",
+ "interactive_url": "",
+ "slug": ""
+}
