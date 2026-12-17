@@ -1,0 +1,266 @@
+{
+ "vol": 1,
+ "no": 32,
+ "date_long": "Thursday, December 17, 2026",
+ "tiles": [
+  {
+   "label": "Lead story",
+   "title": "Four states ask a court to pause the riskiest AI work.",
+   "line": "Who got sued, what the states want, and what is still undecided."
+  },
+  {
+   "label": "Story 2",
+   "title": "Google will pay $1 billion over Gemini and children.",
+   "line": "Why \"on by default\" can be a costly choice."
+  },
+  {
+   "label": "Story 3",
+   "title": "Marketers say AI makes them faster. Customer costs are another matter.",
+   "line": "A 650-person survey, and the number to watch."
+  },
+  {
+   "label": "Skill of the day",
+   "title": "Ask the AI to fix the prompt, not just the answer.",
+   "line": "A short repair prompt you can reuse. 5 minutes to try."
+  }
+ ],
+ "stories": [
+  {
+   "kicker": "Courts",
+   "headline": "Four states want a judge to put a brake on frontier AI",
+   "teaser_title": "Four states ask a court to pause the riskiest AI work.",
+   "teaser_line": "Who got sued, what the states want, and what is still undecided.",
+   "hero": {
+    "headline": "Four states want a judge to put a brake on frontier AI",
+    "svg": "<svg viewBox=\"0 0 320 240\" role=\"img\" aria-label=\"Illustration of a courthouse with four columns and a pause sign in front of a computer chip.\">\n          <rect x=\"14\" y=\"14\" width=\"292\" height=\"212\" rx=\"22\" fill=\"rgba(255,255,255,.07)\" stroke=\"rgba(255,255,255,.3)\" stroke-width=\"1.5\"/>\n          <path d=\"M34 82 L104 42 L174 82 Z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linejoin=\"round\"/>\n          <path d=\"M50 96 V160 M86 96 V160 M122 96 V160 M158 96 V160\" stroke=\"#fff\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n          <path d=\"M34 176 H174\" stroke=\"#fff\" stroke-width=\"5\" stroke-linecap=\"round\"/>\n          <rect x=\"208\" y=\"72\" width=\"74\" height=\"74\" rx=\"14\" fill=\"none\" stroke=\"#C6F432\" stroke-width=\"4\"/>\n          <path d=\"M224 58 V72 M245 58 V72 M266 58 V72 M224 146 V160 M245 146 V160 M266 146 V160 M194 90 H208 M194 109 H208 M194 128 H208\" stroke=\"#C6F432\" stroke-width=\"3.5\" stroke-linecap=\"round\"/>\n          <circle cx=\"245\" cy=\"109\" r=\"25\" fill=\"#FFB020\"/>\n          <path d=\"M237 98 V120 M253 98 V120\" stroke=\"#2A1B00\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n          <text x=\"160\" y=\"208\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Figtree,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\">asked for, not yet ordered</text>\n        </svg>",
+    "stats": [
+     {
+      "value": "4",
+      "label": "States suing: Rhode Island, Kentucky, New Hampshire and New Mexico"
+     },
+     {
+      "value": "4",
+      "label": "Kinds of legal claim, from negligence to children's privacy"
+     },
+     {
+      "value": "10%",
+      "label": "Minimum share of computing power the states want spent on safety research"
+     }
+    ]
+   },
+   "paragraphs": [
+    "<strong>Courts.</strong> On December 16, the attorneys general of Rhode Island, Kentucky, New Hampshire and New Mexico filed suit in federal court in Rhode Island. The targets include OpenAI, Anthropic, Google and its parent Alphabet, Meta and SpaceX, plus China's Alibaba, DeepSeek, Moonshot AI and Z.ai. The states call high-risk AI development an abnormally dangerous activity. They also claim public nuisance, negligence and violations of a federal children's privacy law. They seek no money penalties and say commonly used commercial AI is not the target.",
+    "They want the companies to stop training and releasing new high-risk models until outside checks find them reasonably safe, watched by court-approved monitors the companies pay for. They also ask for incident reporting and whistleblower protection. A separate request for a quicker, early order is aimed at five US firms. The Associated Press reported that the US companies had not immediately answered requests for comment. Nothing has been decided."
+   ],
+   "means": "\"Our AI is safe\" is turning from a slogan into something a company may have to prove. In marketing or communications work, expect more care over any claim about an AI product. Be ready to ask \"what is the evidence?\" before you write the headline. That is our reading, not anything the court has said.",
+   "clip": "Imagine a made-up company is sued over its product. Write a three-sentence holding statement: what you know, what you are doing, and when you will say more. Promise nothing you cannot prove.",
+   "deeper": [
+    "The states filed expert and whistleblower statements with their request for an early order.",
+    "TechCrunch reports the states also want no more than 10% of research spending aimed at making models more capable.",
+    "TechCrunch also reports that the requested limits would end if the federal government adopted comparable protections.",
+    "New Mexico's attorney general called the \"abnormally dangerous\" argument the most novel one. We found no independent legal view on its chances."
+   ],
+   "sources": "<a href=\"https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent\">Rhode Island Attorney General, announcement of the suit</a> (one of the states suing), <a href=\"https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/\">TechCrunch</a> (news report), <a href=\"https://www.abc.net.au/news/2026-12-17/us-states-sue-ai-giants-over-high-risk-models/107509656\">ABC News Australia, Associated Press story</a> (news report)",
+   "fig": null
+  },
+  {
+   "kicker": "FTC",
+   "headline": "Google settles for $1 billion over AI switched on for kids",
+   "teaser_title": "Google will pay $1 billion over Gemini and children.",
+   "teaser_line": "Why \"on by default\" can be a costly choice.",
+   "paragraphs": [
+    "<strong>FTC.</strong> On December 16, the US Federal Trade Commission said Google will pay $1 billion to settle charges that it turned on Gemini, including a Gemini chat feature in Search, for children under 13 without properly telling parents and schools or getting consent. The FTC calls it the largest amount ever obtained under its children's privacy rule. A federal judge still has to approve the order.",
+    "The order would require a Search version without AI chat modes for under-13s, controls that let parents and schools turn Gemini off, and deletion of certain children's data collected through Gemini. Google says schools and parents will be able to choose a Search without AI Overviews, AI Mode or Lens \"in the coming months.\" Its post does not concede the charges."
+   ],
+   "means": "A default setting is a marketing and product decision with legal weight. If you work on sign-ups, apps or school audiences, ask who is on the other end, what switches on by itself, and whether the notice is easy to find. A clear choice builds more trust than a buried one.",
+   "clip": "Open one app's sign-up or settings screen. Find something switched on by default. Rewrite its notice as one plain sentence with a clear yes or no.",
+   "deeper": [
+    "The FTC alleges that Google pushed Gemini to children in May 2025 without added safeguards, after ignoring warnings from employees.",
+    "It also alleges that an April 2025 sign-up notice mentioned Gemini only indirectly, behind \"show more\" buttons.",
+    "Google may not charge more or retaliate against parents and schools that choose the web-only option.",
+    "The complaint and proposed order were filed in federal court in Northern California. The Commission voted 2-0."
+   ],
+   "sources": "<a href=\"https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law\">FTC press release</a> (the agency bringing the case), <a href=\"https://blog.google/products-and-platforms/products/education/ai-products-controls/\">Google, AI product controls for schools and parents</a> (the company itself), <a href=\"https://www.pbs.org/newshour/nation/tiktok-reaches-400-million-settlement-with-justice-department-over-childrens-privacy\">PBS NewsHour, AP story on the TikTok settlement</a> (news report, August)",
+   "fig": {
+    "title": "Fig. 1. Two children's privacy settlements in 2026",
+    "rows": [
+     {
+      "label": "Google, December",
+      "value": "$1B",
+      "pct": 100,
+      "hi": true
+     },
+     {
+      "label": "TikTok, August",
+      "value": "$400M",
+      "pct": 40,
+      "hi": false
+     }
+    ],
+    "note": "Bars start at zero. Figures are from the FTC (Google, awaiting court approval) and the Associated Press (TikTok, announced by the Justice Department). The cases differ, so the bars compare size only."
+   }
+  },
+  {
+   "kicker": "Supermetrics",
+   "headline": "AI is speeding up marketing work faster than it is lowering customer costs",
+   "teaser_title": "Marketers say AI makes them faster. Customer costs are another matter.",
+   "teaser_line": "A 650-person survey, and the number to watch.",
+   "paragraphs": [
+    "<strong>Supermetrics.</strong> Supermetrics, which sells marketing analytics software, surveyed 650 marketing managers and more senior staff between October 29 and December 8. It found 87% face higher expectations to show productivity and 67% finish recurring tasks faster than a year ago. Only 24% reported a better customer acquisition cost, which is what you spend to win one customer.",
+    "Those numbers measure different things, and the survey cannot show that AI caused either. It also found a control gap. Some 14% let AI change ad bids or budgets on its own within set limits. Of that group, 41% had neither a log of what the AI changed nor a way to undo it. And 20% of respondents have scaled back ad creative made with AI."
+   ],
+   "means": "\"We use AI to work faster\" is becoming ordinary. A stronger way to report AI work links the time saved to a result, such as cost per lead or sales, and says how you checked it. Knowing when to keep a person in charge of the budget is a skill too. That is our reading.",
+   "clip": "Pick one recurring marketing task, such as a content calendar or a social post audit. Write one line with the task, the time AI could save, and the business number you would check to see if it helped.",
+   "deeper": [
+    "52% use a tool they built or customized with AI.",
+    "21% put the time they saved into customer research.",
+    "58% have run into AI recommendations that missed business context.",
+    "Only 19% trust AI insights a great deal or completely, while 63% trust them moderately."
+   ],
+   "sources": "<a href=\"https://supermetrics.com/marketing-data-report-2027\">Supermetrics, Marketing Data Report 2027</a> (the company itself, vendor-reported), <a href=\"https://www.globenewswire.com/news-release/2026/12/16/3422377/0/en/supermetrics-2027-marketing-data-report-reveals-how-ai-is-reshaping-marketing-spend-creativity-and-workplace-productivity.html\">Supermetrics press release</a> (vendor-reported), <a href=\"https://www.unite.ai/supermetrics-ai-marketing-productivity-customer-acquisition-cost/\">Unite.AI on the survey</a> (news report written by an AI agent with editorial review)",
+   "fig": {
+    "title": "Fig. 2. Share of surveyed marketers reporting each",
+    "rows": [
+     {
+      "label": "Higher output expected",
+      "value": "87%",
+      "pct": 87,
+      "hi": false
+     },
+     {
+      "label": "Faster routine tasks",
+      "value": "67%",
+      "pct": 67,
+      "hi": false
+     },
+     {
+      "label": "Better acquisition cost",
+      "value": "24%",
+      "pct": 24,
+      "hi": true
+     }
+    ],
+    "note": "Bars start at zero. Vendor-reported by Supermetrics. These are people's own answers, not audited campaign results."
+   }
+  }
+ ],
+ "newai": [
+  {
+   "tags": [
+    "Meta",
+    "Image and video",
+    "Paid API"
+   ],
+   "title": "Meta's Muse Video 2 and Muse Image 2",
+   "paragraphs": [
+    "Meta showed two new models on December 16. The video model makes clips of up to 30 seconds from a prompt, can edit or extend them, and accepts pictures, video or audio as references. Listed API prices are $0.01 per image and $0.08 per second of video.",
+    "<strong>Who can use it:</strong> Meta points to Muse at muse.ai and to its developer API. The post we read names no plans or regions. <strong>Good for:</strong> rough storyboards for an ad idea. By our math, 30 seconds of output would list near $2.40 before any input video. <strong>Watch out:</strong> these are Meta's own examples, with no test results. Check usage rights before client work."
+   ],
+   "sources": "<a href=\"https://research.meta.ai/blog/muse-video2-and-image2\">Meta, Muse Video 2 and Muse Image 2</a> (the company itself, vendor-reported)"
+  },
+  {
+   "tags": [
+    "Adobe",
+    "Photo editing"
+   ],
+   "title": "Photoshop and Lightroom get a generative AI off switch",
+   "paragraphs": [
+    "Update to Photoshop 28.1, Lightroom Classic 16.1 or Lightroom 10.1, then uncheck \"Enable generative AI features\" in Preferences. It is on by default. Turning it off disables tools such as Generative Fill, while Select Subject and Masking still work. It does not remove AI labels already in a file or block third-party plugins.",
+    "<strong>Good for:</strong> a contest, brand or client that bans generated edits."
+   ],
+   "sources": "<a href=\"https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud\">Adobe blog</a> (the company itself), <a href=\"https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/\">TechCrunch</a> (news report)"
+  },
+  {
+   "tags": [
+    "Google",
+    "Voice"
+   ],
+   "title": "Gemini Live Duplex 1 can listen while it talks",
+   "paragraphs": [
+    "Google's new voice model sees, listens and speaks at the same time, so you can cut in. Developers can try it in Google AI Studio and the Live API. It is mainly tuned for English.",
+    "<strong>Good for:</strong> testing how a voice-based brand assistant might feel. Google's ranking claims are its own."
+   ],
+   "sources": "<a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/\">Google, Gemini Live models</a> (the company itself, vendor-reported)"
+  }
+ ],
+ "connectors_label": "Connectors",
+ "connectors": [
+  {
+   "tags": [
+    "Claude",
+    "Sign-in",
+    "Beta"
+   ],
+   "title": "Some plugins now let you sign in with a Claude account",
+   "paragraphs": [
+    "Since December 16, supported plugins can offer a Claude account as the login. Claude is Anthropic's AI assistant. The option is in beta on Free, Pro, Max, Ultra and Team plans. It covers creating an account and signing in only, so it does not hand the app your Claude usage. Unite.AI lists Airtable, Evernote and Zapier as supported.",
+    "<strong>How you might use it:</strong> if you already use Claude, this can mean one less password when you try a new plugin. Read what the approval screen shares before you accept. If you do not use Claude, nothing changes for you."
+   ],
+   "sources": "<a href=\"https://claude.com/changelog/sign-in-with-claude-is-now-available\">Anthropic changelog, Sign in to plugins</a> (the company itself), <a href=\"https://www.unite.ai/anthropic-launches-sign-in-with-claude-beta-for-plugins-and-apps/\">Unite.AI</a> (news report written by an AI agent)"
+  },
+  {
+   "tags": [
+    "Claude",
+    "PowerPoint"
+   ],
+   "title": "Claude for PowerPoint builds several slides at once",
+   "paragraphs": [
+    "This feature of the Claude add-in for Microsoft PowerPoint became generally available on December 16 for Claude's Pro, Max, Team and Enterprise plans, on the web, Windows and Mac in supported PowerPoint versions. Anthropic says it follows your deck or template and picks a chart that fits the data.",
+    "<strong>How you might use it:</strong> give it a brand template and an outline for a campaign pitch, then check every number and chart against your source. Without the add-in, any AI chat tool can draft the slide outline for you to build by hand."
+   ],
+   "sources": "<a href=\"https://claude.com/changelog/claude-for-powerpoint-parallel-slides\">Anthropic changelog, Claude for PowerPoint</a> (the company itself)"
+  }
+ ],
+ "worth": null,
+ "prompt": {
+  "title": "Ask the AI to fix the prompt itself",
+  "intro": "When an answer keeps missing, stop saying \"try again.\" Show the AI the prompt you used, what you wanted and what you got, and ask which words to add or remove. OpenAI's GPT-5 prompting guide calls this metaprompting. Its template asks the model to keep \"as much of the existing prompt intact as possible.\"",
+  "weak": "That's not what I wanted. Try again and make it better.",
+  "strong": "Here is a prompt I used:\n[Paste the prompt]\n\nWhat I wanted: [Describe the result you wanted]\nWhat I got instead: [Describe what went wrong, or paste part of the answer]\n\nDo not redo the task yet. From your own point of view, explain which phrases in my prompt, or which missing details, probably caused the miss.\n\nThen suggest the smallest additions or deletions that would fix it. Keep as much of my prompt as possible.\n\nShow the revised prompt in full, and list each change with one line on why.",
+  "why": [
+   {
+    "title": "It shows the gap",
+    "text": "Wanted and got, side by side, give the AI something concrete to diagnose. \"Better\" gives it nothing."
+   },
+   {
+    "title": "It fixes the cause",
+    "text": "You repair the instructions, so the next run starts from a stronger place."
+   },
+   {
+    "title": "Edits stay small",
+    "text": "Keeping what already works makes it easier to see which change made the difference."
+   },
+   {
+    "title": "You keep the result",
+    "text": "You leave with a reusable prompt, not just one patched answer."
+   }
+  ],
+  "try": "Take a request that gave you a bland social post or campaign brief draft. Run the prompt above in any AI chat tool, then test the revised version in a new chat and compare. The AI's explanation is a guess, so the test is what counts. About 5 minutes.",
+  "sources": "<a href=\"https://developers.openai.com/cookbook/examples/gpt-5/gpt-5_prompting_guide\">OpenAI, GPT-5 prompting guide</a> (the Metaprompting section), <a href=\"https://developers.openai.com/cookbook/examples/enhance_your_prompts_with_meta_prompting\">OpenAI, meta prompting cookbook example</a> (an older worked example)"
+ },
+ "brief": [
+  {
+   "name": "Google",
+   "text": "Gemini Titanium is a new model for cyber defense, open only to approved partners such as critical infrastructure operators and allied governments. Google's test scores are its own.",
+   "sources": "<a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\">Google, Dec 16</a> (the company itself, vendor-reported)"
+  },
+  {
+   "name": "Anthropic",
+   "text": "Reuters reports Anthropic is in talks to raise about $17 billion to buy Nvidia chips. It rests on one unnamed source, the deal is not final, and Anthropic declined to comment.",
+   "sources": "<a href=\"https://new.streetinsider.com/Reuters/Anthropic%2Bin%2Btalks%2Bfor%2B%2417%2Bbillion%2Bfinancing%2Bto%2Bbuy%2BNvidia%2Bchips%2C%2BBloomberg%2BNews%2Breports/27483716.html\">Reuters via StreetInsider, Dec 16</a> (news report)"
+  },
+  {
+   "name": "Cyera",
+   "text": "The security company raised $1 billion at a $20 billion valuation. Its new platform is meant to control what data AI agents are allowed to act on.",
+   "sources": "<a href=\"https://www.cyera.com/press-releases/cyera-raises-1-billion-to-deliver-the-intelligent-platform-needed-to-secure-the-agentic-enterprise\">Cyera press release, Dec 16</a> (the company itself, vendor-reported)"
+  }
+ ],
+ "quiz": null,
+ "subject_hook": "Four states take frontier AI to court, and Google pays $1 billion over Gemini and kids",
+ "subtitle": "Four states ask a federal court to pause the riskiest AI work, Google agrees to pay $1 billion over Gemini and children's privacy, and a marketer survey finds AI speeds up work more than it lowers customer costs.",
+ "your_turn": "If a brand told you its AI product was safe, what one piece of evidence would you want to see first?",
+ "prev_url": "https://luiss-newsletter.beehiiv.com/p/luis-s-ai-brief-december-16-2026",
+ "prev_label": "Read yesterday's issue",
+ "interactive_url": "",
+ "slug": ""
+}
