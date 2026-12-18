@@ -1,0 +1,299 @@
+{
+ "vol": 1,
+ "no": 33,
+ "date_long": "Friday, December 18, 2026",
+ "tiles": [
+  {
+   "label": "Lead story",
+   "title": "Anthropic puts Claude's biology ideas online and offers up to $100 million to test them.",
+   "line": "What a \"conjecture\" is, who can apply, and why the wording matters."
+  },
+  {
+   "label": "Story 2",
+   "title": "Claude can now type what you say into almost any desktop app.",
+   "line": "Quick write is in beta. Here is what it saves and what to check."
+  },
+  {
+   "label": "Story 3",
+   "title": "Washington is drafting a rule for AI chips that switch off in China.",
+   "line": "Two reports, two timelines, and a lot still unconfirmed."
+  },
+  {
+   "label": "Skill of the day",
+   "title": "Put the thing the reader must do in the first sentence.",
+   "line": "A copy-ready prompt and the Friday recap quiz. 5 minutes to try."
+  }
+ ],
+ "stories": [
+  {
+   "kicker": "Anthropic",
+   "headline": "Claude's biology ideas go public, with up to $100M to test them",
+   "teaser_title": "Anthropic puts Claude's biology ideas online and offers up to $100 million to test them.",
+   "teaser_line": "What a \"conjecture\" is, who can apply, and why the wording matters.",
+   "hero": {
+    "headline": "Claude's biology ideas go public, with up to $100M to test them",
+    "svg": "<svg viewBox=\"0 0 320 240\" role=\"img\" aria-label=\"Illustration of many small dots narrowing through a funnel to four bright dots, which drop into a lab flask marked with a question mark.\">\n          <rect x=\"14\" y=\"14\" width=\"292\" height=\"212\" rx=\"22\" fill=\"rgba(255,255,255,.07)\" stroke=\"rgba(255,255,255,.3)\" stroke-width=\"1.5\"/>\n          <g fill=\"rgba(255,255,255,.6)\">\n            <circle cx=\"60\" cy=\"42\" r=\"4\"/><circle cx=\"84\" cy=\"36\" r=\"4\"/><circle cx=\"108\" cy=\"44\" r=\"4\"/><circle cx=\"132\" cy=\"36\" r=\"4\"/><circle cx=\"156\" cy=\"43\" r=\"4\"/><circle cx=\"180\" cy=\"37\" r=\"4\"/><circle cx=\"204\" cy=\"44\" r=\"4\"/><circle cx=\"228\" cy=\"38\" r=\"4\"/><circle cx=\"252\" cy=\"43\" r=\"4\"/>\n            <circle cx=\"72\" cy=\"58\" r=\"4\"/><circle cx=\"96\" cy=\"64\" r=\"4\"/><circle cx=\"120\" cy=\"57\" r=\"4\"/><circle cx=\"144\" cy=\"64\" r=\"4\"/><circle cx=\"168\" cy=\"57\" r=\"4\"/><circle cx=\"192\" cy=\"64\" r=\"4\"/><circle cx=\"216\" cy=\"58\" r=\"4\"/><circle cx=\"240\" cy=\"63\" r=\"4\"/>\n          </g>\n          <path d=\"M52 78 H268 L184 128 V152 H136 V128 Z\" fill=\"rgba(255,255,255,.14)\" stroke=\"rgba(255,255,255,.55)\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n          <g fill=\"#C6F432\"><circle cx=\"146\" cy=\"104\" r=\"6\"/><circle cx=\"166\" cy=\"98\" r=\"6\"/><circle cx=\"176\" cy=\"114\" r=\"6\"/><circle cx=\"156\" cy=\"120\" r=\"6\"/></g>\n          <path d=\"M160 156 V170\" stroke=\"rgba(255,255,255,.7)\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"2 7\"/>\n          <path d=\"M148 172 H172 M152 172 V186 L132 214 H188 L168 186 V172\" fill=\"rgba(255,176,32,.35)\" stroke=\"#FFB020\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\n          <text x=\"160\" y=\"208\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Figtree,Arial,sans-serif\" font-size=\"20\" font-weight=\"800\">?</text>\n          <text x=\"258\" y=\"206\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Figtree,Arial,sans-serif\" font-size=\"12\" font-weight=\"700\">test it in a lab</text>\n        </svg>",
+    "stats": [
+     {
+      "value": "$100M",
+      "label": "Most Anthropic says it will give in grants (Anthropic)"
+     },
+     {
+      "value": "$120K",
+      "label": "Cash per accepted idea, plus $100K in Claude credits (Anthropic)"
+     },
+     {
+      "value": "4",
+      "label": "Ideas with early support from Anthropic's own lab (Anthropic)"
+     }
+    ]
+   },
+   "paragraphs": [
+    "<strong>Anthropic.</strong> On December 17, Anthropic, the company behind the Claude AI assistant, opened a public catalog of \"conjectures,\" its word for biology ideas that Claude agents and the company's scientists found by studying public genetics and protein data. Anthropic defines a conjecture as a claim backed by strong evidence but not yet confirmed by an experiment. It says tens of thousands of leads were screened, with other agents checking each for novelty and evidence, and several hundred made the curated list. Its own lab has early support for four of them.",
+    "The company is also paying for tests. Each accepted project gets $120,000 in cash, up to $20,000 of it for overhead, plus $100,000 in Claude credits, from a pool of up to $100 million. Applicants need an academic or nonprofit home and a Claude Enterprise or Team plan. Applications are open now, and review starts in the first week of January. Anthropic is frank about the risk: some ideas \"will undoubtedly prove false.\" Labs keep their results and are asked to share them, including failures, within six months."
+   ],
+   "means": "This is a model for talking about unproven claims. Anthropic labels these as ideas to test, not discoveries, and says some will be wrong. Copy that habit in marketing: keep what you have evidence for apart from what you hope is true. Notice the pipeline too: AI makes many leads, other AI filters them, and people run the real test. Most readers will not qualify to apply, but the catalog is a good place to see how a careful claim is written. That is our reading.",
+   "clip": "Take one claim from a campaign brief or an ad idea. Rewrite it as two lines: \"Supported by:\" with the evidence you have, and \"Not yet tested:\" with what you would need to check.",
+   "deeper": [
+    "Anthropic says other agents tried to reproduce each lead and graded how important it was, before its scientists reviewed the best ones.",
+    "The page lists about 60 more conjectures on natural gene-editing systems. It allows one grant per conjecture, and grantees who share progress publicly within six months can apply for more money.",
+    "Gaps: the catalog site needs JavaScript, so we could not read the individual entries, and we found no independent coverage or expert review yet."
+   ],
+   "sources": "<a href=\"https://www.anthropic.com/conjectures\">Anthropic, Claude Conjectures</a> (the company itself, vendor-reported), <a href=\"https://conjectures.claude.com/\">Anthropic, conjectures catalog</a> (the company itself). One primary source, no second independent source found.",
+   "fig": {
+    "title": "Fig. 1. What one accepted project receives, in thousands of dollars",
+    "rows": [
+     {
+      "label": "Cash",
+      "value": "$120K",
+      "pct": 100,
+      "hi": true
+     },
+     {
+      "label": "Claude credits",
+      "value": "$100K",
+      "pct": 83.3,
+      "hi": false
+     }
+    ],
+    "note": "Bars start at zero. Vendor-reported by Anthropic. The cash includes up to $20K for overhead costs. The $100 million is the most the whole program may give out, not a per-project figure."
+   }
+  },
+  {
+   "kicker": "Anthropic",
+   "headline": "Talk, and Claude types it into whatever app you are in",
+   "teaser_title": "Claude can now type what you say into almost any desktop app.",
+   "teaser_line": "Quick write is in beta. Here is what it saves and what to check.",
+   "paragraphs": [
+    "<strong>Anthropic.</strong> On December 17, Anthropic started a beta of \"quick write\" in the Claude desktop app for Mac, Windows and Linux. You click where you want text, hold a shortcut and talk, and your words appear in that app with the clutter cleaned up. A spoken \"meet at 3, actually make it 4\" becomes \"meet at 4.\" A second shortcut asks Claude to draft or reword something, and you can select text you wrote and ask for changes. It is on Free, Pro, Max and Ultra plans, not yet Team or Enterprise, and it does not work in terminals or password fields.",
+    "Anthropic says it listens only while you hold the shortcut, takes no screenshots, and asks before reading text you have not selected unless you chose \"always allow\" for that app or site. Audio is not stored, but your requests and the cleaned-up text are saved as text. The same post widens voice. Dictation goes from 23 to 60 languages, and voice mode from 15 to 50. A live translation beta for Pro, Max and Ultra on phones works in those 50 languages, and Anthropic says to tell the other person Claude is translating and to double-check anything important."
+   ],
+   "means": "Talking is faster than typing for rough first drafts, and many people think more clearly out loud. For marketing, that means quicker captions, notes and email drafts. The risk is in the cleanup: an AI that tidies your words can also change a name, a number or a promise. A good habit is to dictate the draft, then read it once as a stranger would before it goes anywhere. That is our reading.",
+   "clip": "Dictate 60 seconds about a campaign idea into any notes app, using quick write if you have the Claude desktop app or your device's built-in dictation if not. Ask any AI chat tool for three bullets that keep every date and number you said, then check each one.",
+   "deeper": [
+    "The page does not name the shortcut keys, and it lists no usage limits. Quick write is turned on in the desktop app's Settings.",
+    "If your computer is managed by an IT team, they may need to allow it. Anthropic's changelog says the Linux version is rolling out on X11.",
+    "Anthropic says dictated content and requests are not used to train models unless flagged for safety review.",
+    "The same post says voice conversations in Claude Code are in beta on web and desktop. We found no independent test of quick write yet."
+   ],
+   "sources": "<a href=\"https://claude.com/resources/articles/talk-instead-of-type\">Anthropic, Talk instead of type</a> (the company itself, vendor-reported), <a href=\"https://claude.com/changelog\">Anthropic changelog</a> (the company itself)",
+   "fig": {
+    "title": "Fig. 2. Languages supported, before and after",
+    "rows": [
+     {
+      "label": "Dictation, before",
+      "value": "23",
+      "pct": 38.3,
+      "hi": false
+     },
+     {
+      "label": "Dictation, now",
+      "value": "60",
+      "pct": 100,
+      "hi": true
+     },
+     {
+      "label": "Voice mode, before",
+      "value": "15",
+      "pct": 25,
+      "hi": false
+     },
+     {
+      "label": "Voice mode, now",
+      "value": "50",
+      "pct": 83.3,
+      "hi": true
+     }
+    ],
+    "note": "Bars start at zero. Vendor-reported by Anthropic. Anthropic says languages other than English are in beta."
+   }
+  },
+  {
+   "kicker": "Commerce",
+   "headline": "A proposed rule would make restricted AI chips shut off in China",
+   "teaser_title": "Washington is drafting a rule for AI chips that switch off in China.",
+   "teaser_line": "Two reports, two timelines, and a lot still unconfirmed.",
+   "paragraphs": [
+    "<strong>Commerce.</strong> At a Senate Banking Committee hearing on December 17, Commerce Secretary Howard Lutnick said his department is drafting a rule that would make chip companies build software into export-restricted chips, so they stop working if they turn up in China. He named Nvidia and said \"smuggling is happening,\" and that Commerce lacks the resources to stop it alone. The reports disagree on timing. TechCrunch has him saying to expect it \"over the next month,\" while Reuters has \"a couple of weeks.\" Neither reports a published rule, so its scope, date and enforcement are all unconfirmed.",
+    "Both outlets include doubts. TechCrunch says confirming a chip's model and location is \"a long way\" from disabling it, and that a wrong shutdown would be very costly given GPU prices. Reuters quotes former official Chris McGuire warning that chip tracking may not be reliable and should not replace export controls. Neither article reports a direct Nvidia response. Related legislation, the Chip Security Act, is tied up in a stalled defense bill, though Reuters says it could pass on its own."
+   ],
+   "means": "This is far from a campaign brief, but AI prices and availability trace back to chips, so rules like this can change what AI tools cost and where they work. For a marketer, the lesson is to read policy news by asking what is proposed and what is actually decided. Here, nothing is decided yet. It is also a clear example of why \"announced\" and \"in effect\" are different things. That is our reading.",
+   "clip": "Write a four-sentence explainer of this rule for a colleague: what is proposed, one reason supporters give, one concern critics raise, and one thing still unknown.",
+   "deeper": [
+    "TechCrunch says Nvidia told cloud providers outside the US last month to use its Fleet Intelligence location software, which launched in 2025 as an optional tool.",
+    "TechCrunch notes China did not buy the H200 chips the US had approved, and the US has since revoked that approval. Reuters says China's foreign ministry repeated its position without detail.",
+    "Gaps: no rule text, no company statement, and we read only these two reports."
+   ],
+   "sources": "<a href=\"https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/\">TechCrunch</a> (news report), <a href=\"https://www.investing.com/news/economy-news/lutnick-says-chiptracking-requirement-in-the-works-5093632\">Reuters, via Investing.com</a> (news report)",
+   "fig": null
+  }
+ ],
+ "newai": [
+  {
+   "tags": [
+    "Thinking Machines Lab",
+    "Voice and video",
+    "Preview"
+   ],
+   "title": "Inkling Interaction keeps talking while it works in the background",
+   "paragraphs": [
+    "Thinking Machines Lab released a preview of a model that listens, watches and speaks at the same time. While it talks with you, it can hand longer jobs to background helpers and fold the results back in, so you can keep explaining while it builds a chart or a page. The lab says it begins answering in about half a second.",
+    "<strong>Who can use it:</strong> a free playground for people 18 or older in the US, with a payment method verified (the page says no charge). Sessions are capped at 15 a day and 6 minutes each, and the camera starts off. Sessions are recorded and stored for safety review, and the lab says they are not used for training. A developer API is limited to design partners, with a waitlist. <strong>Good for:</strong> getting a feel for voice assistants that multitask. <strong>Watch out:</strong> the lab says it often waits until you finish speaking, can invent text it cannot read, and sees video at one frame a second. Pages it builds last only for the session and cannot be exported. Its benchmark scores are the lab's own."
+   ],
+   "sources": "<a href=\"https://thinkingmachines.ai/news/inkling-interaction/\">Thinking Machines Lab, Inkling Interaction</a> (the company itself, vendor-reported)"
+  },
+  {
+   "tags": [
+    "Mistral",
+    "Open weights"
+   ],
+   "title": "Mistral 5 Nano and Flash are cheap, downloadable models",
+   "paragraphs": [
+    "Mistral released two preview models that developers can download and adapt. Nano has 95 billion parameters in total, with 7 billion active at a time. Flash has 422 billion, with 24 billion active. On Mistral's API, Flash costs $0.21 per million input tokens and $0.60 per million output tokens, and Nano costs $0.105 and $0.30. Mistral says Flash scores 40.4 on an Artificial Analysis index, which is vendor-reported.",
+    "<strong>Who can use it:</strong> developers, and paid Mistral Vibe users. <strong>Good for:</strong> low-cost experiments with a small app or agent. <strong>Watch out:</strong> the license is a modified MIT that Mistral describes as free unless you make a lot of money from the models, and the page gives no exact limit. Its weights link points to a collection named \"mistral-large-4,\" so check you have the right files."
+   ],
+   "sources": "<a href=\"https://mistral.ai/news/mistral-5/\">Mistral, Mistral 5</a> (the company itself, vendor-reported)"
+  }
+ ],
+ "connectors_label": "Connectors",
+ "connectors": [
+  {
+   "tags": [
+    "Claude",
+    "Google",
+    "Beta"
+   ],
+   "title": "Claude can now connect more than one Google account",
+   "paragraphs": [
+    "Since December 16, Claude's Gmail, Google Calendar and Google Drive connectors can each link several accounts, so one chat can search more than one inbox or find a time across calendars. Claude is Anthropic's AI assistant, and connectors let it read your other apps. It is in beta on Free, Pro and Max plans, and works on claude.ai, the desktop app and the phone apps. To add one, open the connector in Customize and choose \"Add another account.\"",
+    "<strong>How you might use it:</strong> if you keep separate Google accounts for a brand, a client and yourself, one chat can look across them. Each added account is another door the AI can open, so connect only the ones you need, and tell it to draft only, never send, in prompts that touch email. Test with a harmless search first. Without connectors, you can still paste the relevant text into any AI chat tool."
+   ],
+   "sources": "<a href=\"https://claude.com/changelog/connect-multiple-google-accounts\">Anthropic changelog, Connect multiple Google accounts</a> (the company itself)"
+  },
+  {
+   "tags": [
+    "Claude",
+    "Spreadsheets"
+   ],
+   "title": "Claude Sheets is now out of beta, on every plan",
+   "paragraphs": [
+    "As of December 17, you can ask Claude for a tracker, budget or model in any chat and it builds a spreadsheet with tabs and formulas that you and Claude keep editing together. Anthropic says it is rolling out on all plans, including Free. Its page also lists connected sheets, which fill a tab from a connector and refresh with a click, and sliders for testing what-if scenarios.",
+    "<strong>How you might use it:</strong> ask for a simple campaign budget or content calendar, then try the connected-sheets option on a copy, not your real data. Check any formula that drives a decision. We found no export details on the page, so look before you plan on a download. Any spreadsheet app plus an AI chat tool can do a slower version of the same job."
+   ],
+   "sources": "<a href=\"https://claude.com/changelog/claude-sheets-is-generally-available\">Anthropic changelog, Claude Sheets</a> (the company itself)"
+  }
+ ],
+ "worth": null,
+ "prompt": {
+  "title": "Put the thing the reader must do in the first sentence",
+  "intro": "Anthropic's prompting guide says to \"Be specific about the output format and constraints you want.\" Here the format is simple: the action, and any condition that changes it, comes first. The prompt below is our own wording, and it ends with a \"first-line test\" so you can check the opener before you send.",
+  "weak": "Write an email to my teammate about our project.",
+  "strong": "Write a [Type of message, such as an email] from me to [Reader and their role].\n\nSituation: [Paste the facts, dates and names]\nThe one thing I need the reader to do: [The action and its deadline]\nA condition that changes the action: [Such as \"wait for written approval before sending\"]\n\nRules:\n1. The first sentence must state the action and any condition that changes it. If the reader stops after one sentence, they should still do the right thing.\n2. Then give the 2 or 3 facts they need, most important first.\n3. Keep it under [Number] words. Use only the facts I gave you. If something is missing, write [Missing: what] instead of guessing.\n4. After the draft, finish with: \"First-line test: if they read only sentence one, they would ___.\"",
+  "why": [
+   {
+    "title": "People skim",
+    "text": "Many readers stop after a line or two. Naming the one action up front means a skim still works."
+   },
+   {
+    "title": "The condition rides along",
+    "text": "A rule like \"wait for approval\" is easy to bury. Putting it in sentence one stops the reader from acting too early."
+   },
+   {
+    "title": "Facts get ranked",
+    "text": "\"Most important first\" makes the AI choose, so the message stays short."
+   },
+   {
+    "title": "A built-in check",
+    "text": "The first-line test makes the AI show what a skimming reader would do, so you can spot a bad opener before you send."
+   }
+  ],
+  "try": "Pick a message you owe someone this week, such as a campaign brief update or a reply to a customer feedback thread. Run the prompt in any AI chat tool, then read only the first sentence. Would the reader do the right thing? If not, move the missing piece up and run it again. About 5 minutes.",
+  "sources": "<a href=\"https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices\">Anthropic, Prompting best practices</a> (the company itself). The prompt wording is our adaptation."
+ },
+ "brief": [
+  {
+   "name": "Micron",
+   "text": "Micron says it will invest $25 billion in Marcy, New York, to package memory for AI chips. Production starts in 2031, with a smaller pilot line in leased space in 2028. It says about 18,000 jobs are tied to the project.",
+   "sources": "<a href=\"https://micron.gcs-web.com/node/51301/pdf\">Micron press release</a> (the company itself)"
+  },
+  {
+   "name": "Pocket",
+   "text": "The AI note-taking device maker says it has sold more than 600,000 units, almost five times its June figure, and plans to show an agent product at CES next month.",
+   "sources": "<a href=\"https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/\">TechCrunch</a> (news report, company-reported figures)"
+  },
+  {
+   "name": "Anthropic",
+   "text": "Its changelog lists Claude Whiteboards as generally available as of December 17. Claude Motion is also generally available, on Team and Enterprise plans.",
+   "sources": "<a href=\"https://claude.com/changelog\">Anthropic changelog</a> (the company itself)"
+  }
+ ],
+ "quiz": {
+  "recap": [
+   "<strong>The week in brief.</strong> Monday: OpenAI's new model can hear, watch and work on one task for a long stretch, and half a million Claude users said what they want from AI. Tuesday: ChatGPT can drive a Mac while you talk, and Google's free Gemini agent runs errands. Wednesday: Anthropic found AI shows up in productivity before it shows up in layoffs, and Google's new music model edits one part of a song. Thursday: four states asked a court to pause the riskiest AI work, and Google agreed to pay $1 billion over Gemini and children. Friday: Anthropic published biology conjectures with grants, quick write arrived in Claude, and a rule for chips that shut off in China is being drafted.",
+   "This week's prompt skills: ask how your plan could fail, make the AI wait for one answer at a time, say which rule wins, ask the AI to repair a prompt that misses, and now put the action first. Try the quiz."
+  ],
+  "questions": [
+   {
+    "question": "What does Anthropic mean by a \"conjecture\"?",
+    "options": [
+     "A proven law of biology",
+     "A rumor with no evidence",
+     "An idea backed by strong evidence but not yet confirmed by an experiment",
+     "A finished medicine"
+    ],
+    "answer": 2,
+    "explain": "It is an idea to test, and Anthropic says some will prove false. That is a careful way to word a claim."
+   },
+   {
+    "question": "What is the marketing lesson of Google's $1 billion settlement over Gemini and children?",
+    "options": [
+     "Never use AI",
+     "Fines only matter to big companies",
+     "Children never use apps",
+     "What switches on by default, and who is affected, is a business decision with legal weight"
+    ],
+    "answer": 3,
+    "explain": "Ask who is on the other end, what turns on by itself, and whether the notice is clear."
+   },
+   {
+    "question": "Why put the action the reader must take in the first sentence?",
+    "options": [
+     "A reader who stops after one sentence still does the right thing",
+     "It makes the message longer",
+     "It hides the facts",
+     "It stops the AI from drafting"
+    ],
+    "answer": 0,
+    "explain": "Many people skim, so the action and any condition belong up front."
+   }
+  ],
+  "sources": "<a href=\"https://www.anthropic.com/conjectures\">Anthropic, Claude Conjectures</a> (the company itself), <a href=\"https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law\">FTC press release</a> (the agency bringing the case), <a href=\"https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices\">Anthropic, Prompting best practices</a> (the company itself)"
+ },
+ "subject_hook": "Claude's biology ideas go public with $100M for tests, and Claude learns to type what you say",
+ "subtitle": "Anthropic publishes AI-found biology ideas with up to $100 million to test them, Claude's new quick write types what you say into other apps, and Washington drafts a rule for AI chips that switch off in China.",
+ "your_turn": "When a brand shares an idea it has not proven yet, would you rather it say so plainly or wait until it has proof?",
+ "prev_url": "https://luiss-newsletter.beehiiv.com/p/luis-s-ai-brief-december-17-2026",
+ "prev_label": "Read yesterday's issue",
+ "interactive_url": "",
+ "slug": ""
+}
