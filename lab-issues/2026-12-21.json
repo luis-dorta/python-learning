@@ -1,0 +1,267 @@
+{
+ "vol": 1,
+ "no": 34,
+ "date_long": "Monday, December 21, 2026",
+ "tiles": [
+  {
+   "label": "Lead story",
+   "title": "ChatGPT now has a marketing plugin that reads a brand's own material.",
+   "line": "What it connects to, who may get it, and what to check before you trust a draft."
+  },
+  {
+   "label": "Story 2",
+   "title": "Anthropic will block one kind of AI research on its next Opus model.",
+   "line": "The safety case, the backlash, and what stays allowed."
+  },
+  {
+   "label": "Story 3",
+   "title": "Meta will let chats with its Muse agent shape the ads people see.",
+   "line": "On by default for new users. Ads start no earlier than March 31."
+  },
+  {
+   "label": "Skill of the day",
+   "title": "Tell the AI what you already know and already tried.",
+   "line": "A copy-ready prompt that stops the AI repeating the basics. 5 minutes to try."
+  }
+ ],
+ "stories": [
+  {
+   "kicker": "OpenAI",
+   "headline": "A marketing plugin that starts from a brand, not a blank page",
+   "teaser_title": "ChatGPT now has a marketing plugin that reads a brand's own material.",
+   "teaser_line": "What it connects to, who may get it, and what to check before you trust a draft.",
+   "hero": {
+    "headline": "A marketing plugin that starts from a brand, not a blank page",
+    "svg": "<svg viewBox=\"0 0 320 240\" role=\"img\" aria-label=\"Illustration of three source cards for brand, research and past work feeding into one campaign board with a checkmark.\">\n          <rect x=\"14\" y=\"14\" width=\"292\" height=\"212\" rx=\"22\" fill=\"rgba(255,255,255,.07)\" stroke=\"rgba(255,255,255,.3)\" stroke-width=\"1.5\"/>\n          <g font-family=\"Figtree,Arial,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#fff\">\n            <rect x=\"30\" y=\"38\" width=\"90\" height=\"42\" rx=\"10\" fill=\"rgba(255,255,255,.14)\" stroke=\"rgba(255,255,255,.5)\"/><circle cx=\"46\" cy=\"59\" r=\"6\" fill=\"#C6F432\"/><text x=\"60\" y=\"63\">Brand</text>\n            <rect x=\"30\" y=\"99\" width=\"90\" height=\"42\" rx=\"10\" fill=\"rgba(255,255,255,.14)\" stroke=\"rgba(255,255,255,.5)\"/><circle cx=\"46\" cy=\"120\" r=\"6\" fill=\"#FFB020\"/><text x=\"60\" y=\"124\">Research</text>\n            <rect x=\"30\" y=\"160\" width=\"90\" height=\"42\" rx=\"10\" fill=\"rgba(255,255,255,.14)\" stroke=\"rgba(255,255,255,.5)\"/><circle cx=\"46\" cy=\"181\" r=\"6\" fill=\"#4C9AFF\"/><text x=\"60\" y=\"185\">Past work</text>\n          </g>\n          <path d=\"M120 59 C150 59 150 120 178 120 M120 120 H178 M120 181 C150 181 150 120 178 120\" fill=\"none\" stroke=\"rgba(255,255,255,.7)\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-dasharray=\"3 7\"/>\n          <rect x=\"180\" y=\"52\" width=\"110\" height=\"136\" rx=\"14\" fill=\"#fff\"/>\n          <rect x=\"194\" y=\"68\" width=\"82\" height=\"34\" rx=\"6\" fill=\"#E8481E\"/>\n          <rect x=\"194\" y=\"112\" width=\"82\" height=\"7\" rx=\"3.5\" fill=\"#D8D8DE\"/><rect x=\"194\" y=\"126\" width=\"62\" height=\"7\" rx=\"3.5\" fill=\"#D8D8DE\"/><rect x=\"194\" y=\"140\" width=\"72\" height=\"7\" rx=\"3.5\" fill=\"#D8D8DE\"/>\n          <circle cx=\"262\" cy=\"168\" r=\"14\" fill=\"#00A67E\"/><path d=\"M255 168 l5 5 l9 -10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n        </svg>",
+    "stats": [
+     {
+      "value": "48",
+      "label": "Partner tools, by FourWeekMBA's own count"
+     },
+     {
+      "value": "6",
+      "label": "Kinds of job the partner tools are grouped into (The Independent AI)"
+     },
+     {
+      "value": "Under 10 min",
+      "label": "Campaign build time one company reports, in an example OpenAI chose (Adaptd)"
+     }
+    ]
+   },
+   "paragraphs": [
+    "<strong>OpenAI.</strong> On December 18, OpenAI announced ChatGPT for Marketing and a Marketing plugin. You point it at where a brand's guidelines, customer research and past campaigns live, and it helps with research, campaign briefs, emails, ads and video. Named partners include Canva, Figma, Notion, HubSpot, Salesforce Marketing Cloud, Adobe Creative Cloud and CapCut.",
+    "Access is not the same for everyone. OpenAI says it varies by plan, region and workspace settings. One independent write-up lists paid ChatGPT plans (Plus, Pro, Business, Enterprise and Edu) and found no separate price for the plugin. If you use ChatGPT, check the plugin directory in your account before you count on it."
+   ],
+   "means": "Entry-level marketing work is often the first draft: a brief, a few ad versions, an email. If a tool can produce those from brand files, a marketer's value moves to the input and the judgment. That means knowing which research matters, spotting an off-brand line and checking every claim. \"I can brief an AI well and check its work\" is a stronger skill than \"I use AI.\" That is our reading.",
+   "clip": "Make a one-page brand sheet for a brand you work on or admire: audience, three voice rules, two words you never use. Give it to any AI chat tool with one ad request, then mark where the draft broke a rule.",
+   "deeper": [
+    "The Independent AI groups partners into brand files, research, briefs and pitches, visuals and landing pages, video and ads, and channels and measurement.",
+    "Research partners it lists include Ahrefs, SurveyMonkey and Exa. Channel partners include HubSpot, ActiveCampaign and Supermetrics.",
+    "FourWeekMBA says video and audio has the most tools. Its counts are its own tally, and OpenAI's announcement gives no total.",
+    "Before connecting real customer data, read the admin and privacy controls for the ChatGPT account. A plugin can only see what you let it see, so start narrow."
+   ],
+   "sources": "<a href=\"https://openai.com/index/market-beyond-your-means/\">OpenAI, ChatGPT for Marketing</a> (the company itself), <a href=\"https://adaptd.ai/updates/chatgpt-for-marketing-plugin/\">Adaptd</a>, <a href=\"https://theindependentai.com/news/2026-12-19/chatgpt-for-marketing-plugin\">The Independent AI</a>, <a href=\"https://fourweekmba.com/ai-chatgpt-for-marketing-plugs-into-48-tools-4-of-them-adobe/\">FourWeekMBA</a>",
+   "fig": {
+    "title": "Fig. 1. One company's reported campaign build time, in minutes",
+    "rows": [
+     {
+      "label": "Before, low end",
+      "value": "60",
+      "pct": 50,
+      "hi": false
+     },
+     {
+      "label": "Before, high end",
+      "value": "120",
+      "pct": 100,
+      "hi": false
+     },
+     {
+      "label": "Now, under",
+      "value": "10",
+      "pct": 8.33,
+      "hi": true
+     }
+    ],
+    "note": "Bars start at zero. Company-reported by Taboola and relayed by Adaptd, which notes OpenAI picked the example. It is not an independent test, and it says nothing about how good the campaign was."
+   }
+  },
+  {
+   "kicker": "Anthropic",
+   "headline": "Anthropic draws a line around AI that helps build AI",
+   "teaser_title": "Anthropic will block one kind of AI research on its next Opus model.",
+   "teaser_line": "The safety case, the backlash, and what stays allowed.",
+   "paragraphs": [
+    "<strong>Anthropic.</strong> In a post dated December 18, Anthropic says its next Opus model will refuse help with pretraining research on large language models. Pretraining is the first, most expensive stage of building a model. The block covers training data, tokenizers, architectures, optimizers and scaling, at every model size. Blocked requests show a notice and fall back to an earlier Claude model in Anthropic's apps, and developers using the API can opt in to the same. Coding and other machine learning, such as recommendation or fraud models, are not targeted.",
+    "The company's case is that better pretraining methods could cut the computing power needed for a strong model, so progress could outrun safety testing. Critics say it locks outsiders out of tools Anthropic keeps using itself, since its internal models are exempt. Hugging Face's chief called it \"a very bad decision.\" Anthropic says it expects the move to be unpopular and that filters may also catch some legitimate work. The next Opus has no release date."
+   ],
+   "means": "For everyday marketing work, nothing changes. The lesson is about communication. Anthropic announced a restriction, named what stays allowed, admitted it will misfire and predicted the backlash. The reaction was still sharp. When a brand takes something away, honesty helps, but people judge who gains. Ask that question the next time you plan a change announcement. That is our reading.",
+   "clip": "Rewrite the news as a three-line customer notice: what changes, what does not, and why. Then add the hardest question a skeptical user would ask, and answer it in two sentences.",
+   "deeper": [
+    "Anthropic says it delayed pretraining its own next model and is testing a 14-day wait before using new frontier models for capabilities research.",
+    "It says public models since Claude Fable 5.2 have also been trained to improve more slowly at this kind of work.",
+    "It admits a June safeguard weakened answers without telling users, and calls hiding it \"the wrong choice.\" The new blocks are visible.",
+    "Note: this brief is researched with Claude, which Anthropic makes. Read the company post and an outside report before you form a view."
+   ],
+   "sources": "<a href=\"https://www.anthropic.com/news/expanding-safeguards-ai-research\">Anthropic, Expanding our safeguards on AI research</a> (the company itself), <a href=\"https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus\">The Next Web</a>, <a href=\"https://gizmodo.com/some-legitimate-research-will-be-blocked-anthropic-adds-unpopular-new-safegaurd-2000854556\">Gizmodo</a>",
+   "fig": {
+    "title": "Fig. 2. One informal count of 374 replies to the news",
+    "rows": [
+     {
+      "label": "Against",
+      "value": "291",
+      "pct": 77.8,
+      "hi": true
+     },
+     {
+      "label": "In favor",
+      "value": "8",
+      "pct": 2.14,
+      "hi": false
+     }
+    ],
+    "note": "Bars show share of 374 replies, starting at zero. The rest were neither. Counted by one AI engineer and reported via TechCrunch in The Next Web. Online replies are not a poll."
+   }
+  },
+  {
+   "kicker": "Meta",
+   "headline": "Meta will let chats with Muse shape the ads people see",
+   "teaser_title": "Meta will let chats with its Muse agent shape the ads people see.",
+   "teaser_line": "On by default for new users. Ads start no earlier than March 31.",
+   "paragraphs": [
+    "<strong>Meta.</strong> On December 18, Meta introduced Interests, a connector for its Muse AI agent. Muse writes a summary of a user's interests and shopping tastes from their conversations and can share it with Meta's other apps, including Facebook and Instagram, to personalize content and recommendations. Meta says only the summary is shared, not the whole chat, and that highly personal information is left out.",
+    "The detail that matters is the default. Interests is on for new Muse users, and anyone can switch it on or off. Users can view the summary in Settings, ask Muse to edit or remove an interest, or disconnect it. Meta says it will not use the summaries to personalize ads before March 31. It is rolling out to most regions over the coming days, with no list of countries."
+   ],
+   "means": "A chat often says what someone plans to buy, in plain words. That is a much stronger signal than a like or a scroll, and it could change how ads are targeted on Meta. For marketers, the skill is discussing both sides: better relevance for advertisers, and a trust cost if people feel listened to. Being able to raise consent without sounding anti-advertising is worth practicing. That is our reading.",
+   "clip": "Write two versions of a short notice asking users to share chat interests for ads: one clear, one vague. List what the vague one hides. That list is your consent checklist.",
+   "deeper": [
+    "Meta says users can set rules about what may or may not be shared.",
+    "The announcement does not list which sensitive topics are excluded.",
+    "If you use Muse and do not want this, check the Interests setting. Do not assume it is off.",
+    "Gaps: no independent check yet of what ends up in a summary."
+   ],
+   "sources": "<a href=\"https://muse.ai/blog/muse-interests-connector\">Muse, Introducing the Muse Interests Connector</a> (the company itself), <a href=\"https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/\">Engadget</a>",
+   "fig": null
+  }
+ ],
+ "newai": [
+  {
+   "tags": [
+    "OpenAI",
+    "Voice and video",
+    "Dec 18"
+   ],
+   "title": "ChatGPT voice can now watch a camera or screen",
+   "paragraphs": [
+    "A new voice model, GPT-Live-1.2, can listen, speak and see at the same time. You can show it something through a phone camera or share your screen while you talk. OpenAI also added voices, for 41 across 11 languages in ChatGPT.",
+    "<strong>Who can use it:</strong> Plus, Pro, Business and Enterprise users get video and screen sharing on iPhone and Android. Free and Go users get a voice-only version called Quip. <strong>Good for:</strong> talking through a slide, a settings screen or a draft ad layout. <strong>Watch out:</strong> OpenAI says it may miss quick movements, misread small text or claim you finished a step you skipped. Do not show it anything private."
+   ],
+   "sources": "<a href=\"https://openai.com/index/introducing-gpt-live-1-2/\">OpenAI, GPT-Live-1.2</a> (the company itself), <a href=\"https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/\">TechCrunch</a>"
+  },
+  {
+   "tags": [
+    "Lovable",
+    "App building",
+    "Dec 17"
+   ],
+   "title": "Lovable now builds native phone apps from a chat",
+   "paragraphs": [
+    "Lovable is an AI app builder. You describe the app, and it builds for iPhone and Android, then helps prepare the store submission. It is in every Lovable plan and uses normal credits. Until December 31, the first prompt that starts a mobile app is free up to 20 credits.",
+    "<strong>Good for:</strong> testing a small app idea or a client demo. <strong>Watch out:</strong> Lovable notes that new personal Google Play accounts need a closed test with at least 12 testers for 14 days."
+   ],
+   "sources": "<a href=\"https://lovable.dev/en/blog/native-mobile-apps-in-lovable\">Lovable, native mobile apps</a> (the company itself, vendor-reported)"
+  },
+  {
+   "tags": [
+    "Google",
+    "New model",
+    "Dec 18"
+   ],
+   "title": "Gemini Helium arrives, including in the free app",
+   "paragraphs": [
+    "Google's new fast model is in the Gemini app, with free users getting it when the app picks it automatically. Developers pay $1.50 per million input tokens and $7.50 per million output tokens. Google says it uses over 40% fewer output tokens than the model it follows.",
+    "<strong>Good for:</strong> quick everyday questions and low-cost coding experiments. <strong>Watch out:</strong> the efficiency figure is Google's own."
+   ],
+   "sources": "<a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\">Google, Introducing Gemini Helium</a> (the company itself, vendor-reported)"
+  }
+ ],
+ "connectors_label": "Connectors",
+ "connectors": [
+  {
+   "tags": [
+    "Claude",
+    "Files"
+   ],
+   "title": "Claude can now move files to and from connected apps",
+   "paragraphs": [
+    "Claude is Anthropic's AI assistant, and connectors let it work with other apps. Since December 18, you can ask Claude to send a file to a connected app or save one the app offers. It asks before the first file it sends to each app. It is on for Pro, Max and Ultra, still rolling out to Free in chats, and off on Team and Enterprise until an owner turns it on. It only works where the connector's developer has added file support, and the announcement names no specific apps.",
+    "<strong>How you might use it:</strong> after Claude makes a one-pager, campaign brief or deck, ask it to save the file to a connected cloud storage app, if you use one. Try it with a test file first and confirm where it landed. Without connectors, you can download the file and upload it yourself."
+   ],
+   "sources": "<a href=\"https://claude.com/changelog/files-now-work-with-connectors\">Anthropic changelog, Transfer files with connectors</a> (the company itself)"
+  },
+  {
+   "tags": [
+    "Claude in Chrome",
+    "Security"
+   ],
+   "title": "A safer way to hand Claude in Chrome a PIN or key",
+   "paragraphs": [
+    "Claude in Chrome is Anthropic's browser extension that lets Claude carry out tasks on web pages. Anthropic added a secure form for typing PINs and API keys during browser tasks, instead of pasting them into chat. It is rolling out on Pro, Max, Ultra and eligible Team and Enterprise plans, and covers Claude in Chrome and Claude's own browsers.",
+    "<strong>How you might use it:</strong> if a browser task stops to ask for a code or key, use the form when it appears. With any AI tool, never paste a secret into the message box, and stay at the screen for anything involving money."
+   ],
+   "sources": "<a href=\"https://claude.com/changelog/secure-form-pins-and-api-keys\">Anthropic changelog, secure form for PINs and API keys</a> (the company itself)"
+  }
+ ],
+ "worth": null,
+ "prompt": {
+  "title": "Tell the AI what you already know and already tried",
+  "intro": "Anthropic's guide compares Claude to a new employee who is very capable but lacks your context, and says adding context helps it give more targeted answers. One useful kind of context is your starting point. The prompt wording is our adaptation.",
+  "weak": "Help me make my campaign brief better.",
+  "strong": "I'm working on [Task and who it is for].\n\nWhat I already know, so you can skip it: [Two or three things you understand]\nWhat I already tried: [What you did]\nWhat happened: [The result you got]\nWhat is still not working: [The specific gap]\nLimits: [Time, length, tools]\n\nGive me 3 options that are different from what I tried. For each, say why it could work when my first try did not. Do not explain the basics I listed above. If you need one more fact to answer well, ask me for it first.",
+  "why": [
+   {
+    "title": "No repeats",
+    "text": "Without your history, the AI often suggests the thing you already did. Naming it rules that out."
+   },
+   {
+    "title": "Right level",
+    "text": "Saying what you know lets the answer skip the beginner talk and spend its space on your gap."
+   },
+   {
+    "title": "A real clue",
+    "text": "The result of your first try shows where the problem is, not just what you want."
+   },
+   {
+    "title": "A way to judge",
+    "text": "Asking why each option differs makes you compare reasons instead of picking the first one."
+   }
+  ],
+  "try": "Pick one thing that has not worked yet: a campaign brief, a social post or a customer feedback summary. Fill in the brackets, run it in any AI chat tool, and test the one option that is most unlike your first try. About 5 minutes.",
+  "sources": "<a href=\"https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices\">Anthropic, Prompting best practices</a> (the company itself). The prompt wording is our adaptation."
+ },
+ "brief": [
+  {
+   "name": "Amazon",
+   "text": "Amazon, Walmart and Macy's pulled some AI chatbot toys after testers got sexual talk and tips on finding dangerous objects. Amazon now requires preapproval for AI toys for children under 14.",
+   "sources": "<a href=\"https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/\">CBS News</a>, <a href=\"https://pirg.org/edfund/media-center/retailers-stop-ai-toy-sales/\">U.S. PIRG Education Fund</a>"
+  },
+  {
+   "name": "Newsweek",
+   "text": "Newsweek filed a proposed class action saying OpenAI copied publishers' work to train its models without permission or pay. These are claims, not findings.",
+   "sources": "<a href=\"https://www.cohenmilstein.com/newsweek-files-first-in-the-nation-copyright-class-action-against-openai/\">Cohen Milstein</a> (Newsweek's lawyers), <a href=\"https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models\">Al Jazeera</a>"
+  },
+  {
+   "name": "OpenAI",
+   "text": "In its own study, OpenAI researchers answered correctly 51% of the time about their coding agents' most important decisions, among questions they attempted. Random guessing would be 33%.",
+   "sources": "<a href=\"https://openai.com/index/human-oversight-of-ai-research/\">OpenAI, human oversight study</a> (vendor-reported)"
+  }
+ ],
+ "quiz": null,
+ "subject_hook": "ChatGPT gets a marketing plugin, and Meta's Muse chats head for ads",
+ "subtitle": "OpenAI adds a marketing plugin to ChatGPT that works from brand files, Anthropic will block pretraining research help on its next Opus model, and Meta will let chats with its Muse agent shape ads.",
+ "your_turn": "Would you trust an AI campaign draft more if it started from a brand's own guidelines and research?",
+ "prev_url": "https://luiss-newsletter.beehiiv.com/p/luis-s-ai-brief-december-18-2026",
+ "prev_label": "Read Friday's issue",
+ "interactive_url": "",
+ "slug": ""
+}
