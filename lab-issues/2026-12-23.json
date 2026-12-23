@@ -1,0 +1,203 @@
+{
+ "vol": 1,
+ "no": 36,
+ "date_long": "Wednesday, December 23, 2026",
+ "tiles": [
+  {
+   "label": "Lead story",
+   "title": "Meta's Muse assistants can now plan with your friends' assistants.",
+   "line": "Both people must say yes. What it shares, and what to check."
+  },
+  {
+   "label": "Story 2",
+   "title": "200 AI agents hand-built a language model without training it.",
+   "line": "A real result, with a big catch about who did the building."
+  },
+  {
+   "label": "Story 3. Update",
+   "title": "Anthropic's 14-day AI speed limit worked, by its own numbers.",
+   "line": "New since Dec 1: the first results, and where humans still decide."
+  },
+  {
+   "label": "Skill of the day",
+   "title": "Make the AI tag what it added.",
+   "line": "A copy-ready prompt that separates your facts from the AI's guesses. 5 minutes to try."
+  }
+ ],
+ "stories": [
+  {
+   "kicker": "Meta",
+   "headline": "Your AI assistant can now text your friend's AI assistant",
+   "teaser_title": "Meta's Muse assistants can now plan with your friends' assistants.",
+   "teaser_line": "Both people must say yes. What it shares, and what to check.",
+   "hero": {
+    "headline": "Your AI assistant can now text your friend's AI assistant",
+    "svg": "<svg viewBox=\"0 0 320 240\" role=\"img\" aria-label=\"Illustration of two phones side by side with speech bubbles passing between them and a small lock in the middle, standing for two assistants talking privately.\">\n          <rect x=\"14\" y=\"14\" width=\"292\" height=\"212\" rx=\"22\" fill=\"rgba(255,255,255,.07)\" stroke=\"rgba(255,255,255,.3)\" stroke-width=\"1.5\"/>\n          <rect x=\"38\" y=\"52\" width=\"76\" height=\"136\" rx=\"16\" fill=\"rgba(255,255,255,.14)\" stroke=\"rgba(255,255,255,.6)\" stroke-width=\"1.5\"/>\n          <rect x=\"206\" y=\"52\" width=\"76\" height=\"136\" rx=\"16\" fill=\"rgba(255,255,255,.14)\" stroke=\"rgba(255,255,255,.6)\" stroke-width=\"1.5\"/>\n          <circle cx=\"76\" cy=\"92\" r=\"14\" fill=\"#C6F432\"/>\n          <circle cx=\"244\" cy=\"92\" r=\"14\" fill=\"#FFB020\"/>\n          <rect x=\"52\" y=\"124\" width=\"48\" height=\"8\" rx=\"4\" fill=\"rgba(255,255,255,.55)\"/>\n          <rect x=\"52\" y=\"142\" width=\"34\" height=\"8\" rx=\"4\" fill=\"rgba(255,255,255,.35)\"/>\n          <rect x=\"220\" y=\"124\" width=\"48\" height=\"8\" rx=\"4\" fill=\"rgba(255,255,255,.55)\"/>\n          <rect x=\"220\" y=\"142\" width=\"34\" height=\"8\" rx=\"4\" fill=\"rgba(255,255,255,.35)\"/>\n          <path d=\"M124 100 H196\" stroke=\"#fff\" stroke-width=\"3\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\"/>\n          <path d=\"M196 140 H124\" stroke=\"#fff\" stroke-width=\"3\" stroke-dasharray=\"6 6\" stroke-linecap=\"round\"/>\n          <rect x=\"145\" y=\"108\" width=\"30\" height=\"24\" rx=\"6\" fill=\"#fff\"/>\n          <path d=\"M152 108 V101 a8 8 0 0 1 16 0 V108\" fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"/>\n          <text x=\"160\" y=\"214\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Figtree,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\">both people approve first</text>\n        </svg>",
+    "stats": [
+     {
+      "value": "10M+",
+      "label": "People in the US and Canada had set up Muse by October (reported by The Next Web)"
+     },
+     {
+      "value": "2",
+      "label": "People must both accept before their assistants talk"
+     },
+     {
+      "value": "$20",
+      "label": "Monthly price of the Power plan, per RuntimeWire. A free tier has limits."
+     }
+    ]
+   },
+   "paragraphs": [
+    "<strong>Meta.</strong> On December 21, Meta launched Muse Network for Muse, its personal AI assistant. The feature lets your Muse work with the Muse of a friend or family member to compare calendars, pass along information and handle follow-ups, such as finding a dinner time that suits both of you. You open it from a Network tab in the Muse app, and Meta says it is coming directly to WhatsApp too.",
+    "Nothing starts until the other person accepts, and both of you need to use Muse. By default your assistant checks with you before sharing anything beyond what you allowed for that connection, and you can watch the two assistants talk. The sources disagree on one detail. Meta and The Next Web say the assistants \"compare calendars,\" while RuntimeWire says one can answer \"Thursday works\" without showing the other a calendar. Read it as unclear until Meta explains more."
+   ],
+   "means": "When assistants book the dinner, the restaurant or the appointment, people stop comparing options themselves. For marketing, that means brands may need to be easy for an assistant to find and compare: clear hours, prices and booking details in plain text. It also raises a trust question for any brand that builds assistant features: say plainly what gets shared, and ask first. That is our reading.",
+   "clip": "Write down three things you would let an assistant share about your schedule, and three you would never share. Use that list as your rules if you ever turn a feature like this on.",
+   "deeper": [
+    "Meta says the assistants talk over an encrypted channel. RuntimeWire adds that an outgoing draft is checked against your sharing rules before it leaves.",
+    "Invitations can come from Facebook friends or mutual Instagram follows, according to RuntimeWire. Meta's post does not say this.",
+    "The Next Web, citing Reuters, says Meta staff found Muse reading Signal messages and inventing purchases last month, and that Meta called these isolated incidents. We did not open the Reuters report.",
+    "Plan prices ($20 Power, $100 Maximum) come from RuntimeWire citing Meta's help page. We did not confirm them on Meta's own page."
+   ],
+   "sources": "<a href=\"https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/\">Meta newsroom</a> (the company itself), <a href=\"https://thenextweb.com/news/meta-muse-network-agents-coordinate-plans\">The Next Web</a>, <a href=\"https://runtimewire.com/article/meta-s-muse-agents-can-trade-dinner-times-without-showing-each-other-users\">RuntimeWire</a>",
+   "fig": null
+  },
+  {
+   "kicker": "Vals AI",
+   "headline": "200 AI agents wrote a language model by hand",
+   "teaser_title": "200 AI agents hand-built a language model without training it.",
+   "teaser_line": "A real result, with a big catch about who did the building.",
+   "paragraphs": [
+    "<strong>Vals AI.</strong> On December 21, a researcher at Vals AI published an experiment. Could AI agents build a language model by writing its numbers themselves, with no training at all? Two groups of 100 agents, running OpenAI's GPT-Ada, worked for 73 hours and produced a model of at most 100 million parameters, which they named Loch Ericht. Parameters are the adjustable numbers inside a model. About 96% of this model's were zero, and it has 1,024 layers.",
+    "The results are mixed in an interesting way. On 40 fresh grade-school word problems written after the run, it solved 32. On a movie recommendation test it went from 0 of 40 to 38 of 40, and it added numbers up to 120 digits long. But on a standard hidden math set (GSM8K) it scored only 28.4%. The catch is who did the work. The agents were already trained, the solvers are rule-based programs more than learned skill, and the author says he nudged them with about a dozen messages. He calls the model far from state of the art, and says training wins by a lot for language."
+   ],
+   "means": "\"Built without training\" sounds huge, but the builders were trained AI agents. Whenever a claim says an AI did something \"from scratch,\" ask what it quietly started with. That habit works on ad claims, product pages and competitor launch posts, and it keeps your own copy honest too. That is our reading.",
+   "clip": "Find one \"no setup needed\" or \"no experience required\" claim in an ad or product page. List what it quietly depends on.",
+   "deeper": [
+    "The agents posted 153,117 messages on a shared board during the run, per the Vals page.",
+    "One agent wrote a film catalogue \"from memory.\" The author scanned for copied test content and found a few titles, and says such a scan can miss things.",
+    "GPT-Ada is only offered to select partners through OpenAI's Voyager program. See New AI below."
+   ],
+   "sources": "<a href=\"https://www.vals.ai/research/hand-built-language-model\">Vals AI, A Language Model Built by Hand</a> (the author's own report)",
+   "fig": {
+    "title": "Fig. 1. What the hand-built model scored, in percent correct",
+    "rows": [
+     {"label": "Movie, before", "value": "0.0", "pct": 0, "hi": false},
+     {"label": "Movie, after", "value": "95.0", "pct": 95, "hi": true},
+     {"label": "New word problems", "value": "80.0", "pct": 80, "hi": false},
+     {"label": "GSM8K", "value": "28.4", "pct": 28.4, "hi": false},
+     {"label": "MATH-500", "value": "27.6", "pct": 27.6, "hi": false}
+    ],
+    "note": "Bars start at zero. Movie and word-problem scores are 38 of 40 and 32 of 40. Reported by the experiment's author, not an independent test."
+   }
+  },
+  {
+   "kicker": "Anthropic",
+   "headline": "Anthropic reports its 14-day speed limit worked",
+   "teaser_title": "Anthropic's 14-day AI speed limit worked, by its own numbers.",
+   "teaser_line": "New since Dec 1: the first results, and where humans still decide.",
+   "paragraphs": [
+    "<strong>Anthropic.</strong> Our December 1 issue covered the plan: after a new frontier model finishes training, it can be used for safety work right away, but not to build more capable AI for 14 days. What is new is the first result, published December 21. For its model called Model 8, Anthropic estimates 0.3% of usage by compute went to capabilities work. For the previous model, Model 7, it was about 12% in the first 14 days. That is a drop of roughly 98%, with a 95% range for Model 8 of 0.1% to 1.1%. Anthropic says the pause met its core goals and that the biggest cost was the delay itself.",
+    "Anthropic is candid about the limits. It calls this a small first test covering one model for 14 days under rules it wrote and interpreted itself, and says the approach was not designed to stop someone determined to get around it. Separately, its research page says that in October AI led about 75% of analysis and building tasks, with a person supervising, but only 14% of deciding tasks, such as choosing what to work on next. All of this is Anthropic describing its own work."
+   ],
+   "means": "The 14% figure is the useful one for marketers. AI already does a lot of the doing, and people still do most of the deciding. In marketing, that is the gap between making ads and choosing which idea to run. Practice the deciding part: say why you chose, not just what you made. That is our reading.",
+   "clip": "List five tasks you did this week. Mark each as analyze, build or decide. Pick one \"decide\" task and write two sentences on how you chose.",
+   "deeper": [
+    "Allowed right away: safety work, math and science research, fixing security issues, building products and evaluating the model. Delayed: things like speeding up training or building datasets mainly for capabilities.",
+    "Anthropic staff followed the policy first, with AI agents and automated monitoring as a second check. A small team answered questions and ruled on unclear cases.",
+    "Anthropic says violations were generally minor and unintentional. A rule about keeping math and science results out of training was dropped afterward because it could not enforce it reliably."
+   ],
+   "sources": "<a href=\"https://www.anthropic.com/news/piloting-a-speed-limit\">Anthropic, Piloting a speed limit</a> (the company itself, vendor-reported), <a href=\"https://www.anthropic.com/research/ai-changing-ai-research\">Anthropic, AI is changing AI research</a> (the company itself)",
+   "fig": {
+    "title": "Fig. 2. Share of usage spent on capabilities work in the first 14 days, percent",
+    "rows": [
+     {"label": "Model 7", "value": "~12", "pct": 80, "hi": false},
+     {"label": "Model 8", "value": "0.3", "pct": 2, "hi": true}
+    ],
+    "note": "Bars start at zero on a 0 to 15 scale. Vendor-reported: Anthropic's own estimates, with Model 7 given as \"about 12%.\" Not an independent test."
+   }
+  }
+ ],
+ "newai": [
+  {
+   "tags": ["Mistral", "Audio", "Dec 21"],
+   "title": "Voxtral 3.1: four audio models for transcribing and speaking",
+   "paragraphs": [
+    "Mistral released four Voxtral 3.1 models in public preview on its API and AI Studio. Two transcribe recordings in 54 languages and label who is speaking, a feature called diarization, at $0.0035 and $0.004 per minute. A realtime one streams transcripts in under half a second for 46 languages at $0.008 per minute. A text to speech model offers 43 preset voices in 39 languages at $13 per million characters.",
+    "<strong>Good for:</strong> turning customer interviews, webinars or podcast recordings into labeled text. <strong>Watch out:</strong> it is a developer service, not a simple app. The page does not state a license or an accuracy score, and prices are Mistral's own (vendor-reported)."
+   ],
+   "sources": "<a href=\"https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family\">Mistral release notes</a> (the company itself)"
+  },
+  {
+   "tags": ["OpenAI", "Limited access"],
+   "title": "GPT-Ada, available only through OpenAI Voyager",
+   "paragraphs": [
+    "Voyager is an OpenAI program that gives select companies and researchers early access to its newest capabilities, and GPT-Ada is the first model in it. OpenAI says it grants access by specific use case, with examples like chip design, robotics and forecasting.",
+    "<strong>Good for:</strong> knowing what the name means when you see it in news. <strong>Watch out:</strong> you cannot sign up as an individual. The page also says customers will reach it through Codex, the API and partner platforms, without saying who qualifies."
+   ],
+   "sources": "<a href=\"https://openai.com/index/voyager/\">OpenAI, Introducing OpenAI Voyager</a> (the company itself)"
+  }
+ ],
+ "connectors_label": "Connectors",
+ "connectors": [
+  {
+   "tags": ["Claude Code", "MCP"],
+   "title": "Add a connector from the terminal",
+   "paragraphs": [
+    "Claude is Anthropic's AI assistant, and Claude Code is its coding tool that runs in a terminal. Anthropic's changelog says that on paid plans you can add a remote MCP server (a connector that links Claude to another app) to a Claude account from Claude Code with one command, <code>claude mcp add --web</code>, plus a name and the server's address. It opens claude.ai to finish setup, and the connector then works in both claude.ai and Claude Code. The changelog entry is dated December 3, and we read the Japanese version.",
+    "<strong>How you might use it:</strong> if you build a website or small project with Claude Code, this saves a second round of setup. Only add servers you trust, because a connector can read and act in your apps. Check the tool's own setup page for steps."
+   ],
+   "sources": "<a href=\"https://claude.com/ja/changelog/add-connectors-from-your-terminal\">Claude changelog</a> (the company itself, Japanese page)"
+  },
+  {
+   "tags": ["Claude", "Teams"],
+   "title": "Auto-connect for teams",
+   "paragraphs": [
+    "Since December 1, admins on eligible Claude Team and Enterprise plans can switch on auto-connect, so members with a matching account connect to supported apps on first use with no sign-in screen. It matches by email.",
+    "<strong>How you might use it:</strong> it is for organizations, so most individuals can skip it. If your company rolls out Claude, it is a useful term to know, and a good prompt to ask who can see what."
+   ],
+   "sources": "<a href=\"https://claude.com/changelog/claude-auto-connect-is-generally-available\">Claude changelog</a> (the company itself)"
+  }
+ ],
+ "worth": null,
+ "prompt": {
+  "title": "Make the AI tag what it added",
+  "intro": "Anthropic's guide on reducing made-up answers suggests asking Claude to back each claim with a quote and to retract any claim it cannot support. Applying that to marketing copy, so every sentence is tagged as coming from your facts or from the AI, is our adaptation.",
+  "weak": "Make my product description sound stronger.",
+  "strong": "Write a [Number] sentence [product description, campaign brief summary or social post] for [Product or brand].\n\nMy real facts (use only these):\n[Paste your real product details, results, customer feedback and offers]\n\nAfter the draft, list every sentence with one tag:\nFROM MY FACTS: quote the line from my facts that supports it.\nADDED BY YOU: say what you assumed.\n\nThen rewrite any ADDED BY YOU sentence so it uses only my facts. If you cannot, write [NEED INPUT: what you need from me] instead of guessing.",
+  "why": [
+   {"title": "Your facts only", "text": "A short list of true facts keeps the AI from filling gaps with things that sound good."},
+   {"title": "Every line tagged", "text": "Seeing which sentences came from you and which were added shows you what to verify."},
+   {"title": "Proof by quote", "text": "Asking for the supporting line makes unsupported claims easy to spot."},
+   {"title": "A safe gap", "text": "\"NEED INPUT\" gives the AI an honest way out, so it asks instead of inventing."}
+  ],
+  "try": "Paste the real facts for one product or campaign into any AI chat tool. Run the prompt, then check every ADDED BY YOU line. Keep only what is true, and fill in each NEED INPUT with a real detail. About 5 minutes.",
+  "sources": "<a href=\"https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations\">Anthropic, Reduce hallucinations</a> (the company itself). The page covers quotes, citations and retracting unsupported claims. The sentence tagging format and the wording are our adaptation."
+ },
+ "brief": [
+  {
+   "name": "Anthropic",
+   "text": "Anthropic's research page says that in October, AI led about 75% of analysis and building tasks in its research, with a person supervising, but only 14% of deciding tasks, such as choosing what to work on next.",
+   "sources": "<a href=\"https://www.anthropic.com/research/ai-changing-ai-research\">Anthropic, AI is changing AI research</a> (the company itself)"
+  },
+  {
+   "name": "Meta",
+   "text": "Meta says Muse Network, which lets two people's Muse assistants coordinate plans once both accept, is coming directly to WhatsApp as well as the Muse app.",
+   "sources": "<a href=\"https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/\">Meta newsroom</a> (the company itself)"
+  },
+  {
+   "name": "NVIDIA",
+   "text": "The European Commission says NVIDIA's bid for Hugging Face has an EU dimension. NVIDIA is expected to notify the deal, and it cannot close before clearance.",
+   "sources": "<a href=\"https://www.cna.org.cy/en/press_releases/article/11387677/press-release-european-commission\">European Commission release via CNA</a>"
+  }
+ ],
+ "quiz": null,
+ "subject_hook": "AI assistants that plan together, and a model built by hand",
+ "subtitle": "Meta lets Muse assistants coordinate plans once both people agree, AI agents hand-build a small language model without training, and Anthropic reports first results from its 14-day speed limit.",
+ "your_turn": "Would you let an AI assistant coordinate plans with someone else's assistant, as long as you approved the connection first?",
+ "prev_url": "https://luiss-newsletter.beehiiv.com/p/luis-s-ai-brief-december-22-2026",
+ "prev_label": "Read yesterday's issue",
+ "interactive_url": "",
+ "slug": ""
+}
