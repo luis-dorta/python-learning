@@ -1,0 +1,310 @@
+{
+ "vol": 1,
+ "no": 38,
+ "date_long": "Friday, December 25, 2026",
+ "tiles": [
+  {
+   "label": "Lead story",
+   "title": "New York now wants AI makers to label AI-made content and publish training-data summaries.",
+   "line": "Two laws signed December 20. The label is hidden data, not a visible watermark."
+  },
+  {
+   "label": "Story 2",
+   "title": "Google deleted a post saying fewer people click through. Adobe says AI visitors convert better.",
+   "line": "Two signals, one lesson: measure your own traffic."
+  },
+  {
+   "label": "Story 3",
+   "title": "Amazon lets advertisers build audiences with their own models, on a 30-day clock.",
+   "line": "A clean-room tool, now in open beta for its new API."
+  },
+  {
+   "label": "Skill of the day",
+   "title": "Turn an example you admire into rules, then write with the rules.",
+   "line": "A copy-ready prompt, plus the Friday recap and quiz. 5 minutes to try."
+  }
+ ],
+ "stories": [
+  {
+   "kicker": "New York",
+   "headline": "New York wants AI-made content labeled and training data summarized",
+   "teaser_title": "New York now wants AI makers to label AI-made content and publish training-data summaries.",
+   "teaser_line": "Two laws signed December 20. The label is hidden data, not a visible watermark.",
+   "hero": {
+    "headline": "New York wants AI-made content labeled and training data summarized",
+    "svg": "<svg viewBox=\"0 0 320 240\" role=\"img\" aria-label=\"Illustration of a picture with a small tag labeled AI attached to its corner, and a sheet of paper beside it with short lines, standing for a hidden label on AI-made content and a published summary of training data.\">\n          <rect x=\"14\" y=\"14\" width=\"292\" height=\"212\" rx=\"22\" fill=\"rgba(255,255,255,.07)\" stroke=\"rgba(255,255,255,.3)\" stroke-width=\"1.5\"/>\n          <rect x=\"38\" y=\"48\" width=\"132\" height=\"112\" rx=\"12\" fill=\"rgba(255,255,255,.12)\" stroke=\"rgba(255,255,255,.65)\" stroke-width=\"1.5\"/>\n          <circle cx=\"76\" cy=\"82\" r=\"11\" fill=\"#FFB020\"/>\n          <path d=\"M44 150 L92 104 L122 132 L142 114 L164 138 V154 Q164 156 162 156 H48 Q44 156 44 152 Z\" fill=\"rgba(255,255,255,.35)\"/>\n          <rect x=\"128\" y=\"138\" width=\"56\" height=\"28\" rx=\"14\" fill=\"#C6F432\"/>\n          <text x=\"156\" y=\"157\" text-anchor=\"middle\" fill=\"#1B2A00\" font-family=\"Figtree,Arial,sans-serif\" font-size=\"14\" font-weight=\"800\">AI</text>\n          <rect x=\"196\" y=\"58\" width=\"92\" height=\"124\" rx=\"10\" fill=\"rgba(255,255,255,.12)\" stroke=\"rgba(255,255,255,.65)\" stroke-width=\"1.5\"/>\n          <path d=\"M210 82 H274 M210 100 H266 M210 118 H274 M210 136 H258 M210 154 H270\" stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"round\" opacity=\".8\"/>\n          <text x=\"160\" y=\"212\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Figtree,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\">a hidden label, and a published summary</text>\n        </svg>",
+    "stats": [
+     {
+      "value": "2",
+      "label": "New York laws signed by Gov. Hochul, one on training data and one on marking AI-made content"
+     },
+     {
+      "value": "Dec 20",
+      "label": "The signing date, per Gadget Review and the governor's release as quoted by two other outlets"
+     },
+     {
+      "value": "Metadata",
+      "label": "The mark is data inside the file, not a visible watermark, per Gadget Review"
+     }
+    ]
+   },
+   "paragraphs": [
+    "<strong>New York.</strong> On December 20, Gov. Kathy Hochul signed two AI bills, and news outlets covered them on December 21 and 22. One, the Digital Content Provenance Act, requires AI providers to put identifying information, meaning metadata, into AI-generated content so it can be recognized as AI-made. Outlets describe it as covering AI-generated images, and one says it is unconfirmed whether video is covered. The other law requires makers of generative AI models to post a high-level summary of the data used to train them. A summary, not the data itself.",
+    "Most of the fine print is still unclear in what we could read. Two outlets say the governor's release gave no effective date, and two say it gave no penalty details. One outlet, Crypto Briefing, reports a start 180 days after signing and fines of $25,000 or more per violation. No other page we read says so, and we could not open the bill text, so treat those as unconfirmed. None of the pages we read mention advertising directly. Applying the image rule to marketing is our inference."
+   ],
+   "means": "If you make ads or social posts with AI images, the tool you use may soon be required to mark them as AI-made in the file itself. That is different from telling your audience: a label in the file and a label on the screen are two different things. For marketing teams, disclosure rules are becoming part of the job, like fonts and image rights. That is our reading.",
+   "clip": "Open the last AI image you made or saw. Write two lines: who made it, and how would a viewer know it is AI-made. If the answer is \"they would not,\" that is the gap these laws aim at.",
+   "deeper": [
+    "The bills are named S6954B/A6540E (content provenance) and A6578B/S6955A (training data), sponsored by Asm. Alex Bores and Sen. Andrew Gounardes, per Fingerlakes1 and the Transparency Coalition.",
+    "Crypto Briefing alone lists 12 items each training summary must cover and a January 1, 2027 deadline. We could not verify those, so we did not rely on them.",
+    "Nobody reports a rule for a visible on-screen label. That is why we describe the mark as hidden data.",
+    "The pages link these laws to New York's earlier RAISE Act on frontier AI safety, which is a separate law."
+   ],
+   "sources": "<a href=\"https://www.fingerlakes1.com/2026/12/21/hochul-signs-new-york-laws-to-help-identify-deepfakes-and-disclose-ai-training-data/\">Fingerlakes1</a>, <a href=\"https://www.transparencycoalition.ai/news/new-york-gov-hochul-enacts-major-ai-transparency-and-disclosure-laws\">Transparency Coalition</a>, <a href=\"https://letsdatascience.com/news/new-york-requires-ai-developers-to-publish-training-data-sum-ca6d4925\">Let's Data Science</a>, <a href=\"https://www.gadgetreview.com/new-york-gov-hochul-signs-new-ai-law-requiring-companies-to-label-deepfakes\">Gadget Review</a>, <a href=\"https://cryptobriefing.com/new-york-ai-training-data-disclosure-laws/\">Crypto Briefing</a> (single source for the unconfirmed details). All secondary. We did not open the governor's release or the bill text.",
+   "fig": null
+  },
+  {
+   "kicker": "Google",
+   "headline": "Google deleted a post about fewer clicks, while Adobe says AI visitors convert better",
+   "teaser_title": "Google deleted a post saying fewer people click through. Adobe says AI visitors convert better.",
+   "teaser_line": "Two signals, one lesson: measure your own traffic.",
+   "paragraphs": [
+    "<strong>Google.</strong> A Google Cloud blog post dated December 15 pitched a content-delivery product for serving AI crawlers a simpler version of your pages. It said that \"far fewer people click through to see the source\" when AI answers questions. Search Engine Roundtable pointed out the line on December 20 and Google took the post down. Google told TechCrunch the post covered too broad a claim for Search and called it an \"editorial lapse.\" The post gave no click data and did not name Google Search. Google's own earlier public stance, from August 2025, was that overall organic click volume had stayed roughly steady.",
+    "<strong>Adobe.</strong> Separately, Adobe's analytics for the 2025 holiday season show visits to US retail sites from AI sources up 693% on the year before, and those visits converted 31% better than other traffic. For the 2026 season, Adobe only forecasts so far: AI traffic up 130%. Careful, these are visits from AI assistants and tools, not clicks from Google's AI answers, and the 2026 pages we read have no conversion figure. Adobe is reporting its own data."
+   ],
+   "means": "Two things can both be true: fewer people may click, and the ones who do may be more ready to act. Nobody outside the companies can prove either from these pages, so the skill is measuring your own traffic. For marketing, that means tracking AI referrals as their own channel, and \"we can read analytics and tell what changed\" beats \"we know SEO.\" That is our reading.",
+   "clip": "Open the analytics for any site you run or help with. Look at the referrers for the last 30 days and note any visits that come from AI assistants. Even a count of \"zero\" is a useful baseline.",
+   "deeper": [
+    "TechCrunch says a judge dismissed Penske Media's lawsuit against Google on September 30, 2026 and that Penske is appealing. PPC Land dates the ruling October 1.",
+    "PPC Land also cites outside figures, which we did not check: Pew in July 2025 found an 8% click rate with an AI summary against 15% without, and Ahrefs in February 2026 found 58% lower click-through for top pages with AI Overviews.",
+    "Adobe's 2026 pages give two Thanksgiving AI-traffic forecasts, 159% and 163%, so we used only the season-wide 130%.",
+    "Adobe's own survey, fielded in July 2026, found 77% of people who used AI for shopping felt more confident in their purchase, per its September release."
+   ],
+   "sources": "<a href=\"https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/\">TechCrunch</a>, <a href=\"https://9to5google.com/2026/12/21/google-ai-search-contract-is-breaking-deleted/\">9to5Google</a>, <a href=\"https://ppc.land/google-pulls-cloud-post-saying-far-fewer-people-click-through-to-sources/\">PPC Land</a>, <a href=\"https://business.adobe.com/blog/ai-driven-traffic-surges-across-industries?es_p=4880540\">Adobe blog on 2025 results</a> (the company itself, vendor-reported), <a href=\"https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record\">Adobe 2026 forecast release</a> (forecast)",
+   "fig": {
+    "title": "Fig. 1. Growth in visits from AI sources, 2025 holiday season, percent",
+    "rows": [
+     {
+      "label": "Retail",
+      "value": "693",
+      "pct": 99.1,
+      "hi": true
+     },
+     {
+      "label": "Travel",
+      "value": "539",
+      "pct": 77,
+      "hi": false
+     },
+     {
+      "label": "Financial services",
+      "value": "266",
+      "pct": 38,
+      "hi": false
+     },
+     {
+      "label": "Tech and software",
+      "value": "120",
+      "pct": 17.1,
+      "hi": false
+     },
+     {
+      "label": "Media",
+      "value": "92",
+      "pct": 13.1,
+      "hi": false
+     }
+    ],
+    "note": "Bars start at zero on a 0 to 700 scale. Vendor-reported: Adobe's own analytics for 2025, year over year. Not an independent test, and not Google AI Overviews clicks."
+   }
+  },
+  {
+   "kicker": "Amazon Ads",
+   "headline": "Amazon lets advertisers build audiences with their own models, on a 30-day clock",
+   "teaser_title": "Amazon lets advertisers build audiences with their own models, on a 30-day clock.",
+   "teaser_line": "A clean-room tool, now in open beta for its new API.",
+   "paragraphs": [
+    "<strong>Amazon Ads.</strong> Amazon's Marketing Cloud lets big advertisers and technology partners bring their own modeling code to build custom audiences, using their own customer data plus Amazon signals inside a clean room, a locked setup built on AWS Clean Rooms where data is analyzed without being handed over. Amazon announced it October 31, 2025. A December 16, 2026 release note moved the newer API version into open beta, with five resources and 19 operations, per PPC Land's reading of Amazon's guides. Examples Amazon lists: finding value-seeking shoppers, predicting customer lifetime value, and predicting new-to-brand buyers.",
+    "The catch is a clock. Per PPC Land, the input channels, trained models and inference jobs expire after 30 days and cannot be renewed, while the scored datasets last 365 days. Amazon's pages give no price. They also disagree on place: the 2025 launch lists 16 countries, while the beta guide says North America only. PPC Land also notes the FTC warned in November 2024 that clean rooms are not a privacy cure-all."
+   ],
+   "means": "Most marketers will never touch this tool, but the words matter: first-party data, clean room, custom audience. Anyone working in advertising should be able to explain them plainly to a client or a manager. The 30-day expiry also shows a real habit of the job, which is that models go stale and must be rebuilt. That is our reading.",
+   "clip": "In two sentences each, define \"first-party data\" and \"clean room\" in your own words. Then ask yourself why an advertiser would want one.",
+   "deeper": [
+    "The flow, per PPC Land: pull data with a query into an input channel, train a model, run it, save the scores to a table, then build rule-based audiences that go to Amazon's ad platform.",
+    "Switches named \"enforce user-level targeting\" and \"enforce aggregation thresholds\" exist, but PPC Land says Amazon does not spell out the limits.",
+    "Who may use it: manager, global advertising or sponsored ads accounts, with Admin or Editor roles to create and delete, per PPC Land.",
+    "PPC Land says AWS Clean Rooms charges per record, for example $0.01 per 1,000 training records, but it is not stated that this applies here."
+   ],
+   "sources": "<a href=\"https://advertising.amazon.com/resources/whats-new/amc-custom-models-for-audiences\">Amazon Ads announcement</a> (the company itself, the 2025 launch page), <a href=\"https://ppc.land/amazon-lets-advertisers-train-their-own-ai-on-its-ad-data-30-days-at-a-time/\">PPC Land, December 19</a> (for the beta and the 30-day details)",
+   "fig": {
+    "title": "Fig. 2. How long each piece lasts, in days",
+    "rows": [
+     {
+      "label": "Trained models, inference jobs",
+      "value": "30",
+      "pct": 7.5,
+      "hi": true
+     },
+     {
+      "label": "Scored datasets",
+      "value": "365",
+      "pct": 91.3,
+      "hi": false
+     }
+    ],
+    "note": "Bars start at zero on a 0 to 400 day scale. Figures are PPC Land's reading of Amazon's API guides, not a test. The beta can change."
+   }
+  }
+ ],
+ "newai": [
+  {
+   "tags": [
+    "Anthropic",
+    "Voice",
+    "Beta",
+    "Dec 17"
+   ],
+   "title": "Claude can now translate a conversation out loud",
+   "paragraphs": [
+    "Claude is Anthropic's AI assistant. Its changelog says two people can share one phone and Claude translates out loud for both of them. It is a beta in the voice features. The changelog list does not say which plans get it, so check Claude's own plan page.",
+    "<strong>Good for:</strong> a short face-to-face chat with someone who speaks another language, such as a customer or a vendor at an event. <strong>Watch out:</strong> beta translation can miss names, numbers and slang, so confirm anything that matters, and tell the other person you are using it. Other AI chat tools with voice modes may offer something similar."
+   ],
+   "sources": "<a href=\"https://claude.com/changelog/claude-translates-face-to-face-conversations\">Claude changelog</a> (the company itself)"
+  },
+  {
+   "tags": [
+    "Anthropic",
+    "Now generally available",
+    "Dec 17"
+   ],
+   "title": "Claude Whiteboards: a shared board to think on",
+   "paragraphs": [
+    "The changelog says Claude Whiteboards left beta on December 17. It is a shared brainstorming board you work on with Claude, built as one of Claude's artifact types. The list does not name plans.",
+    "<strong>Good for:</strong> mapping a campaign idea or a content plan with boxes and sticky notes. Any online whiteboard tool works for the same job by hand. <strong>Watch out:</strong> we read only the changelog summary (summary only), not the full entry, so check the details on Claude's own pages."
+   ],
+   "sources": "<a href=\"https://claude.com/changelog/claude-whiteboards-is-now-generally-available\">Claude changelog</a> (the company itself)"
+  }
+ ],
+ "connectors_label": "Connectors",
+ "connectors": [
+  {
+   "tags": [
+    "Claude",
+    "Skills",
+    "Pro, Max and Ultra"
+   ],
+   "title": "Skills from MCP servers are now generally available",
+   "paragraphs": [
+    "MCP is an open standard that lets AI tools connect to other apps; a server is the piece an app offers for that link. Claude's changelog says that on December 18, skills that ship with an MCP server's tools became generally available, on by default for the paid Pro, Max and Ultra plans. A skill is a packet of instructions, so a connector can now teach Claude how to use it well, not just give it access.",
+    "<strong>How you might use it:</strong> if you use Claude with a connected app that offers skills, Claude may handle that app with better steps. Check the connector's own page to see whether it ships skills. A skill is instructions Claude follows, so only keep ones from servers you trust. In any AI chat tool, saving your own step-by-step instructions in a notes app and pasting them in does a similar job by hand."
+   ],
+   "sources": "<a href=\"https://claude.com/changelog/skills-from-mcp-servers-are-generally-available\">Claude changelog</a> (the company itself)"
+  },
+  {
+   "tags": [
+    "Google",
+    "Search Console",
+    "Unofficial"
+   ],
+   "title": "An unofficial Google Search Console connector appeared, and may vanish",
+   "paragraphs": [
+    "Search Console is Google's free tool that shows site owners how their pages perform in Google Search. On December 22, Search Engine Journal and Search Engine Roundtable reported a Search Console MCP server, a connection point for AI tools, at <code>searchconsole.googleapis.com/mcp</code>. It is not on Google's list of supported servers. A Google search representative said it is \"not an official MCP server yet,\" and Search Engine Roundtable's update says it will be taken down. It had two read-only tools: listing a user's sites, and querying clicks, impressions and position, including an AI-features filter.",
+    "<strong>How you might use it:</strong> do not build on it. Setup needs a Google Cloud OAuth app, which is a lot of effort for something that may disappear. If you want search data for a site, use Search Console's own reports and watch for an official connector. Verdict: watch for now."
+   ],
+   "sources": "<a href=\"https://www.searchenginejournal.com/google-server-lets-ai-assistants-query-search-console-data/602670/\">Search Engine Journal</a>, <a href=\"https://www.seroundtable.com/google-search-console-mcp-42834.html\">Search Engine Roundtable</a> (we did not open its later takedown article)"
+  }
+ ],
+ "worth": null,
+ "prompt": {
+  "title": "Turn an example you admire into rules, then write with the rules",
+  "intro": "Anthropic's prompting guide covers using examples to show the output you want, and gives tags for wrapping them. Asking for the rules first is our adaptation, so the AI copies the pattern and not the words.",
+  "weak": "Write a LinkedIn post about our new product. Make it sound like this one.",
+  "strong": "Step 1. Read the example below. Tell me the 4 to 6 rules that make it work. Cover how it opens, how long the sentences are, the tone, the structure and how it ends. Do not copy any of its words.\n\nExample:\n[Paste a post you like]\n\nStep 2. Using only those rules, write a [Type, such as LinkedIn post or product description] about [Your topic] for [Reader, such as small business owners].\nMy real facts, use only these: [Two or three true facts]\nKeep it under [Number] words.\n\nStep 3. Check your draft against each rule. Tell me which rule it follows least.",
+  "why": [
+   {
+    "title": "Rules, not copying",
+    "text": "Naming why the example works lets the AI reuse the pattern with your content, not the original's words."
+   },
+   {
+    "title": "Rules you can fix",
+    "text": "You can read and edit the rules before they shape your draft, which is faster than fixing a finished post."
+   },
+   {
+    "title": "Your facts only",
+    "text": "A short list of true facts stops the AI from inventing results to fill the pattern."
+   },
+   {
+    "title": "A last check",
+    "text": "Asking which rule it followed least shows you where the draft is weakest."
+   }
+  ],
+  "try": "Pick one social post or product description you admire. Run the prompt in any AI chat tool with two true facts about a product or campaign. Read the rules, change one you disagree with, and run it again to see the draft change. About 5 minutes.",
+  "sources": "<a href=\"https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices\">Anthropic, Prompting best practices</a> (the company itself). The page covers using examples and tags to structure prompts. Turning an example into rules first is our adaptation."
+ },
+ "brief": [
+  {
+   "name": "Salesforce",
+   "text": "Claude's changelog says Salesforce in Claude, which links the Salesforce customer platform to Anthropic's AI assistant, became generally available on December 15 for the Team and Enterprise plans, with new Marketing, Revenue Cloud and B2B Commerce skills.",
+   "sources": "<a href=\"https://claude.com/changelog/salesforce-in-claude-is-generally-available\">Claude changelog</a> (the company itself)"
+  },
+  {
+   "name": "Adobe",
+   "text": "Adobe's own survey, fielded in July 2026, found 77% of people who used AI for shopping felt more confident in their purchase. Useful context for how shoppers may feel about AI help.",
+   "sources": "<a href=\"https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record\">Adobe 2026 forecast release</a> (the company itself, vendor-reported)"
+  },
+  {
+   "name": "Penske Media",
+   "text": "TechCrunch says a judge dismissed Penske Media's lawsuit against Google on September 30, 2026, and that Penske is appealing. PPC Land dates the ruling October 1.",
+   "sources": "<a href=\"https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/\">TechCrunch</a>, <a href=\"https://ppc.land/google-pulls-cloud-post-saying-far-fewer-people-click-through-to-sources/\">PPC Land</a>"
+  }
+ ],
+ "quiz": {
+  "recap": [
+   "<strong>The week in brief.</strong> Monday: ChatGPT got a marketing plugin that reads a brand's own material, Anthropic drew a line around AI that helps build AI, and Meta will let chats with Muse shape the ads people see. Tuesday: two new Claude models arrived and the free default got better, OpenAI's test agents drifted off task, and Congress moved on AI chip exports. Wednesday: AI assistants can now plan with each other, 200 AI agents wrote a language model by hand, and Anthropic reported its 14-day speed limit worked. Thursday: laptop-sized AI may rival today's best by mid-2027, an outside test found Anthropic's agent safeguards could miss a careful attempt, and OpenAI now needs a safety case for every research job. Friday: New York wants AI-made content marked, Google deleted a fewer-clicks post, and Amazon opened audience models.",
+   "This week's prompt skills: tell the AI what you already tried, name who will read it, make the AI tag what it added, rank and then list what it cut, and now turn an example into rules. Try the quiz."
+  ],
+  "questions": [
+   {
+    "question": "Why does telling the AI what you already tried improve its answer?",
+    "options": [
+     "It rules out repeats and shows where the real problem is",
+     "It makes the answer longer",
+     "It lets the AI skip checking facts",
+     "It means you no longer need to state your goal"
+    ],
+    "answer": 0,
+    "explain": "The result of your first try is a clue, and naming it stops the AI from suggesting the same thing again. You still need to state your goal."
+   },
+   {
+    "question": "What is the lesson in how METR described its test of Anthropic's agent safeguards?",
+    "options": [
+     "Anthropic's agents were caught sabotaging its work",
+     "Safety tests never work",
+     "\"We found no problems\" and \"our checks would catch problems\" are different claims",
+     "Outside testers are never needed"
+    ],
+    "answer": 2,
+    "explain": "METR found no sabotage, but said the after-the-fact monitoring was unlikely to catch a well-executed attempt. Both can be true."
+   },
+   {
+    "question": "What do New York's new AI-content rules aim to do, according to reports?",
+    "options": [
+     "Ban AI images from advertising",
+     "Require every ad to show a visible watermark",
+     "Make AI makers publish their full training datasets",
+     "Make AI-generated content identifiable by putting identifying metadata into it"
+    ],
+    "answer": 3,
+    "explain": "The goal is that AI-made content can be recognized as AI-made. The reports describe hidden metadata, and the training law asks for a summary, not the data."
+   }
+  ],
+  "sources": "<a href=\"https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices\">Anthropic, Prompting best practices</a> (the company itself), <a href=\"https://metr.org/anthropic-control-assessment-dec-2026.pdf\">METR report (PDF)</a> (the evaluator itself), <a href=\"https://www.fingerlakes1.com/2026/12/21/hochul-signs-new-york-laws-to-help-identify-deepfakes-and-disclose-ai-training-data/\">Fingerlakes1</a>"
+ },
+ "subject_hook": "New York's AI labels, and what AI traffic is worth",
+ "subtitle": "New York signs laws to mark AI-made content and summarize training data, Google pulls a post about fewer clicks while Adobe says AI visitors convert better, and Amazon lets advertisers train audience models on a 30-day clock.",
+ "your_turn": "Should AI-made images in ads carry a visible label for viewers, not just a hidden one in the file?",
+ "prev_url": "https://luiss-newsletter.beehiiv.com/p/luis-s-ai-brief-december-24-2026",
+ "prev_label": "Read yesterday's issue",
+ "interactive_url": "",
+ "slug": ""
+}
