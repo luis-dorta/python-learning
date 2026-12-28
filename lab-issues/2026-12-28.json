@@ -1,0 +1,256 @@
+{
+ "vol": 1,
+ "no": 39,
+ "date_long": "Monday, December 28, 2026",
+ "tiles": [
+  {
+   "label": "Lead story",
+   "title": "Amazon and Meta are talking about letting an AI shopper into Amazon's store.",
+   "line": "Why that touches Amazon's ad business, and what it means for anyone who writes product pages."
+  },
+  {
+   "label": "Story 2",
+   "title": "AI is starting to message you first.",
+   "line": "Microsoft's Copilot chief says that is where the value is. The research says timing is hard."
+  },
+  {
+   "label": "Story 3. Update",
+   "title": "Trump won't sign the AI chip bill, and won't veto it.",
+   "line": "New since our December 22 issue: the House passed it, and what happens now."
+  },
+  {
+   "label": "Skill of the day",
+   "title": "Tell the AI what to write when a detail is missing.",
+   "line": "A copy-ready campaign brief prompt that marks gaps instead of inventing facts. 5 minutes to try."
+  }
+ ],
+ "stories": [
+  {
+   "kicker": "Amazon",
+   "headline": "Amazon and Meta are talking about letting an AI shopper into Amazon's store",
+   "teaser_title": "Amazon and Meta are talking about letting an AI shopper into Amazon's store.",
+   "teaser_line": "Why that touches Amazon's ad business, and what it means for anyone who writes product pages.",
+   "hero": {
+    "headline": "Amazon and Meta are talking about letting an AI shopper into Amazon's store",
+    "svg": "<svg viewBox=\"0 0 320 240\" role=\"img\" aria-label=\"Illustration of a chat bubble asking for the best deal. A dashed arrow runs from the bubble straight to a shopping cart and passes a dashed tag labeled sponsored without stopping at it.\">\n          <rect x=\"14\" y=\"14\" width=\"292\" height=\"212\" rx=\"22\" fill=\"rgba(255,255,255,.07)\" stroke=\"rgba(255,255,255,.3)\" stroke-width=\"1.5\"/>\n          <rect x=\"34\" y=\"40\" width=\"108\" height=\"50\" rx=\"14\" fill=\"rgba(255,255,255,.14)\" stroke=\"rgba(255,255,255,.7)\" stroke-width=\"1.5\"/>\n          <path d=\"M60 90 L52 106 L78 90 Z\" fill=\"rgba(255,255,255,.14)\" stroke=\"rgba(255,255,255,.7)\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/>\n          <text x=\"88\" y=\"61\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Figtree,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\">Find me the</text>\n          <text x=\"88\" y=\"78\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Figtree,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\">best deal</text>\n          <rect x=\"112\" y=\"120\" width=\"92\" height=\"34\" rx=\"9\" fill=\"none\" stroke=\"#FFB020\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/>\n          <text x=\"158\" y=\"141\" text-anchor=\"middle\" fill=\"#FFB020\" font-family=\"Figtree,Arial,sans-serif\" font-size=\"13\" font-weight=\"700\">sponsored</text>\n          <path d=\"M146 70 C 220 62, 252 96, 250 138\" stroke=\"#C6F432\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-dasharray=\"2 8\" fill=\"none\"/>\n          <path d=\"M243 132 L250 146 L258 132 Z\" fill=\"#C6F432\"/>\n          <path d=\"M214 160 H282 L274 196 H222 Z\" fill=\"rgba(255,255,255,.18)\" stroke=\"#fff\" stroke-width=\"2\" stroke-linejoin=\"round\"/>\n          <path d=\"M200 150 L214 150 L222 196\" stroke=\"#fff\" stroke-width=\"2.5\" stroke-linecap=\"round\" fill=\"none\"/>\n          <circle cx=\"232\" cy=\"208\" r=\"6\" fill=\"#fff\"/><circle cx=\"268\" cy=\"208\" r=\"6\" fill=\"#fff\"/>\n          <text x=\"90\" y=\"206\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Figtree,Arial,sans-serif\" font-size=\"12\" font-weight=\"700\">the ad is skipped</text>\n        </svg>",
+    "stats": [
+     {
+      "value": "$68.6B",
+      "label": "Amazon's 2025 advertising sales, as TechRepublic cites its filing (others round to \"nearly $70B\")"
+     },
+     {
+      "value": "10M+",
+      "label": "People Meta says set up its Muse agent in about six weeks (company claim, reported as US and Canada)"
+     },
+     {
+      "value": "$200",
+      "label": "Average Muse order, with about a quarter of users shopping that way (Meta CEO, company-reported)"
+     }
+    ]
+   },
+   "paragraphs": [
+    "<strong>Amazon.</strong> Muse is Meta's AI shopping agent, a tool that browses stores and buys things for a shopper. Amazon blocked Muse from its store, Digital Trends reported, citing the Wall Street Journal. Now the two companies are talking again. Fortune reported, per TechRepublic, that talks restarted in November and that progress is slow, with product search and advertising the main open issues. Both Amazon and Meta declined to comment to Fortune, and any deal reportedly needs both CEOs to sign off. No company has confirmed a deal.",
+    "Here is the money angle. Amazon's advertising sales were $68.6 billion in 2025, as TechRepublic cites its filing. An agent hunting for the best deal has no reason to care who paid for a sponsored spot, so letting outside agents shop the store could put part of that business at risk. Amazon's CEO Andy Jassy has said outside-agent shopping \"isn't that convenient yet,\" and that Amazon hopes to work with outside agents, per TechRepublic. That money angle is our reading, not something the sources say."
+   ],
+   "means": "If shoppers' agents pick products, the listing itself becomes the ad: clear titles, real specs, honest photos and accurate price and stock. A sponsored banner cannot rescue a thin product page an agent skips. For marketers, that means writing product information for a machine reader as well as a human one. This is our reading, not something the sources say.",
+   "clip": "Pick one product you know well. Write the five facts an AI shopper would need to compare it fairly: price, size, material, return policy and stock. Notice which one you would have to look up.",
+   "deeper": [
+    "Walmart and Shopify are reported to be working with Meta's Muse, but the source article contradicts itself on whether deals are signed, so treat that as unconfirmed.",
+    "Jassy also said Alexa for Shopping had over 400 million users in the last 12 months (his claim).",
+    "Muse's reach is reported two ways: \"selected markets\" in one report, \"US and Canada\" in another. Meta's CEO said in October it also plans a small fee on Muse transactions, per TechRepublic.",
+    "The Muse user and order figures in the stats above are company-reported, not independently checked."
+   ],
+   "sources": "<a href=\"https://www.techrepublic.com/article/news-amazon-meta-muse-shopping-talks/\">TechRepublic, citing Fortune</a>, <a href=\"https://www.digitaltrends.com/computing/amazon-is-saying-bye-bye-to-muse-while-walmart-is-rolling-out-the-welcome-mat-for-metas-shopping-agent/\">Digital Trends, citing the WSJ</a>. Muse figures are company-reported.",
+   "fig": null
+  },
+  {
+   "kicker": "Microsoft",
+   "headline": "Your AI assistant is learning to message you first",
+   "teaser_title": "AI is starting to message you first.",
+   "teaser_line": "Microsoft's Copilot chief says that is where the value is. The research says timing is hard.",
+   "paragraphs": [
+    "<strong>Microsoft.</strong> On December 27, Axios quoted Microsoft's Copilot chief, Jacob Andreou, saying 2026 will be remembered as \"the last year that we only got value from AI\" by typing to it. He expects most of the value over the next year or two to come from proactive systems, meaning assistants that act before you ask. Microsoft's own example is Copilot Today, which its November 17 post describes as a view across mail, calendar, Teams chats, meetings and tasks that shows what you missed and drafts replies for you to edit. It is still in private preview in the Copilot app and Outlook, and the post is aimed at business customers.",
+    "Two pieces of research show why this is hard. Anthropic studied its own Claude Code use and found people stepped in 5.4 times per session at first and 3.3 times later, about 39% fewer, while success on its hardest tasks doubled. That is Anthropic's internal data, with Claude classifying the sessions. A University of Washington study of group chats found AI models spoke too early 46.4% of the time, before anyone was ready for a reply. The human reviewers who judged timing were themselves premature 39.7% of the time. Andreou's own warning is about trust: one agent texted him four or five times without a reply, and he said trust can burn quickly."
+   ],
+   "means": "Proactive messages are the next kind of notification, and brands will compete on when their assistant speaks and when it stays quiet. The marketing lesson is old and applies here: relevance builds trust, volume burns it. For any marketer planning messages, the useful skill is deciding what deserves a customer's attention. This is our reading.",
+   "clip": "Write three rules for when a brand's AI assistant may message a customer first, such as an order delay or a price drop on a saved item. Write one thing that must always wait until the customer asks.",
+   "deeper": [
+    "Copilot Today sits inside Microsoft's Home view, which the post calls generally available. An always-on agent called Autopilot is starting to roll out to customers in Microsoft's Frontier program.",
+    "The University of Washington team says that when a model sees the whole conversation, its early-interruption rate drops to 1.5%, so timing depends heavily on what the AI can see.",
+    "Anthropic's page does not give absolute success rates, only that the hardest-task success rate doubled. We calculated the 39% from its 5.4 and 3.3.",
+    "Claude's own proactive agent, Duet, came out of research preview on December 10. See Tools and connectors below."
+   ],
+   "sources": "<a href=\"https://www.axios.com/2026/12/27/proactive-ai-agents-prompts\">Axios</a>, <a href=\"https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/\">Microsoft Copilot blog</a> (the company itself), <a href=\"https://www.anthropic.com/research/measuring-agent-autonomy\">Anthropic, measuring agent autonomy</a> (the company itself, vendor-reported), <a href=\"https://social.cs.washington.edu/PITCH-website/\">University of Washington, PITCH study</a>",
+   "fig": {
+    "title": "Fig. 1. How often an interruption came too early in group chats, percent",
+    "rows": [
+     {
+      "label": "Human judges",
+      "value": "39.7",
+      "pct": 39.7,
+      "hi": false
+     },
+     {
+      "label": "AI models",
+      "value": "46.4",
+      "pct": 46.4,
+      "hi": true
+     }
+    ],
+    "note": "Bars start at zero on a 0 to 100 scale. From the University of Washington PITCH study: 1,091 judgments, 35 group chats. Humans were not much better, which is the useful surprise. A study of text chats, not of Copilot or Claude."
+   }
+  },
+  {
+   "kicker": "Washington",
+   "headline": "Trump says he won't sign the AI chip bill, but he isn't blocking it",
+   "teaser_title": "Trump won't sign the AI chip bill, and won't veto it.",
+   "teaser_line": "New since our December 22 issue: the House passed it, and what happens now.",
+   "paragraphs": [
+    "<strong>Washington.</strong> Our December 22 issue covered the Senate moving on a bill to keep top AI chips away from China. New since then: the House passed it, and on December 27, Axios reported that Trump said on Truth Social he will not sign the Export Controls Modernization Act, but he did not say he would veto it. Axios says that means it would still become law. The bill passed Congress unanimously, 331 to 0 in the House on December 21 after the Senate acted on December 20, per TechTimes and Let's Data Science. Axios reports a White House message warning the bill could push China toward attacking Taiwan.",
+    "The exact day it becomes law is unclear. TechTimes counts ten days, not including Sundays, from when the bill is formally sent to the president, which points to January 2 or January 4. Axios gives no date, and whether Congress's end of session changes things is disputed. What the bill does, per TechTimes: the top tier of chips, which includes Nvidia's Blackwell, could not get Commerce licenses for China. A lower tier, which includes the older H200, could be licensed after 15 days' notice to Congress, with China and Macau shipments capped at half of US-use shipments. Chips would also need location-checking technology, and top civil penalties would rise from $300,000 to $1.2 million."
+   ],
+   "means": "This is a supply story. Limits on the best chips shape who can build and sell the strongest AI, and that can move the prices and features of the AI tools marketers use. It is a reminder that AI tools sit on top of politics and hardware. We would not guess at any specific price change. That is our reading.",
+   "clip": "Explain this bill to a coworker in two sentences. Then write one question it leaves open, such as the date it becomes law.",
+   "deeper": [
+    "China's Commerce Ministry threatened countermeasures without naming them, per TechTimes. The US-China trade truce and a rare earth suspension both run out on January 10.",
+    "Jefferies estimates over $44 billion of Nvidia revenue is at risk next year. That is an analyst estimate, relayed by TechTimes.",
+    "Overriding a veto would need two-thirds of each chamber, and Congress would have to return early, which is called unlikely.",
+    "Location checks have limits. Georgetown's CSET says ping-based checks are accurate to about 20 miles at best and show where a chip is, not who uses it."
+   ],
+   "sources": "<a href=\"https://www.axios.com/2026/12/27/trump-chip-exports-china-bill\">Axios, Dec 27</a>, <a href=\"https://www.techtimes.com/articles/332970/20261224/trump-says-shield-only-nvidia-blackwell-chip-export-bill-would-bar-china-licenses-add-tracking.htm\">TechTimes</a>, <a href=\"https://letsdatascience.com/blog/congress-331-0-ai-chip-export-bill-trump-hasnt-said-sign\">Let's Data Science</a>",
+   "fig": {
+    "title": "Fig. 2. How much chip stocks fell on December 22, when the bill's fate was unclear, percent",
+    "rows": [
+     {
+      "label": "Broadcom",
+      "value": "2.7",
+      "pct": 27,
+      "hi": false
+     },
+     {
+      "label": "Nvidia",
+      "value": "4.6",
+      "pct": 46,
+      "hi": true
+     },
+     {
+      "label": "AMD",
+      "value": "5.8",
+      "pct": 58,
+      "hi": false
+     }
+    ],
+    "note": "Bars start at zero on a 0 to 10 scale. Market figures are Reuters via TechTimes, secondhand. Stock moves have many causes, so this does not prove the bill alone caused them."
+   }
+  }
+ ],
+ "newai": [
+  {
+   "tags": [
+    "Google",
+    "Gemini",
+    "Time-limited"
+   ],
+   "title": "Gemini Skills are replacing Gems, and Gems are on a clock",
+   "paragraphs": [
+    "Gemini is Google's AI assistant. Google announced Skills on September 30 as reusable instructions for Gemini. You use one by typing \"/\" and its name, and you can stack several in one prompt, such as a writing-style skill plus a brand-rules skill. Google says they are available to all its AI subscription tiers, and 9to5Google reports free users get them. Gems on personal accounts start going away in November. Google's admin page says business and enterprise Gems are fully replaced no sooner than March 1, 2027, and education no sooner than June 1, 2027.",
+    "<strong>Good for:</strong> saving your rules once, such as a brand voice guide or a campaign brief checklist. In any AI chat tool, keeping those rules in a notes app and pasting them in does a similar job by hand. <strong>Watch out:</strong> Google's page says migrated Gems show up as inactive drafts you must review and turn on. We could not confirm the menu steps to create a Skill, and the age rule differs between two Google pages."
+   ],
+   "sources": "<a href=\"https://blog.google/products-and-platforms/products/gemini/automate-tasks-with-skills/\">Google blog</a> (the company itself), <a href=\"https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/about-the-transition-to-skills?hl=en\">Google Workspace admin help</a> (the company itself), <a href=\"https://9to5google.com/2026/09/30/gemini-skills-free/\">9to5Google</a>"
+  },
+  {
+   "tags": [
+    "Otter",
+    "Enterprise only"
+   ],
+   "title": "Otter's Live Assist coaches you during a call",
+   "paragraphs": [
+    "Otter is an AI meeting note-taker. Otter says Live Assist joins a call and shows private tip cards only you can see, such as the next question to ask or a point to cover, based on playbooks you give it. It launched July 21 and works over Zoom, Google Meet and Microsoft calls. It is available to Otter Enterprise customers, and the post lists no price.",
+    "<strong>Good for:</strong> sales calls and discovery calls. <strong>Watch out:</strong> it is Enterprise only, so most individuals and small teams cannot use it today. A written call checklist beside you does part of the same job. The post says nothing about telling other people on the call, so check recording rules first. The \"deals per rep\" claim is Otter's own marketing, and we found no independent coverage."
+   ],
+   "sources": "<a href=\"https://otter.ai/blog/otter-ai-introduces-live-assist-the-first-live-coaching-agent-for-every-call\">Otter blog</a> (the company itself, vendor-reported, single source)"
+  }
+ ],
+ "connectors_label": "Connectors",
+ "connectors": [
+  {
+   "tags": [
+    "Anthropic",
+    "Claude",
+    "Paid plans"
+   ],
+   "title": "Claude Duet is out of research preview",
+   "paragraphs": [
+    "Claude is Anthropic's AI assistant. Claude's changelog says that on December 10, Duet became available to all Pro, Max, Ultra and Team subscribers on iOS, Android, Mac and web, with no waitlist. Duet is a proactive agent. It checks tools a user has connected, such as email and calendar, and picks up tasks, and the original October announcement described a morning brief and messages only when something needs attention. It is not available in the EEA, UK or Switzerland. Anthropic says it is built to check with you before important actions like sending an email or buying something, but it \"won't always ask first,\" for example when running a task you scheduled. On December 21, a model and effort setting arrived in Settings.",
+    "<strong>How you might use it:</strong> on a paid plan with an email account connected, a morning list of customer or partner replies you owe. Before you turn it on, decide what it may read, and keep sending as an approval you give each time. Without it, a calendar reminder to check your inbox at set times does a simpler version. We could not confirm steps to turn it on or any price, so check the tool's own setup page for steps."
+   ],
+   "sources": "<a href=\"https://claude.com/changelog/claude-duet-out-of-research-preview\">Claude changelog, Dec 10</a> (the company itself), <a href=\"https://claude.com/changelog/choose-claude-duet-model-on-more-plans\">Claude changelog, Dec 21</a> (the company itself), <a href=\"https://9to5google.com/2026/10/21/claude-duet-anthropic-ai-agent-waitlist/\">9to5Google, Oct 21</a> (original announcement)"
+  },
+  {
+   "tags": [
+    "Anthropic",
+    "Claude",
+    "Beta",
+    "Free and paid"
+   ],
+   "title": "Sign in to plugins with a Claude account",
+   "paragraphs": [
+    "Claude's changelog says that, in beta since December 16, people can sign up for or sign in to supported plugins with their Claude account, so there is no separate login to make. The changelog says it is for account creation and login only, and it is open to Free, Pro, Max, Ultra and Team plans. It lists 22 partner apps, including Zapier, Webflow, Wix, WordPress.com, Descript, Airtable and Evernote, with HubSpot and Plaud coming soon.",
+    "<strong>How you might use it:</strong> if you build or update sites on Webflow or WordPress.com with Claude, signing in this way saves a step. It is only a login, so it does not decide what a plugin can do. Read each plugin's permission screen before you approve it."
+   ],
+   "sources": "<a href=\"https://claude.com/changelog/sign-in-with-claude-is-now-available\">Claude changelog, Dec 16</a> (the company itself)"
+  }
+ ],
+ "worth": null,
+ "prompt": {
+  "title": "Tell the AI what to write when a detail is missing",
+  "intro": "Anthropic's prompting guide, in its agent examples, tells Claude to find missing details \"instead of guessing.\" Turning that into a visible placeholder rule for your own drafts is our adaptation.",
+  "weak": "Write a campaign brief for our new product. Here are my notes and the product info.",
+  "strong": "Write a one-page campaign brief for [Product] aimed at [Audience]. Keep it under [Number] words.\n\nUse only facts that appear in my notes or the product info below.\nIf a detail you need is not there, such as a number, a date, or a budget, do not guess or invent it. Write [NEED: what is missing] in its place and keep going.\n\nAfter the brief, list every [NEED] item as a question for me, most important first.\n\n<notes>\n[Paste your notes]\n</notes>\n\n<product_info>\n[Paste the product info]\n</product_info>",
+  "why": [
+   {
+    "title": "Facts from you only",
+    "text": "Naming the two allowed sources keeps the AI from filling gaps with plausible but made-up details."
+   },
+   {
+    "title": "A visible marker",
+    "text": "A tag like [NEED: ...] stands out, so you can find every gap on one scan."
+   },
+   {
+    "title": "The draft keeps moving",
+    "text": "The AI does not stop to ask. You get a full draft and a to-do list at once."
+   },
+   {
+    "title": "A question list",
+    "text": "The closing list turns each gap into a question you can answer with a real fact."
+   }
+  ],
+  "try": "Pick a product or campaign you know. Run the prompt in any AI chat tool with your notes and the product info, then answer each [NEED] question with a true detail and ask for a final version. Anything you cannot answer truthfully, leave out. About 5 minutes.",
+  "sources": "<a href=\"https://platform.claude.com/en/docs/build-with-claude/prompt-engineering/claude-prompting-best-practices\">Anthropic, Prompting best practices</a> (the company itself). The page's agent examples say to discover missing details \"instead of guessing.\" The placeholder tag and question list are our adaptation."
+ },
+ "brief": [
+  {
+   "name": "Harvard",
+   "text": "A study in Science tested chatbots on 30 simulated health cases. Models gave safe first advice in 96% of chats, but only 17% stayed safe after repeated pushback. Short exchanges only, so real conversations may differ.",
+   "sources": "<a href=\"https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance\">Harvard Medical School</a> (the researchers' school)"
+  },
+  {
+   "name": "Microsoft",
+   "text": "Microsoft's security team found one AI attack tool made over 17,000 model calls against 25 financial targets in about five days, at an estimated $30 in AI fees. The $30 is Microsoft's estimate.",
+   "sources": "<a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/\">Microsoft Security blog</a> (the company itself)"
+  },
+  {
+   "name": "Congress",
+   "text": "Axios reports that AI-drafted bills are flooding Congress, with more than 13,500 introduced in 2025 to 2026, up from just under 9,000 in 2017 to 2018. The House plans more hiring in its legal drafting office to keep up and fix errors.",
+   "sources": "<a href=\"https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt\">Axios, Dec 26</a>"
+  }
+ ],
+ "quiz": null,
+ "subject_hook": "AI shoppers at Amazon's door, and assistants that speak first",
+ "subtitle": "Amazon and Meta talk again about letting Meta's shopping agent into Amazon's store, Microsoft says AI that messages you first is next, and Trump says he will neither sign nor veto the AI chip bill.",
+ "your_turn": "Would you want a brand's AI assistant to message you first, or only when you ask?",
+ "prev_url": "https://luiss-newsletter.beehiiv.com/p/luis-s-ai-brief-december-25-2026",
+ "prev_label": "Read Friday's issue",
+ "interactive_url": "",
+ "slug": ""
+}
