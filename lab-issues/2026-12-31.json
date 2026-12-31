@@ -1,0 +1,213 @@
+{
+ "vol": 1,
+ "no": 42,
+ "date_long": "Thursday, December 31, 2026",
+ "tiles": [
+  {
+   "label": "Lead story",
+   "title": "SpaceX engineers reportedly trained Grok on Claude's answers, and \"distillation\" is now a boardroom word.",
+   "line": "Access was cut and projects involving hundreds of workers stopped, a report says. What happened and what is still unclear."
+  },
+  {
+   "label": "Story 2",
+   "title": "California's rule for AI model downloads starts January 1.",
+   "line": "Hosting sites must not knowingly offer models that skip required disclosures."
+  },
+  {
+   "label": "Story 3",
+   "title": "Google plans to build about as many AI chips as Nvidia next year.",
+   "line": "Meta reportedly leased most of one partner's 2027 Google chip capacity."
+  },
+  {
+   "label": "Skill of the day",
+   "title": "Show the AI a good example and a bad one, and say why each is good or bad.",
+   "line": "A copy-ready prompt for social posts and campaign copy. About 5 minutes to try."
+  }
+ ],
+ "stories": [
+  {
+   "kicker": "SpaceX",
+   "headline": "SpaceX engineers reportedly trained Grok on Claude's answers",
+   "teaser_title": "SpaceX engineers reportedly trained Grok on Claude's answers, and \"distillation\" is now a boardroom word.",
+   "teaser_line": "Access was cut and projects involving hundreds of workers stopped, a report says. What happened and what is still unclear.",
+   "hero": {
+    "headline": "SpaceX staff reportedly trained Grok on Claude's answers",
+    "svg": "<svg viewBox=\"0 0 320 240\" role=\"img\" aria-label=\"Illustration of a larger teacher box on the left sending small answer cards along an arrow to a smaller student box on the right, with a lock between them.\">\n          <rect x=\"14\" y=\"14\" width=\"292\" height=\"212\" rx=\"22\" fill=\"rgba(255,255,255,.07)\" stroke=\"rgba(255,255,255,.3)\" stroke-width=\"1.5\"/>\n          <rect x=\"30\" y=\"70\" width=\"84\" height=\"104\" rx=\"14\" fill=\"rgba(255,255,255,.1)\" stroke=\"rgba(255,255,255,.75)\" stroke-width=\"2.5\"/>\n          <circle cx=\"72\" cy=\"104\" r=\"14\" fill=\"none\" stroke=\"#C6F432\" stroke-width=\"4\"/>\n          <line x1=\"48\" y1=\"140\" x2=\"96\" y2=\"140\" stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n          <line x1=\"48\" y1=\"156\" x2=\"86\" y2=\"156\" stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n          <text x=\"72\" y=\"196\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Figtree,Arial,sans-serif\" font-size=\"13\" font-weight=\"800\">teacher AI</text>\n          <rect x=\"136\" y=\"82\" width=\"30\" height=\"20\" rx=\"4\" fill=\"rgba(255,255,255,.12)\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/>\n          <rect x=\"144\" y=\"110\" width=\"30\" height=\"20\" rx=\"4\" fill=\"rgba(255,255,255,.12)\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/>\n          <rect x=\"136\" y=\"138\" width=\"30\" height=\"20\" rx=\"4\" fill=\"rgba(255,255,255,.12)\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/>\n          <path d=\"M122 120 L186 120\" stroke=\"#FFB020\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n          <path d=\"M178 112 L188 120 L178 128\" stroke=\"#FFB020\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n          <rect x=\"204\" y=\"90\" width=\"64\" height=\"76\" rx=\"12\" fill=\"rgba(255,176,32,.16)\" stroke=\"#FFB020\" stroke-width=\"3\"/>\n          <circle cx=\"236\" cy=\"118\" r=\"9\" fill=\"none\" stroke=\"#FFB020\" stroke-width=\"3.5\"/>\n          <line x1=\"226\" y1=\"140\" x2=\"246\" y2=\"140\" stroke=\"#FFB020\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n          <text x=\"236\" y=\"196\" text-anchor=\"middle\" fill=\"#FFB020\" font-family=\"Figtree,Arial,sans-serif\" font-size=\"13\" font-weight=\"800\">student AI</text>\n        </svg>",
+    "stats": [
+     {
+      "value": "3%+",
+      "label": "How far SpaceX shares fell in morning trading on Dec 30, per Reuters"
+     },
+     {
+      "value": "Hundreds",
+      "label": "Workers whose projects were shut down after access was cut, per the report"
+     },
+     {
+      "value": "$120.5B",
+      "label": "The most Anthropic could pay SpaceX through 2029, per IPO filings, as Reuters reports"
+     }
+    ]
+   },
+   "paragraphs": [
+    "<strong>SpaceX.</strong> On December 30, Reuters relayed a New York Times report that SpaceX engineers had \"covertly used Anthropic's artificial intelligence models\" to help train the Grok chatbot. The method is called distillation: you collect a stronger AI's answers and use them to teach your own model. Anthropic's terms forbid using Claude's output to build a competing model. According to the report, SpaceX cut off employee access last month after Anthropic complained, and SpaceX and Tesla staff were told access was disabled \"effective immediately.\" Projects involving hundreds of workers were shut down.",
+    "Reuters adds that some engineers kept using Anthropic models after an earlier cutoff in January, through personal accounts and third-party services such as Blackbox AI. Reuters says Anthropic and SpaceX had not answered its questions yet, so none of this is confirmed by either company. What is still unknown is how much data was used and how much it changed Grok."
+   ],
+   "means": "Two different questions get mixed up here. You can own the work you make with an AI tool and still have agreed to limits on how you reuse its answers. For marketing teams, this is the same lesson as brand and licensing rules: read the terms before you build a campaign, a product or a client deliverable on someone else's output. If your team reuses AI answers at scale, put the rules in writing. This is our reading.",
+   "clip": "Open the usage terms of one AI tool your team uses. Find one sentence about what you may do with its answers. Write it in your own words, in one line, and share it with your team.",
+   "deeper": [
+    "Distillation means collecting a stronger AI's answers to teach your own model. The problem in this report is that Anthropic's terms bar using Claude's output to build a rival model.",
+    "The report says the cutoff came last month, after Anthropic complained, and that staff at both SpaceX and Tesla were told at once.",
+    "Reuters names Blackbox AI as one of the third-party services some engineers reportedly used after the January cutoff.",
+    "Still unclear: what Anthropic says in public, which files or examples were used, and how much the copied data changed Grok. The Times article, Reuters's own page and the companies' statements were not available to us."
+   ],
+   "sources": "<a href=\"https://virginiabusiness.com/spacex-engineers-covertly-used-anthropic-ai-to-train-grok-nyt/\">Reuters via Virginia Business, Dec 30</a>, <a href=\"https://ca.finance.yahoo.com/news/spacex-covertly-used-anthropic-ai-165400475.html\">Reuters via Yahoo Finance, Dec 30</a>",
+   "fig": null
+  },
+  {
+   "kicker": "California",
+   "headline": "California's AI download rule starts January 1",
+   "teaser_title": "California's rule for AI model downloads starts January 1.",
+   "teaser_line": "Hosting sites must not knowingly offer models that skip required disclosures.",
+   "paragraphs": [
+    "<strong>California.</strong> Starting January 1, 2027, a California rule (Business and Professions Code section 22757.3.2, added by AB 853) says a website or app that offers downloadable AI model weights or code to California residents \"shall not knowingly make available\" a model that lacks required disclosures, according to an NYU Shanghai explainer. The disclosures are invisible markers in AI-made images, video and audio that say who made it and whether AI created or changed it, \"to the extent technically feasible.\" Sites that host AI models for download are the ones affected.",
+    "The explainer flags open questions: the law does not define \"knowingly,\" and it sets no warning or fix period for hosts. It also says the per-day violation clause does not name hosting platforms. Two cautions: the NYU piece says it was drafted with AI help, and it is secondary analysis, not the statute itself, so check the law text before relying on details."
+   ],
+   "means": "If you make or promote content with AI image, video or audio tools, expect the \"was this made by AI?\" label to become normal infrastructure, not an optional extra. For client work, ask early whether a tool adds an invisible disclosure, and keep a note of which tool made which asset. That habit makes approvals and audits easier. This is our reading, and it is not legal advice.",
+   "clip": "List the AI tools your team used for images, video or audio in a recent campaign. Next to each, write whether viewers were told it was AI-made. Add a one-line disclosure where one is missing.",
+   "deeper": [
+    "The rule covers AI-made images, video and audio. The disclosures are meant to say who made the content and whether AI created or changed it.",
+    "The NYU explainer says the law does not define \"knowingly,\" which leaves room for argument about what hosts must check.",
+    "No warning or fix period for hosts is set, per the explainer.",
+    "California's official bill pages were not available to us, so every legal detail here is secondhand."
+   ],
+   "sources": "<a href=\"https://rits.shanghai.nyu.edu/ai/californias-ai-transparency-act-turns-to-model-hosts-on-january-1/\">NYU Shanghai RITS, Dec 28</a>. Secondary analysis, not the statute.",
+   "fig": null
+  },
+  {
+   "kicker": "Google",
+   "headline": "Google plans to make about as many AI chips as Nvidia in 2027",
+   "teaser_title": "Google plans to build about as many AI chips as Nvidia next year.",
+   "teaser_line": "Meta reportedly leased most of one partner's 2027 Google chip capacity.",
+   "paragraphs": [
+    "<strong>Google.</strong> Reuters reported on December 29, citing two people familiar with the plans, that Google expects its chip production volumes at contract manufacturers such as TSMC to \"roughly match Nvidia's\" next year. The chips are Google's own TPUs. One source said Meta recently agreed to lease most of the 2027 TPU capacity held by Crux AI, a joint venture backed by Google and Blackstone. Google and Crux declined to comment. Matching volume is not the same as matching computing power.",
+    "Nvidia is not standing still. Reuters says it expects revenue to grow 75% in its coming fiscal year, likely taking it above $700 billion. Reuters also reports that some distributors have seen more order cancellations. All of this rests on unnamed sources and one wire story."
+   ],
+   "means": "More makers of AI chips usually means more supply and, over time, more price pressure on the AI tools marketers use. It also means the AI products you pitch or buy may run on chips from different companies. If you sell or market AI-powered services, being able to explain that in one sentence helps clients trust you. This is our reading, not a forecast.",
+   "clip": "Write a two-sentence explanation of why AI chips matter to a small business that uses AI tools, in words a customer with no tech background would follow.",
+   "deeper": [
+    "TPUs are chips Google designs itself. Contract manufacturers such as TSMC build them.",
+    "The Meta lease comes from one source. Google and Crux declined to comment.",
+    "Unit counts and chip specs were not given, so \"match\" refers only to production volume.",
+    "The order cancellations Reuters mentions are at some distributors, not across the industry."
+   ],
+   "sources": "<a href=\"https://virginiabusiness.com/nvidia-faces-rising-chip-rivals-as-jensen-huang-battles-washington-probes/\">Reuters via Virginia Business, Dec 29</a>",
+   "fig": null
+  }
+ ],
+ "newai": [
+  {
+   "tags": [
+    "Unsloth",
+    "Free",
+    "Runs on your computer"
+   ],
+   "title": "Unsloth Creative Studio makes images, video and audio without the cloud",
+   "paragraphs": [
+    "Unsloth added Creative Studio to its free, open-source desktop app on December 30. Its page lists image generation, turning a picture into a video, text-to-speech, voice cloning from ten seconds of speech, song generation and background removal, all run on your own machine. It has installers for Mac, Windows 10 and later, and Ubuntu-style Linux. Small voice models work offline without a graphics card, but the page does not give hardware needs for the image and video models.",
+    "<strong>Good for:</strong> quick visuals or voiceovers for a campaign mockup, with nothing uploaded. <strong>Watch out:</strong> we did not test it, no license name appears on the page, and the California rule in Story 2 is a reminder to label AI-made media. Many online AI image and voice tools do similar jobs if you would rather not install anything."
+   ],
+   "sources": "<a href=\"https://www.unsloth.ai/creative\">Unsloth Creative Studio page</a> and <a href=\"https://www.unsloth.ai/\">homepage</a> (the company itself, vendor-reported)"
+  },
+  {
+   "tags": [
+    "Alibaba",
+    "Qwen-Image-3.5"
+   ],
+   "title": "Qwen-Image-3.5 edits an image over many rounds without disturbing the rest",
+   "paragraphs": [
+    "Alibaba's Qwen team released Qwen-Image-3.5, which combines making and editing images and keeps untouched parts of a picture steady across repeated edits. The page's title points to \"a hundred rounds,\" and the description names e-commerce and brand advertising among its uses (our translation of the Chinese page). We could only read the page's summary, so access, price and license are unknown.",
+    "<strong>Good for:</strong> product shots and ad variations. <strong>Watch out:</strong> check where and how you can use it first. Summary only."
+   ],
+   "sources": "<a href=\"https://qwen.ai/blog?id=qwen-image-3.5\">Qwen blog</a> (the company itself, summary only)"
+  }
+ ],
+ "connectors_label": "Connectors",
+ "connectors": [
+  {
+   "tags": [
+    "Anthropic",
+    "Claude Code"
+   ],
+   "title": "Two dates to know on Claude's changelog",
+   "paragraphs": [
+    "Claude is Anthropic's AI assistant, and Claude Code is its tool for writing and running code. Entries from December 21 on Claude's changelog say the experimental advisor in Claude Code turns off on January 5, 2027, and that auto mode changes on February 16, 2027. The newest entry is from December 22, so nothing changes this week for how Claude connects to other apps.",
+    "<strong>How you might use it:</strong> if your team uses Claude Code for scripts or site work, note the two dates so a change does not surprise you. If you do not use it, there is nothing to do."
+   ],
+   "sources": "<a href=\"https://claude.com/changelog\">Claude changelog</a> (the company itself)"
+  },
+  {
+   "tags": [
+    "Any AI tool",
+    "Habit"
+   ],
+   "title": "A habit: end the year with a one-page tracker prompt",
+   "paragraphs": [
+    "Paste your project notes from any notes app into an AI chat tool, or point a connected assistant at one page, and ask it to list what is finished, what stalled and what to follow up on next week. A single plain prompt turns a year of scattered notes into a short plan.",
+    "<strong>How you might use it:</strong> say \"using only these notes\" so the answer does not mix in other sources and stays easy to check. This tip is ours, not a feature announcement."
+   ],
+   "sources": "Our own tip, built on <a href=\"https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices\">Anthropic's prompting guide</a> (the company itself)"
+  }
+ ],
+ "worth": null,
+ "prompt": {
+  "title": "Show a good example and a bad one, and say why each is good or bad",
+  "intro": "Anthropic's guide says examples are one of the most reliable ways to steer output, and that examples should \"cover edge cases and vary enough\" so the AI does not pick up unintended patterns. Pairing a bad example with a good one, with a one-line reason each, is our adaptation of that advice. It works in any AI chat tool.",
+  "weak": "Write a LinkedIn post about our new product. Make it good.",
+  "strong": "Write [What to write, such as a LinkedIn post announcing a product launch] for [Who will read it, such as small business owners deciding whether to try it].\n\nHere is a GOOD example I want to sound like:\n<good_example>[Paste a post or paragraph you like]</good_example>\nWhy it is good: [One line, such as it opens with a number and names one clear result].\n\nHere is a BAD example I do not want to sound like:\n<bad_example>[Paste a weak sample, or write a short one]</bad_example>\nWhy it is bad: [One line, such as it is vague and full of words like \"passionate\" and \"excited\"].\n\nBefore you write, tell me in two lines how the good and bad examples differ, so I can correct you.\n\nThen write the draft. Use only these facts: [Paste your notes or campaign brief]. If a detail is missing, write [MISSING] instead of guessing.",
+  "why": [
+   {
+    "title": "Two sides of a line",
+    "text": "A good example shows where to aim. A bad one shows where the edge is, so the AI avoids it."
+   },
+   {
+    "title": "The \"why\" is the rule",
+    "text": "One line of reason turns a sample into a rule the AI can apply to new facts."
+   },
+   {
+    "title": "Tags keep it clear",
+    "text": "The labels keep your examples separate from your instructions, so the AI does not copy the bad one by mistake."
+   },
+   {
+    "title": "Contrast check",
+    "text": "Asking for the difference in two lines lets you fix a misunderstanding before a whole draft."
+   }
+  ],
+  "try": "Pick a real task, like a social post for a product launch or the opening of a campaign brief. Find one post you admire and write one weak version yourself. Run the prompt in any AI chat tool, read the two-line contrast, and fix it if the AI got it wrong. Save the pair for next time. About 5 minutes.",
+  "sources": "<a href=\"https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices\">Anthropic, Prompting best practices, \"Use examples effectively\"</a> (the company itself). The guide does not discuss bad examples, so that part and the exact prompt wording are our adaptation."
+ },
+ "brief": [
+  {
+   "name": "SpaceX",
+   "text": "Reuters says SpaceX's Colossus 1 site in Memphis holds more than 220,000 Nvidia processors, with 300 megawatts added.",
+   "sources": "<a href=\"https://virginiabusiness.com/spacex-engineers-covertly-used-anthropic-ai-to-train-grok-nyt/\">Reuters via Virginia Business, Dec 30</a>"
+  },
+  {
+   "name": "Anthropic",
+   "text": "Claude's changelog notes that thinking is now always on in Claude Sonnet 5.6.",
+   "sources": "<a href=\"https://claude.com/changelog\">Claude changelog</a> (the company itself)"
+  },
+  {
+   "name": "xAI",
+   "text": "This is not the first report of its kind. In June, The Decoder, citing The Information, reported that xAI kept using Claude through personal accounts after an earlier cutoff in January.",
+   "sources": "<a href=\"https://the-decoder.com/elon-musks-xai-reportedly-trained-its-coding-models-on-claude-outputs-for-months-before-getting-cut-off/\">The Decoder, Jun 6</a>"
+  }
+ ],
+ "quiz": null,
+ "subject_hook": "Grok trained on Claude's answers, and California's AI download rule",
+ "subtitle": "A report says SpaceX engineers trained Grok on Claude's answers, California's AI download rule starts January 1, and Google plans to make about as many AI chips as Nvidia.",
+ "your_turn": "Should AI companies let customers use their AI's answers to train other AI models?",
+ "prev_url": "https://luiss-newsletter.beehiiv.com/p/luis-s-ai-brief-december-30-2026",
+ "prev_label": "Read yesterday's issue",
+ "interactive_url": "",
+ "slug": ""
+}
