@@ -1,0 +1,262 @@
+{
+ "vol": 1,
+ "no": 43,
+ "date_long": "Friday, January 1, 2027",
+ "tiles": [
+  {
+   "label": "Lead story. Update",
+   "title": "Claude chat titles went to a fraud vendor, and a lawsuit over the device check is filed.",
+   "line": "What is new since our December 29 issue, what Anthropic says it shared, and what is still unclear."
+  },
+  {
+   "label": "Story 2",
+   "title": "OpenAI's Codex app sent code changes to analytics with analytics off.",
+   "line": "A developer found it. OpenAI says it is deleting the data."
+  },
+  {
+   "label": "Story 3",
+   "title": "Grok 5 is in beta, and its own score table ranks it third.",
+   "line": "Company-reported scores, a request list and prices per million tokens."
+  },
+  {
+   "label": "Skill of the day",
+   "title": "Number your instructions when the order matters.",
+   "line": "A copy-ready campaign brief prompt, plus the Friday recap and quiz. About 5 minutes to try."
+  }
+ ],
+ "stories": [
+  {
+   "kicker": "Anthropic",
+   "headline": "Claude chat titles went to a fraud vendor, and a lawsuit is filed",
+   "teaser_title": "Claude chat titles went to a fraud vendor, and a lawsuit over the device check is filed.",
+   "teaser_line": "What is new since our December 29 issue, what Anthropic says it shared, and what is still unclear.",
+   "hero": {
+    "headline": "Claude chat titles went to a fraud vendor, and a lawsuit is filed",
+    "svg": "<svg viewBox=\"0 0 320 240\" role=\"img\" aria-label=\"Illustration of a laptop on the left sending small title tags along an arrow to a separate box on the right marked with a question mark, with a shield between them.\">\n          <rect x=\"14\" y=\"14\" width=\"292\" height=\"212\" rx=\"22\" fill=\"rgba(255,255,255,.07)\" stroke=\"rgba(255,255,255,.3)\" stroke-width=\"1.5\"/>\n          <rect x=\"34\" y=\"78\" width=\"92\" height=\"64\" rx=\"8\" fill=\"rgba(255,255,255,.1)\" stroke=\"rgba(255,255,255,.8)\" stroke-width=\"2.5\"/>\n          <line x1=\"24\" y1=\"152\" x2=\"136\" y2=\"152\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n          <line x1=\"46\" y1=\"98\" x2=\"100\" y2=\"98\" stroke=\"#C6F432\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n          <line x1=\"46\" y1=\"114\" x2=\"84\" y2=\"114\" stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n          <text x=\"80\" y=\"186\" text-anchor=\"middle\" fill=\"#fff\" font-family=\"Figtree,Arial,sans-serif\" font-size=\"13\" font-weight=\"800\">your device</text>\n          <rect x=\"142\" y=\"84\" width=\"34\" height=\"16\" rx=\"4\" fill=\"rgba(255,255,255,.12)\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/>\n          <rect x=\"150\" y=\"108\" width=\"34\" height=\"16\" rx=\"4\" fill=\"rgba(255,255,255,.12)\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/>\n          <path d=\"M140 140 L196 140\" stroke=\"#FFB020\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n          <path d=\"M188 132 L198 140 L188 148\" stroke=\"#FFB020\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n          <rect x=\"212\" y=\"84\" width=\"72\" height=\"84\" rx=\"12\" fill=\"rgba(255,176,32,.16)\" stroke=\"#FFB020\" stroke-width=\"3\"/>\n          <text x=\"248\" y=\"138\" text-anchor=\"middle\" fill=\"#FFB020\" font-family=\"Figtree,Arial,sans-serif\" font-size=\"38\" font-weight=\"800\">?</text>\n          <text x=\"248\" y=\"196\" text-anchor=\"middle\" fill=\"#FFB020\" font-family=\"Figtree,Arial,sans-serif\" font-size=\"13\" font-weight=\"800\">outside vendor</text>\n        </svg>",
+    "stats": [
+     {
+      "value": "Dec 15 to 27",
+      "label": "When the removed device test ran in Claude Desktop, per Anthropic (company-reported)"
+     },
+     {
+      "value": "Under 10%",
+      "label": "Share of Free, Pro, Max and Ultra accounts using the app that the test reached, per Anthropic"
+     },
+     {
+      "value": "Jun 2024",
+      "label": "When chat titles on Claude web and Desktop began reaching the fraud vendor, through Dec 2026, per Anthropic"
+     }
+    ]
+   },
+   "paragraphs": [
+    "<strong>Anthropic.</strong> Two things landed after our December 29 issue on the removed device check in Claude Desktop, the computer app for Anthropic's AI assistant Claude. On December 30 a lawsuit against Anthropic was filed in federal court in Northern California (case 3:26-cv-17205, 56 pages). A law firm's docket page says it accuses Anthropic of using a program called Umber Finch to inspect customers' computers through the desktop app without asking. Those are allegations only, with no findings and no class approved. Then Anthropic posted a second help page saying it had sent Claude chat, project and artifact titles to Sift, a vendor it uses to catch fake accounts, plus mobile location data \"in limited cases.\"",
+    "Anthropic says the titles are mostly auto-made summaries but can repeat a prompt word for word. It says full conversations, API traffic and terminal Claude Code were not included. Web and Desktop titles went from June 2024 to December 2026, and Duet titles from September to December 2026. Anthropic says Sift is working to delete the data, that it is auditing what it shares with other vendors, and it asks users to update the mobile app (version 1.260709 or later) and restart Desktop. It gives no count of affected people. Outside testers also describe a separate Sift script in the desktop app that tried to send 77 device fields at once, and nobody has shown whether that is the same data flow."
+   ],
+   "means": "A privacy promise is only as good as what the software does. For marketing, this is a brand-trust case study: one hidden check, then a second disclosure, and each new detail reopened the story. Being able to say in plain words what data a tool touches is a real edge when a client or manager asks. This is our reading.",
+   "clip": "Open any AI chat tool your team uses and read your last five chat titles. Titles can quote what you typed, so rename any that hold a customer name, an address or a private detail. Then check that your desktop and phone apps are up to date.",
+   "deeper": [
+    "Anthropic says the first test reached fewer than 10% of Free, Pro, Max and Ultra accounts in the desktop app and never ran on Team, Enterprise, API or terminal Claude Code accounts.",
+    "Anthropic says that test gathered things like hardware serial numbers, processor and disk model and VPN use, and did not read chats or anything typed. It says it is deleting that data except where the law requires keeping it.",
+    "Still unclear: how many people are affected, whether Sift has finished deleting, and what the lawsuit asks for. We did not open the complaint PDF."
+   ],
+   "sources": "<a href=\"https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider\">Anthropic help page on chat titles and location data</a> (the company itself), <a href=\"https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\">Anthropic help page on the removed test</a> (the company itself), <a href=\"https://www.hallattorneys.com/dockets/anthropic\">Hall Attorneys docket page</a> (plaintiffs' law firm), <a href=\"https://officechai.com/ai/after-umber-finch-users-find-two-more-data-collection-tools-sift-and-glistening-summit-in-claude-desktop/\">OfficeChai, Dec 30</a>, <a href=\"https://cryptobriefing.com/anthropic-removes-claude-desktop-anti-fraud-code/\">Crypto Briefing, Dec 28</a>. Our December 29 issue covered the first story, so this item says only what is new.",
+   "fig": null
+  },
+  {
+   "kicker": "OpenAI",
+   "headline": "OpenAI's Codex app sent code changes to analytics with analytics off",
+   "teaser_title": "OpenAI's Codex app sent code changes to analytics with analytics off.",
+   "teaser_line": "A developer found it. OpenAI says it is deleting the data.",
+   "paragraphs": [
+    "<strong>OpenAI.</strong> A developer reported on GitHub on December 31 that the Codex desktop app, OpenAI's AI coding tool, sent raw Git diffs, meaning the lines you changed in your project files, to an OpenAI analytics address. He had turned analytics off and had switched off \"Improve the model for everyone.\" His December 30 test on one Linux build showed the app's main request saying analytics were disabled while a separate event still carried the diffs, and the server accepted it. His test values were made up, and he says he found no sign a real credential was exposed. That is his account, not OpenAI's.",
+    "RuntimeWire reports that OpenAI said the bug dates to June and that it honored the training opt-out. It also says OpenAI turned the feature off, made its servers discard those events and started deleting what had arrived. OpenAI says it keeps no record of what was collected, so it cannot tell users what was sent, and it has not said how many people were affected. It plans to rework its analytics checks and publish a list of what it collects. We could not open OpenAI's post on X, so that part comes through RuntimeWire."
+   ],
+   "means": "Two big AI makers, two privacy slips in one week, and both times a setting said one thing while the software did another. If your team uses AI coding tools for websites or landing pages, treat opt-out switches as requests, not guarantees. Keep passwords and keys out of any folder an AI tool can read, and be ready to tell a client which tools touch their files. This is our reading.",
+   "clip": "Open the privacy or data settings of one AI tool your team uses. Write down each toggle about training or analytics and what it says. Then move any passwords or keys out of folders the tool can read.",
+   "deeper": [
+    "The GitHub issue names the event codex_turn_diff_event and was tested on desktop build 26.1218.102019 for Linux ARM64. The Mac build's code matched but was not tested live.",
+    "RuntimeWire says two outside auditors first spotted the diff event in a November audit.",
+    "The issue is labeled a bug and sits in the backlog, and the copy we read showed no reply from a maintainer.",
+    "Still unclear: how many builds and users were hit, and how anyone can confirm every copy is gone."
+   ],
+   "sources": "<a href=\"https://github.com/openai/codex/issues/71902\">GitHub issue 71902</a> (the reporter's own test), <a href=\"https://runtimewire.com/article/openai-says-it-is-deleting-codex-code-collected-while-analytics-was-off\">RuntimeWire, Dec 31</a> (secondary, relays OpenAI's statement)",
+   "fig": null
+  },
+  {
+   "kicker": "SpaceXSI",
+   "headline": "Grok 5 is in beta, and its own score table ranks it third",
+   "teaser_title": "Grok 5 is in beta, and its own score table ranks it third.",
+   "teaser_line": "Company-reported scores, a request list and prices per million tokens.",
+   "paragraphs": [
+    "<strong>SpaceXSI.</strong> The company behind the Grok chatbot, which runs spacexsi.com under the name SpaceX Super Intelligence, announced Grok 5 in beta on December 31. You request access at grok.com/grok-5-beta, and enterprise customers are told to contact their account team, so it is not open to everyone. The page lists API prices of $2 per million input tokens, $6 per million output tokens and $0.20 per million cached tokens. It says beta pricing is 50% off and that the one-million-token long context will cost 3x the standard price after the beta. A token is a small chunk of text, roughly a word or part of one.",
+    "Every score comes from the company's own page, which links no independent report. In its own Artificial Analysis table, Grok 5 scores 60 on an intelligence index, behind Claude Opus 5.6 at 65 and GPT-6.3 Astra at 61, and just ahead of Gemini 4 Neon at 59. The page also claims Grok 5 beats every public model on SpaceX and Tesla engineering tests, which outsiders cannot check, and says the model card comes later."
+   ],
+   "means": "Every lab picks the tests it wins, so read the table, not the headline. Here the company's own numbers show third place. It is the same habit as reading a brand's \"best in class\" claim: ask who ran the test and what was left out. In marketing, the person who checks a claim and names the source stands out. This is our reading.",
+   "clip": "Pick one AI claim you saw this week, such as \"fastest\" or \"best.\" Write who ran the test, what was compared and one thing left out.",
+   "deeper": [
+    "The same table lists Grok 5 Beta at 67.7% on Terminal-Bench 4.1 and 60.2% on HLE-Diamond, both company-reported with no outside source shown.",
+    "The page calls Grok 5 a beta and gives a \"Request beta\" link. It does not say it is in the API for everyone.",
+    "Still unclear: independent test results, the model card, and when the long context becomes available."
+   ],
+   "sources": "<a href=\"https://spacexsi.com/news/grok-5\">SpaceXSI, Introducing Grok 5, Dec 31</a> (the company itself, vendor-reported). Only one primary source had the numbers, so treat them as claims.",
+   "fig": {
+    "title": "Fig. 1. Intelligence index scores in SpaceXSI's own table (Opus is Claude)",
+    "rows": [
+     {"label": "Opus 5.6", "value": "65", "pct": 92.9, "hi": false},
+     {"label": "GPT-6.3 Astra", "value": "61", "pct": 87.1, "hi": false},
+     {"label": "Grok 5 Beta", "value": "60", "pct": 85.7, "hi": true},
+     {"label": "Gemini 4 Neon", "value": "59", "pct": 84.3, "hi": false},
+     {"label": "Opus 5.5", "value": "55", "pct": 78.6, "hi": false},
+     {"label": "Grok 4.7", "value": "34", "pct": 48.6, "hi": false}
+    ],
+    "note": "Bars start at zero on a 0 to 70 scale. Every value is vendor-reported: it comes from a table on SpaceXSI's own page, which cites no independent report."
+   }
+  }
+ ],
+ "newai": [
+  {
+   "tags": [
+    "ElevenLabs",
+    "Web and API"
+   ],
+   "title": "Voice Design v4 makes an AI voice from a description",
+   "paragraphs": [
+    "ElevenLabs, an AI voice company, says Voice Design v4, published December 16, turns a text description into an AI voice and handles regional accents and nuance better than its v3. It is in the Voice Creation tab of ElevenCreative and through the ElevenAPI. The blog post states no price and links to a pricing page we did not open.",
+    "<strong>Good for:</strong> a voiceover for a product video or a campaign demo. <strong>Watch out:</strong> \"better accents\" is the company's own claim, we did not test it, and a synthetic voice should be labeled as AI-made."
+   ],
+   "sources": "<a href=\"https://elevenlabs.io/blog/voice-design-v4\">ElevenLabs blog, Dec 16</a> (the company itself, vendor-reported)"
+  },
+  {
+   "tags": [
+    "Firecrawl",
+    "Works with ChatGPT and Claude"
+   ],
+   "title": "Firecrawl added people search for ChatGPT and Claude",
+   "paragraphs": [
+    "Firecrawl is a web data service that AI assistants such as ChatGPT and Claude can connect to. Its changelog, dated December 28, says its Alexandria library now searches profiles by role, company and location, with current titles, work history and skills. It says the search covers 250M+ profiles and needs a signed-in Firecrawl account or API key, and that some providers need an admin to accept data terms once. The page gives no prices.",
+    "<strong>Good for:</strong> business research, such as finding which role handles marketing at a target company before outreach. Keep it to business roles, not private people. <strong>Watch out:</strong> we have not tried it and could not confirm the credit cost. A company's own website or team page is a free alternative."
+   ],
+   "sources": "<a href=\"https://www.firecrawl.dev/changelog/people-search\">Firecrawl changelog, Dec 28</a> (the company itself, vendor-reported)"
+  }
+ ],
+ "connectors_label": "Connectors",
+ "connectors": [
+  {
+   "tags": [
+    "Anthropic",
+    "Claude"
+   ],
+   "title": "Claude can now move files to and from connected apps",
+   "paragraphs": [
+    "Claude is Anthropic's AI assistant, and connectors link it to other apps. Claude's changelog lists \"Transfer files with connectors\" as generally available on December 18. It says you can ask Claude to send files to supported connected apps and to save files from them. The entry does not list which apps count as supported.",
+    "<strong>How you might use it:</strong> finish a campaign brief in a chat, then ask Claude to save it to a connected storage app, and check the result before you trust it. In any other AI chat tool, downloading the file and uploading it yourself does the same job."
+   ],
+   "sources": "<a href=\"https://claude.com/changelog\">Claude changelog, Dec 18 entry</a> (the company itself)"
+  },
+  {
+   "tags": [
+    "Google",
+    "Claude connector"
+   ],
+   "title": "A Google Calendar connector lets Claude find free time and manage events",
+   "paragraphs": [
+    "Google makes a Google Calendar connector for Claude that lets Claude see a schedule and manage events inside a chat. Its Claude page lists tools to search and list events, find free time, create, update and delete events, and respond to invites, and it lists Google as a verified developer. The page lists no plan or price.",
+    "<strong>How you might use it:</strong> ask for a free 30-minute slot this week for a campaign review, or a reminder to follow up two days after a launch. It can read a whole calendar, so start by saying \"read only, and ask me before you create or change anything.\" Check the tool's own setup page for steps. Any calendar app's own scheduling view does the same job by hand."
+   ],
+   "sources": "<a href=\"https://claude.com/connectors/google-calendar\">Claude connector page for Google Calendar</a> (the company itself)"
+  }
+ ],
+ "worth": null,
+ "prompt": {
+  "title": "Number your instructions when the order matters",
+  "intro": "Anthropic's guide says to \"Provide instructions as sequential steps\" when order or completeness matters. The same page says to prefer general instructions when it does not, so use this for jobs with a real order. The campaign brief example and the final check step are our adaptation. It works in any AI chat tool.",
+  "weak": "Improve my campaign brief. Here are the client notes and my draft.",
+  "strong": "I am writing a [campaign brief] for [Product or client]. Follow these steps in order. Label each part of your answer with its step number.\n\nStep 1. Read the client notes and list their 5 most important goals.\nStep 2. For each goal, quote the closest line in my draft. If none fits, write \"No match\".\nStep 3. Rewrite my 3 best-matching lines to use the notes' wording. Do not add any fact I did not give you.\nStep 4. For each \"No match\", suggest one honest way the brief could cover it.\nStep 5. Check steps 3 and 4 against my notes and draft. Remove any claim that is not in them, and tell me what you removed.\n\n<client_notes>[Paste the client or manager notes]</client_notes>\n<my_draft>[Paste your draft brief]</my_draft>",
+  "why": [
+   {
+    "title": "You set the order",
+    "text": "The AI reads the notes before it rewrites anything, so the rewrites aim at the real goals."
+   },
+   {
+    "title": "Nothing gets skipped",
+    "text": "A numbered list works like a checklist, and a missing step is easy to spot in the answer."
+   },
+   {
+    "title": "Easy to fix",
+    "text": "You can reply \"redo step 3 only\" instead of starting the whole job again."
+   },
+   {
+    "title": "A check at the end",
+    "text": "The last step turns the AI on its own work, and the tags keep your pasted text apart from the instructions."
+   }
+  ],
+  "try": "Take one real campaign brief and the notes it should answer. Fill the brackets and run the prompt in any AI chat tool. Then reply \"Redo step 3 only, in a more direct tone\" and compare the two versions. Keep the one that sounds like your brand, and only use claims that are true. About 5 minutes.",
+  "sources": "<a href=\"https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices\">Anthropic, Prompting best practices, \"Be clear and direct\"</a> (the company itself). Earlier issues covered chaining separate prompts (our November 12 issue) and asking the AI to show its steps (our November 19 issue). This one is different: you write the numbered steps inside a single prompt."
+ },
+ "brief": [
+  {
+   "name": "NSA",
+   "text": "A follow-up US government statement on December 30 names the encryption most urgent to replace: the DSA signature method, some old Diffie-Hellman groups and pairing-based cryptography. It also lists other elliptic-curve types, such as P-256 and Ed25519, for faster moves. It says math discoveries by US AI labs raised the risk.",
+   "sources": "<a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/\">NSA joint statement, Dec 30</a> (primary)"
+  },
+  {
+   "name": "River AI",
+   "text": "River AI released River-1-Base, an open-weight base model with 2.66 trillion parameters in total and 52.8 billion active per step. It says it beats DeepSeek-V4-Pro-Base on tests like SWE-bench (59.91% vs 44.40%), vendor-reported. Its license allows commercial use.",
+   "sources": "<a href=\"https://river.ai/river-1-base\">River AI announcement, Dec 31</a> (the company itself, vendor-reported)"
+  },
+  {
+   "name": "Claude Desktop",
+   "text": "OfficeChai describes a third piece in Claude Desktop, Glistening Summit, as an Anthropic sign-in anti-fraud control that can read 23 browser and device details. It found no public Anthropic statement on it.",
+   "sources": "<a href=\"https://officechai.com/ai/after-umber-finch-users-find-two-more-data-collection-tools-sift-and-glistening-summit-in-claude-desktop/\">OfficeChai, Dec 30</a>"
+  }
+ ],
+ "quiz": {
+  "recap": [
+   "<strong>The week in brief.</strong> Monday: Amazon and Meta talked about letting an AI shopper into Amazon's store, AI assistants began learning to message you first, and Trump said he won't sign the AI chip bill but isn't blocking it. Tuesday: Anthropic pulled a hidden device check from Claude Desktop, OpenAI fell behind its own revenue goal, and an intruder got into some of Mistral's AI coding sandboxes. Wednesday: someone stole code for two Gemini 4 models, PlayStation's privacy policy now lets Sony train AI on player data, and ads moved inside AI answers. Thursday: a report said SpaceX engineers trained Grok on Claude's answers, California's AI download rule neared its start, and Google planned to make about as many AI chips as Nvidia. Friday: chat titles and a lawsuit added to the Claude device-check story, Codex sent code changes to analytics, and Grok 5 arrived in beta.",
+   "This week's prompt skills: tell the AI what to write when a detail is missing, let the AI teach you and then quiz you, define your fuzzy words, show a good example and a bad one, and now number your instructions. Try the quiz."
+  ],
+  "questions": [
+   {
+    "question": "Why did it matter whether the stolen Gemini 4 code included \"weights\"?",
+    "options": [
+     "Weights are another word for code, so nothing is unknown",
+     "Weights are the passwords the attacker used",
+     "Weights hold what the model learned, so whether they were taken decides if someone could run a copy",
+     "Weights are the ad budget for the model"
+    ],
+    "answer": 2,
+    "explain": "Code is the recipe and weights are what training produced. Taking the weights is what would let someone run a working copy."
+   },
+   {
+    "question": "What is \"distillation,\" and why was it a problem in the reported SpaceX and Grok story?",
+    "options": [
+     "Deleting old chats to save space",
+     "Training your own AI on another AI's answers, which Anthropic's terms bar for building a rival",
+     "Translating an AI into another language",
+     "Compressing a model so it runs on a phone"
+    ],
+    "answer": 1,
+    "explain": "Distillation means teaching one model with another model's answers. Anthropic's terms forbid that for building a competing model."
+   },
+   {
+    "question": "Why number your instructions when the order matters?",
+    "options": [
+     "Longer prompts always score higher",
+     "The AI does them in your order, skips nothing, and you can ask it to redo one step",
+     "It lets the AI ignore your facts",
+     "It makes the AI faster"
+    ],
+    "answer": 1,
+    "explain": "Numbered steps set the order, make a skipped step easy to spot, and let you say \"redo step 3 only\" without starting over."
+   }
+  ],
+  "sources": "<a href=\"https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/\">Google, Dec 29</a> (the company itself), <a href=\"https://virginiabusiness.com/spacex-engineers-covertly-used-anthropic-ai-to-train-grok-nyt/\">Reuters via Virginia Business, Dec 30</a>, <a href=\"https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices\">Anthropic, Prompting best practices</a> (the company itself)"
+ },
+ "subject_hook": "Claude chat titles reached a fraud vendor, and Grok 5 enters beta",
+ "subtitle": "Anthropic says Claude chat titles reached a fraud-prevention vendor as a lawsuit is filed, OpenAI's Codex app sent code changes to analytics with analytics off, and Grok 5 arrives in beta.",
+ "your_turn": "Does an AI company's second privacy disclosure in one week make you trust it more for being open, or less?",
+ "prev_url": "https://luiss-newsletter.beehiiv.com/p/luis-s-ai-brief-december-31-2026",
+ "prev_label": "Read yesterday's issue",
+ "interactive_url": "",
+ "slug": ""
+}

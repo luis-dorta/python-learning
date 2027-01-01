@@ -1,5 +1,13 @@
 [
  {
+  "date": "2027-01-01",
+  "date_long": "Friday, January 1, 2027",
+  "title": "Luis's AI Brief: January 1, 2027",
+  "headline": "Claude chat titles went to a fraud vendor, and a lawsuit over the device check is filed.",
+  "subtitle": "Anthropic says Claude chat titles reached a fraud-prevention vendor as a lawsuit is filed, OpenAI's Codex app sent code changes to analytics with analytics off, and Grok 5 arrives in beta.",
+  "thumb": "https://luis-dorta.github.io/python-learning/img/2027-01-01/thumb.jpg"
+ },
+ {
   "date": "2026-12-31",
   "date_long": "Thursday, December 31, 2026",
   "title": "Luis's AI Brief: December 31, 2026",
